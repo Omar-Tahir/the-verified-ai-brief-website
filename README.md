@@ -1,46 +1,48 @@
-# The Verified AI Brief — website
+# The Verified AI Brief — Website
 
-Static site for https://theverifiedaibrief.com — AI news, verified before it's published.
-Plain HTML/CSS/JS, no build step, no backend, no database, no forms, no secrets.
-Deployed on Vercel; pushes to `main` auto-deploy to production once the Git
-connection is enabled in the Vercel project.
+Next.js (App Router) + TypeScript + Tailwind editorial site. AI news, verified before it's published.
 
-## Structure
-- `index.html` — homepage, latest verdicts, search + category filters
-- `articles/` — one verdict page per story (NewsArticle schema, sources, related)
-- `about.html`, `contact.html`, `privacy.html`, `how-we-verify.html`
-- `sitemap.xml`, `robots.txt`, `llms.txt` — search + AI answer-engine discovery
-- `vercel.json` — security headers + asset caching
+## Run
+```bash
+npm install
+npm run dev     # local
+npm run build   # production build
+npm run lint && npm run typecheck
+```
 
-## Security & bot protection
-What protects this site, honestly:
+## Content
+Stories live in `lib/articles.ts` (typed schema = future CMS schema: slug, title, verdict
+CONFIRMED|DEVELOPING, date, category, image, lede, checked[], notConfirmed, sources[], links).
+Article pages, sitemap, RSS and search generate from this single source. Facts/verdicts must
+not change without re-verification.
 
-1. **Minimal attack surface.** Fully static files. No login, no database, no
-   forms, no API, no user data, no secrets in this repo. There is nothing to
-   inject into, steal, or deface through the site itself — the realistic
-   risks are traffic floods and account compromise, addressed below.
-2. **Vercel edge network.** Pages are served as cached static files from
-   Vercel's global CDN with automatic HTTPS (HSTS) and platform-level DDoS
-   mitigation. A bot flood hits the edge cache, not an origin server we run,
-   so there is no single machine to knock over and no per-request compute
-   bill for static hits.
-3. **Security headers** (`vercel.json`): strict Content-Security-Policy
-   (self + Google Fonts only; no embeds, no framing), `nosniff`,
-   Referrer-Policy, Permissions-Policy (camera/mic/location/payment off),
-   `X-Frame-Options: DENY`, Cross-Origin-Opener-Policy.
-4. **If a bot attack actually happens:** enable **Attack Challenge Mode**
-   in the Vercel dashboard (Project → Settings → Security) — it challenges
-   suspicious traffic at the edge. Vercel Firewall rules can also rate-limit
-   or block paths/IPs. These are dashboard switches; no code change needed.
-   Rate limiting is not configured in code because static cached pages do
-   not need it — adding it would only slow real readers.
-5. **Accounts are the real perimeter.** Keep 2FA on GitHub, Vercel and the
-   Spaceship registrar account; domain transfer lock stays on. Whoever
-   controls those accounts controls the site — that matters more than any
-   header.
-6. **Good bots welcome.** `robots.txt` explicitly allows Google, Bing and
-   AI answer engines (GPTBot, ClaudeBot, PerplexityBot) — being cited by
-   ChatGPT/Claude is a goal, not a threat. Abusive scrapers get the edge
-   treatment in point 4.
+## Backend (current, honest state)
+- `POST /api/newsletter` — free newsletter signup: validation, honeypot, rate limit.
+  If `NEWSLETTER_PROVIDER_API_KEY` + `NEWSLETTER_AUDIENCE_ID` (Resend) are set, subscribes
+  via provider; otherwise waitlist mode (validates, stores nothing). Paid newsletter is
+  deliberately NOT enabled: no audience yet. Free list first, paid after ~1,000 subscribers.
+- `POST /api/contact` — contact/corrections: validation, honeypot, rate limit; forwards to
+  `CONTACT_WEBHOOK_URL` if set.
+- No fake CMS. To enable Payload + Neon (Omar must authorize/create accounts, free tiers):
+  1. Create Neon project, copy `DATABASE_URL`. 2. `npx create-payload-app` in a CMS workspace
+  or add `@payloadcms/next` + `@payloadcms/db-postgres`, set `PAYLOAD_SECRET`.
+  3. Model collections from `lib/articles.ts` types. 4. Swap data layer to Payload REST/GraphQL.
+  5. Enable admin 2FA. Until then content ships via git — every change reviewed in a commit.
 
-No paid security features are enabled.
+## Security / bots
+Static-first pages on Vercel edge (CDN cache + platform DDoS mitigation), strict CSP/HSTS/
+nosniff/frame-DENY/referrer/permissions headers in `next.config.ts`, API rate limiting +
+honeypots + validation, no secrets in repo (`.env.example` only), no user accounts/passwords.
+Bot flood: enable Vercel Attack Challenge Mode (Project → Settings → Security). Good bots
+(Google/Bing/GPTBot/ClaudeBot/PerplexityBot) allowed in robots for SEO/GEO citations.
+Real perimeter = accounts: 2FA on GitHub/Vercel/Spaceship, domain transfer lock on.
+
+## SEO / GEO
+Metadata + canonical + OG/Twitter per page, NewsArticle/Organization/Breadcrumb JSON-LD,
+sitemap.xml, robots.txt, RSS, llms.txt, direct-answer verdict blocks, claim tables,
+primary-source links, semantic HTML, next/image + font optimization.
+
+## Deploy
+Vercel project `the-verified-ai-brief`. Production domain switch requires Omar approval of
+the exact preview. Auto-deploy on push requires installing the Vercel GitHub App
+(Vercel → Project → Settings → Git → Connect → select this repo) — Omar-only step.
