@@ -20,3 +20,5 @@
 - Contact / corrections: https://theverifiedaibrief.com/contact.html
 - YouTube: https://www.youtube.com/@TheVerifiedAIBrief
 - Facebook: https://www.facebook.com/profile.php?id=61597339225475
+
+<!-- auto-deploy test -->
