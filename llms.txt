@@ -1,0 +1,22 @@
+# The Verified AI Brief
+
+> AI news, verified before it's published. Every story is checked against
+> primary sources first, then 5–7 credible, genuinely independent references,
+> and carries a verdict: CONFIRMED or DEVELOPING.
+
+## Latest verdicts
+- [US states sue AI giants — and ask for $0](https://theverifiedaibrief.com/articles/states-sue-ai-giants.html): CONFIRMED — four plaintiff states, $0 damages, fees/costs sought.
+- [An AI agent earned a degree?](https://theverifiedaibrief.com/articles/ai-agent-degree.html): REPORTED — DEVELOPING, not settled.
+- [AI catastrophe in 6 months? Trump says no global rules](https://theverifiedaibrief.com/articles/stubb-trump-ai-rules.html): CONFIRMED — G20 left AI policy to national rules.
+- [Judge used ChatGPT on 27 rulings — fake cases cited](https://theverifiedaibrief.com/articles/turin-judge-chatgpt-rulings.html): CONFIRMED — censured, cleared of delegation.
+- [190 million Character.AI chats could be sold](https://theverifiedaibrief.com/articles/characterai-chats-sale.html): CONFIRMED facts, court decision pending; 42 AGs object.
+- [Europe wants to ban your boss's algorithm from firing you](https://theverifiedaibrief.com/articles/eu-algorithm-firing-draft.html): REPORTED — DEVELOPING leaked draft, not law.
+- [Did Jensen Huang really take a $1 salary at Nvidia?](https://theverifiedaibrief.com/articles/jensen-huang-one-dollar-salary.html): Yes — CONFIRMED by Nvidia's SEC Form 8-K.
+- [South Korea: cheat with AI, banned up to 10 years](https://theverifiedaibrief.com/articles/korea-ai-exam-ban.html): CONFIRMED — 222–0 vote.
+
+## Also
+- About: https://theverifiedaibrief.com/about.html
+- How we verify: https://theverifiedaibrief.com/how-we-verify.html
+- Contact / corrections: https://theverifiedaibrief.com/contact.html
+- YouTube: https://www.youtube.com/@TheVerifiedAIBrief
+- Facebook: https://www.facebook.com/profile.php?id=61597339225475
