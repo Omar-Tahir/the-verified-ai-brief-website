@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { articles, categories, refWording } from "@/lib/articles";
 import { ArticleCard, Badge, SubscribeBlock } from "@/components/ui";
-import { EditorialArt } from "@/components/art";
+import Image from "next/image";
 export function generateStaticParams() { return categories.map((c) => ({ slug: c.slug })); }
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params; const c = categories.find((x) => x.slug === slug); if (!c) return {};
@@ -33,7 +33,7 @@ export default async function Category({ params }: { params: Promise<{ slug: str
         </div>
       </div>
       <aside className="rounded-3xl border border-white/15 bg-white/5 p-7" aria-label="Section standard">
-        {lead && <figure className="relative aspect-[16/9] overflow-hidden rounded-2xl"><EditorialArt slug={lead.slug} title={lead.title} className="h-full w-full" /></figure>}
+        {lead && <figure className="relative aspect-[16/9] overflow-hidden rounded-2xl"><Image src={lead.image} alt={lead.imageAlt} fill sizes="(max-width: 1024px) 90vw, 480px" className="object-cover" /></figure>}
         <p className="mt-5 text-xs font-black tracking-[0.2em] text-gold-400 uppercase">The standard in this section</p>
         <ul className="mt-3 space-y-2 leading-relaxed text-slate-200">
           <li>✓ {refWording}</li>

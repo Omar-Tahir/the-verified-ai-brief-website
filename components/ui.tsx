@@ -1,4 +1,3 @@
-import { EditorialArt } from "@/components/art";
 import Image from "next/image";
 import Link from "next/link";
 import { articles, formatDate, type Article } from "@/lib/articles";
@@ -9,14 +8,12 @@ export function Badge({ verdict }: { verdict: Article["verdict"] }) {
     : <span className="inline-flex items-center gap-1.5 rounded-full bg-red-600 px-3 py-1 text-[11px] font-black tracking-[0.12em] text-white shadow">● REPORTED — DEVELOPING</span>;
 }
 
-export function ArticleCard({ article, priority = false, artVariant = "a" }: { article: Article; priority?: boolean; artVariant?: "a" | "b" | "c" }) {
+export function ArticleCard({ article, priority = false }: { article: Article; priority?: boolean }) {
   const watch = article.shortUrl ?? article.facebookUrl;
   return (
     <article className="group flex flex-col overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-[0_14px_40px_rgba(6,13,36,0.07)] transition duration-300 hover:-translate-y-1.5 hover:shadow-[0_28px_60px_rgba(6,13,36,0.16)]">
       <Link href={`/articles/${article.slug}`} className="relative block aspect-[16/9] overflow-hidden bg-navy-900" aria-label={article.title}>
-        {article.cover
-          ? <Image src={article.cover} alt={article.imageAlt} fill sizes="(max-width: 768px) 90vw, 420px" className="object-cover object-[50%_18%] transition duration-500 group-hover:scale-[1.03]" />
-          : <EditorialArt slug={article.slug} title={article.title} variant={artVariant} className="h-full w-full transition duration-500 group-hover:scale-[1.03]" />}
+        <Image src={article.image} alt={article.imageAlt} fill priority={priority} sizes="(max-width: 768px) 90vw, 420px" className="object-cover transition duration-500 group-hover:scale-[1.03]" />
       </Link>
       <div className="flex flex-1 flex-col gap-3 p-6">
         <div className="flex flex-wrap items-center gap-3"><Badge verdict={article.verdict} />

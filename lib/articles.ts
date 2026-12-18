@@ -28,9 +28,9 @@ export const articles: Article[] = [
     "updated": "2026-12-18",
     "category": "regulation",
     "categoryLabel": "AI Regulation",
-    "image": "/assets/nvidia-chips-china-cover.jpg",
+    "image": "/assets/landscape/nvidia-chips.jpg",
     "cover": "/assets/nvidia-chips-china-cover.jpg",
-    "imageAlt": "Reel cover: $1.2B banned Nvidia chips headline with REPORTED-DEVELOPING tag, The Verified AI Brief branding",
+    "imageAlt": "Cover art: $1.2B in banned Nvidia chips, reported and developing",
     "lede": "A June 2026 US State Department cable alleges an industrial-scale network moved at least $1.2 billion in restricted Nvidia chips to mainland China through Taiwan. Commerce Secretary Howard Lutnick told senators on 17 December 2026 that the reporting was \"fake news.\" No court has proven the $1.2 billion figure.",
     "keyFacts": [
       "Alleged amount: at least $1.2 billion in restricted chips and hardware over 18 months before June 2026.",
@@ -205,9 +205,9 @@ export const articles: Article[] = [
     "updated": "2026-12-18",
     "category": "safety",
     "categoryLabel": "AI Safety",
-    "image": "/assets/google-1b-kids-cover.jpg",
+    "image": "/assets/landscape/google-1b.jpg",
     "cover": "/assets/google-1b-kids-cover.jpg",
-    "imageAlt": "Reel cover: Google AI on for kids $1B headline with gold VERIFIED badge, The Verified AI Brief branding",
+    "imageAlt": "Cover art: Google $1B settlement over Gemini and under-13s",
     "lede": "The US Federal Trade Commission says Google turned its Gemini AI on by default for children under 13 without parents' consent. Google has agreed to pay $1 billion — the largest children's-privacy penalty ever — while disputing the FTC's characterisation and admitting nothing. A judge must still approve the deal.",
     "keyFacts": [
       "Penalty: $1 billion, the largest ever obtained for a COPPA Rule violation.",
@@ -1001,6 +1001,7 @@ export const corrections: Correction[] = [
 ];
 // Build-time validation (CLAUDE.md §6): fail on unlinked sources or <5 per article.
 for (const a of articles) {
+  if (!a.image.startsWith("/assets/landscape/") || !a.imageAlt) throw new Error(`${a.slug}: missing consistent landscape cover art`);
   if (a.sources.length < 5 || a.sources.length > 7) throw new Error(`${a.slug}: ${a.sources.length} sources, outside the 5-7 validation band`);
   for (const s of a.sources) if (!s.url || !/^https:\/\//.test(s.url)) throw new Error(`${a.slug}: source without URL (${s.publisher})`);
 }

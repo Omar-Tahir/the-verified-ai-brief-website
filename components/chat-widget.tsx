@@ -27,7 +27,7 @@ export default function ChatWidget() {
   }
 
   return (
-    <div className="fixed right-4 bottom-4 z-50 flex flex-col items-end gap-3 sm:right-6 sm:bottom-6">
+    <div className="fixed right-3 bottom-3 z-50 flex flex-col items-end gap-3 sm:right-6 sm:bottom-6">
       {open && (
         <section role="dialog" aria-label="Ask the verdicts chatbot" className="flex max-h-[min(620px,calc(100dvh-110px))] w-[min(400px,calc(100vw-32px))] flex-col overflow-hidden rounded-3xl bg-white shadow-[0_24px_70px_rgba(4,9,31,0.4)] ring-1 ring-navy-900/15">
           <header className="bg-navy-900 px-5 py-4 text-white">
@@ -63,7 +63,7 @@ export default function ChatWidget() {
           </div>
         </section>
       )}
-      <button onClick={() => setOpen(!open)} aria-expanded={open} aria-label={open ? "Close Ask the verdicts chat" : "Open Ask the verdicts chat"} className="min-h-12 rounded-full bg-navy-900 px-6 py-3 font-black text-white shadow-[0_16px_40px_rgba(4,9,31,0.45)] ring-2 ring-gold-400 transition hover:bg-navy-950">
+      <button onClick={() => setOpen(!open)} aria-expanded={open} aria-label={open ? "Close Ask the verdicts chat" : "Open Ask the verdicts chat"} className="min-h-11 rounded-full bg-navy-900 px-4 py-2.5 text-sm font-black text-white shadow-[0_16px_40px_rgba(4,9,31,0.45)] ring-2 ring-gold-400 transition hover:bg-navy-950 sm:min-h-12 sm:px-6 sm:py-3 sm:text-base">
         {open ? "Close ✕" : "✓ Ask the verdicts"}
       </button>
     </div>

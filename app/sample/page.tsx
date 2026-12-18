@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { getArticle, formatDate, readMins, type Article } from "@/lib/articles";
 import { Badge, SubscribeBlock } from "@/components/ui";
@@ -9,6 +10,7 @@ function IssueVerdict({ a, n }: { a: Article; n: number }) {
     <article className="mt-10 rounded-[24px] border border-slate-200 bg-white p-7 shadow-xl md:p-10">
       <p className="text-xs font-black tracking-[0.2em] text-gold-500 uppercase">Verdict {n} of 2 · {a.categoryLabel}</p>
       <div className="mt-4 flex flex-wrap items-center gap-3"><Badge verdict={a.verdict} /><span className="tabular text-sm font-bold text-slate-500">{formatDate(a.date)} · {readMins(a)} min read · {a.sources.length} linked references</span></div>
+      <figure className="relative mt-6 aspect-[16/9] overflow-hidden rounded-2xl"><Image src={a.image} alt={a.imageAlt} fill sizes="(max-width: 768px) 90vw, 720px" className="object-cover" /></figure>
       <h2 className="font-display mt-5 text-3xl leading-tight font-extrabold">{a.title}</h2>
       <p className="mt-4 text-lg leading-relaxed text-slate-700"><strong>Direct answer:</strong> {a.lede}</p>
       {a.analysis.map((para) => <p key={para.slice(0, 24)} className="mt-4 leading-[1.75] text-slate-600">{para}</p>)}

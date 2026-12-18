@@ -35,17 +35,17 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(org) }} />
         <Ticker />
         <header className="sticky top-0 z-40 bg-navy-900 text-white shadow-[0_18px_50px_rgba(4,9,31,0.35)] backdrop-blur">
-          <div className="mx-auto flex max-w-7xl items-center gap-4 px-5 py-4 lg:px-8">
-            <Link href="/" className="flex items-center gap-4">
-              <Image src="/assets/logo.png" alt="The Verified AI Brief gold shield logo" width={56} height={56} className="rounded-2xl ring-2 ring-gold-400/70" priority />
-              <span><span className="font-display block text-[clamp(20px,3vw,32px)] leading-none font-black tracking-tight">THE VERIFIED <span className="text-gold-400">AI BRIEF</span></span>
-              <span className="mt-1 block text-sm text-slate-300">AI news, verified before it&apos;s published.</span></span>
+          <div className="mx-auto flex max-w-7xl items-center gap-2.5 px-4 py-3 sm:gap-4 sm:px-5 sm:py-4 lg:px-8">
+            <Link href="/" className="flex min-w-0 items-center gap-2.5 sm:gap-4">
+              <Image src="/assets/logo.png" alt="The Verified AI Brief gold shield logo" width={56} height={56} className="h-10 w-10 shrink-0 rounded-xl ring-2 ring-gold-400/70 sm:h-14 sm:w-14 sm:rounded-2xl" priority />
+              <span><span className="font-display block text-[16px] leading-tight font-black tracking-tight whitespace-nowrap min-[420px]:text-[19px] sm:text-[clamp(20px,3vw,32px)] sm:leading-none">THE VERIFIED <span className="text-gold-400">AI BRIEF</span></span>
+              <span className="mt-1 hidden text-sm text-slate-300 sm:block">AI news, verified before it&apos;s published.</span></span>
             </Link>
-            <span className="ml-auto flex shrink-0 items-center gap-3"><a href={site.social.youtube} target="_blank" rel="noreferrer" className="hidden min-h-11 content-center rounded-full border border-white/30 px-5 py-2.5 font-black transition hover:border-gold-400 hover:text-gold-400 lg:block">▶ Watch daily</a><Link href="/#subscribe" className="min-h-11 content-center rounded-full bg-gold-400 px-5 py-2.5 font-black text-[#171200] transition hover:bg-white">Subscribe free</Link></span>
+            <span className="ml-auto flex shrink-0 items-center gap-3"><a href={site.social.youtube} target="_blank" rel="noreferrer" className="hidden min-h-11 content-center rounded-full border border-white/30 px-5 py-2.5 font-black transition hover:border-gold-400 hover:text-gold-400 lg:block">▶ Watch daily</a><Link href="/#subscribe" className="min-h-11 content-center rounded-full bg-gold-400 px-3.5 py-2 text-sm font-black whitespace-nowrap text-[#171200] transition hover:bg-white sm:px-5 sm:py-2.5 sm:text-base">Subscribe free</Link></span>
           </div>
           <nav aria-label="Primary" className="border-t border-white/10">
-            <div className="mx-auto flex max-w-7xl gap-7 overflow-x-auto px-5 py-3 lg:px-8">
-              {nav.map(([label, href]) => <Link key={href} href={href} className="text-[15px] font-bold whitespace-nowrap hover:text-gold-400">{label}</Link>)}
+            <div className="mx-auto flex max-w-7xl gap-5 overflow-x-auto px-4 py-2.5 [scrollbar-width:none] sm:gap-7 sm:px-5 sm:py-3 lg:px-8 [&::-webkit-scrollbar]:hidden">
+              {nav.map(([label, href]) => <Link key={href} href={href} className="py-1 text-sm font-bold whitespace-nowrap hover:text-gold-400 sm:text-[15px]">{label}</Link>)}
             </div>
           </nav>
         </header>

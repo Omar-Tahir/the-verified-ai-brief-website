@@ -1,4 +1,4 @@
-import { EditorialArt } from "@/components/art";
+import Image from "next/image";
 import Link from "next/link";
 import { articles, categories } from "@/lib/articles";
 import { ArticleCard, Badge, MostWatched, NewsletterForm, SubscribeBlock } from "@/components/ui";
@@ -24,7 +24,7 @@ export default function Home() {
             <article className="rounded-[24px] border border-slate-200 bg-white p-6 shadow-[0_30px_70px_rgba(6,13,36,0.14)]" aria-label="Sample verdict">
               <p className="text-xs font-black tracking-[0.2em] text-slate-400 uppercase">Sample verdict · Top story</p>
               <div className="relative mt-4 aspect-[16/9] overflow-hidden rounded-2xl">
-                <EditorialArt slug={top.slug} title={top.title} className="h-full w-full" />
+                <Image src={top.image} alt={top.imageAlt} fill priority sizes="(max-width: 1024px) 90vw, 560px" className="object-cover" />
               </div>
               <div className="mt-5"><Badge verdict={top.verdict} /></div>
               <h2 className="font-display mt-3 text-2xl leading-tight font-extrabold"><Link href={`/articles/${top.slug}`} className="hover:underline decoration-gold-400 decoration-4 underline-offset-4">{top.title}</Link></h2>

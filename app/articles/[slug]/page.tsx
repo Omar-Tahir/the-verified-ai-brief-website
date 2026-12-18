@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import { EditorialArt } from "@/components/art";
 import { corrections } from "@/lib/articles";
 import Image from "next/image";
 import Link from "next/link";
@@ -53,9 +52,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
                 <a href={`https://x.com/intent/post?text=${encodeURIComponent(a.title + " — verdict: " + a.verdict)}&url=${encodeURIComponent("https://theverifiedaibrief.com/articles/" + a.slug)}`} target="_blank" rel="noreferrer" className="rounded-full border border-white/30 px-6 py-3 font-black hover:border-gold-400 hover:text-gold-400">Share on X</a>
               </div>
             </div>
-            {a.cover
-              ? <figure className="relative mx-auto aspect-[9/16] w-full max-w-[400px] overflow-hidden rounded-[24px] shadow-2xl ring-1 ring-slate-200 justify-self-center"><Image src={a.cover} alt={a.imageAlt} fill sizes="(max-width: 1024px) 90vw, 400px" className="object-cover" /></figure>
-              : <figure className="relative mx-auto aspect-[16/9] w-full overflow-hidden rounded-[24px] shadow-2xl ring-1 ring-slate-200"><EditorialArt slug={a.slug} title={a.title} className="h-full w-full" /></figure>}
+            <figure className="relative mx-auto aspect-[16/9] w-full overflow-hidden rounded-[24px] shadow-2xl ring-1 ring-slate-200 self-center"><Image src={a.image} alt={a.imageAlt} fill priority sizes="(max-width: 1024px) 90vw, 520px" className="object-cover" /></figure>
           </div>
         </header>
 
