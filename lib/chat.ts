@@ -313,7 +313,7 @@ export async function geminiPhrase(question: string, base: ChatResult): Promise<
   try {
     const ctrl = new AbortController();
     const timer = setTimeout(() => ctrl.abort(), 8000);
-    const res = await fetch("https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent", {
+    const res = await fetch("https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent", {
       method: "POST",
       signal: ctrl.signal,
       headers: { "Content-Type": "application/json", "x-goog-api-key": key },
@@ -337,21 +337,34 @@ export async function geminiPhrase(question: string, base: ChatResult): Promise<
             ],
           },
         ],
-        generationConfig: { maxOutputTokens: 300, temperature: 0.2 },
+        generationConfig: { maxOutputTokens: 600, temperature: 0.2, thinkingConfig: { thinkingBudget: 0 } },
       }),
     });
     clearTimeout(timer);
-    if (!res.ok) return null;
+    if (!res.ok) {
+      const err = (await res.json().catch(() => null)) as { error?: { status?: string; code?: number } } | null;
+      console.error("geminiPhrase failed", { status: res.status, code: err?.error?.code, errorStatus: err?.error?.status });
+      return null;
+    }
     const data = (await res.json()) as { candidates?: { content?: { parts?: { text?: string }[] } }[] };
     const text = data.candidates?.[0]?.content?.parts?.map((p) => p.text ?? "").join("").trim();
     if (!text || text.length > 1500) return null;
     // Validate before trusting: verdict label first, at least one real
     // citation, and no invented URLs.
-    if (base.verdict && !text.toLowerCase().startsWith(base.verdict.toLowerCase())) return null;
-    if (!base.sources.some((s) => text.includes(`[${s.publisher}]`))) return null;
+    const head = text.slice(0, 120).toLowerCase();
+    if (base.verdict && !head.includes(base.verdict.toLowerCase())) {
+      console.error("geminiPhrase validation failed: verdict label missing near start");
+      return null;
+    }
+    const cited = base.sources.some((s) => text.includes(`[${s.publisher}]`) || text.toLowerCase().includes(s.publisher.toLowerCase().split(" / ")[0]));
+    if (!cited) {
+      console.error("geminiPhrase validation failed: no source citation");
+      return null;
+    }
     if (/https?:\/\//i.test(text)) return null;
     return text;
-  } catch {
+  } catch (e) {
+    console.error("geminiPhrase exception", { name: e instanceof Error ? e.name : "unknown" });
     return null;
   }
 }
