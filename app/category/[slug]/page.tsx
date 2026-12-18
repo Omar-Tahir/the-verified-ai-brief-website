@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { articles, categories } from "@/lib/articles";
-import { ArticleCard } from "@/components/ui";
+import { ArticleCard, SubscribeBlock } from "@/components/ui";
 export function generateStaticParams() { return categories.map((c) => ({ slug: c.slug })); }
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params; const c = categories.find((x) => x.slug === slug); if (!c) return {};
@@ -19,5 +19,5 @@ export default async function Category({ params }: { params: Promise<{ slug: str
     <section className="mx-auto max-w-7xl px-5 py-16 lg:px-8">
       {list.length ? <div className="grid gap-7 md:grid-cols-2 xl:grid-cols-3">{list.map((a) => <ArticleCard key={a.slug} article={a} />)}</div>
       : <p className="text-lg text-slate-600">No verdicts in this section yet.</p>}
-    </section></main>;
+    </section><section className="mx-auto max-w-7xl px-5 pb-20 lg:px-8"><SubscribeBlock /></section></main>;
 }

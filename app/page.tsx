@@ -1,43 +1,40 @@
 import Image from "next/image";
 import Link from "next/link";
 import { articles, categories } from "@/lib/articles";
-import { ArticleCard, Badge, MostWatched, NewsletterForm } from "@/components/ui";
+import { ArticleCard, Badge, MostWatched, NewsletterForm, SubscribeBlock } from "@/components/ui";
 
 export default function Home() {
   const top = articles.find((a) => a.slug === "stubb-trump-ai-rules")!;
-  const latest = articles.slice(0, 6);
+  const rest = articles.filter((a) => a.slug !== top.slug);
   return (
     <main>
       <section className="border-b border-slate-200 bg-[linear-gradient(180deg,#ffffff,#f2f4fa)]">
         <div className="mx-auto max-w-7xl px-5 py-10 lg:px-8 lg:py-14">
-          <article className="rise grid items-center gap-10 lg:grid-cols-[1.15fr_0.85fr]">
+          <div className="rise grid items-center gap-10 lg:grid-cols-[1.1fr_0.9fr]">
             <div>
-              <p className="text-xs font-black tracking-[0.2em] text-gold-500 uppercase">Top story</p>
-              <div className="mt-4"><Badge verdict={top.verdict} /></div>
-              <h1 className="font-display mt-5 max-w-2xl text-[clamp(32px,4.2vw,48px)] leading-[1.05] font-black text-navy-900">{top.title}</h1>
-              <p className="mt-5 max-w-xl text-lg leading-relaxed text-slate-600">{top.lede}</p>
-              <div className="mt-8 flex flex-wrap gap-3">
-                <Link href={`/articles/${top.slug}`} className="rounded-full bg-navy-900 px-7 py-3.5 font-black text-white transition hover:bg-gold-400 hover:text-[#171200]">Read the verdict</Link>
-                <a href={top.shortUrl} target="_blank" rel="noreferrer" className="rounded-full border border-slate-300 bg-white px-7 py-3.5 font-black text-navy-900 transition hover:border-gold-400">▶ Watch the Short</a>
+              <p className="text-xs font-black tracking-[0.2em] text-gold-500 uppercase">For busy professionals &amp; founders</p>
+              <h1 className="font-display mt-4 max-w-2xl text-[clamp(34px,4.6vw,54px)] leading-[1.02] font-black text-navy-900">AI news without the hype. <span className="text-gold-500">Verified before it&apos;s published.</span></h1>
+              <p className="mt-5 max-w-xl text-lg leading-relaxed text-slate-600">Two stories a day, checked claim by claim against primary sources. Every story carries a verdict — <strong>CONFIRMED</strong> or <strong>REPORTED — DEVELOPING</strong> — so you know what&apos;s proven before you act on it.</p>
+              <div id="subscribe" className="mt-8 max-w-xl scroll-mt-40"><NewsletterForm id="nl-hero" /></div>
+              <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm font-bold text-slate-600">
+                <li>✓ Primary sources first</li><li>✓ 5–7 references per story</li><li>✓ Allegations labelled</li>
+                <li><Link href="/corrections" className="underline decoration-gold-400 decoration-2 underline-offset-4">✓ Corrections in public</Link></li>
+              </ul>
+            </div>
+            <article className="rounded-[24px] border border-slate-200 bg-white p-6 shadow-[0_30px_70px_rgba(6,13,36,0.14)]" aria-label="Sample verdict">
+              <p className="text-xs font-black tracking-[0.2em] text-slate-400 uppercase">Sample verdict · Top story</p>
+              <div className="relative mt-4 aspect-[16/9] overflow-hidden rounded-2xl">
+                <Image src={top.image} alt={top.imageAlt} fill priority sizes="(max-width:1024px) 100vw,40vw" className="object-cover" />
               </div>
-              <dl className="mt-10 grid max-w-xl grid-cols-3 divide-x divide-slate-200 border-y border-slate-200 py-5">
-                {[["5–7", "References per story"], ["2", "Verified Shorts daily"], ["0", "Allegations as fact"]].map(([v, k]) => (
-                  <div key={k} className="px-4 first:pl-0"><dt className="sr-only">{k}</dt><dd className="font-display text-3xl font-black text-navy-900">{v}</dd><dd className="mt-1 text-[13px] leading-snug font-semibold text-slate-500">{k}</dd></div>
-                ))}
-              </dl>
-            </div>
-            <figure className="relative mx-auto aspect-[9/16] w-full max-w-[320px] overflow-hidden rounded-[24px] bg-mist shadow-[0_30px_70px_rgba(6,13,36,0.28)] ring-1 ring-slate-200">
-              <Image src={top.image} alt={top.imageAlt} fill priority sizes="320px" className="object-contain" />
-            </figure>
-          </article>
-          <section className="mt-12 grid items-center gap-6 rounded-[24px] border border-slate-200 bg-white p-7 shadow-[0_16px_45px_rgba(6,13,36,0.07)] md:grid-cols-[1fr_1.2fr] md:p-9" aria-label="Free newsletter">
-            <div>
-              <p className="text-xs font-black tracking-[0.2em] text-gold-500 uppercase">Free newsletter</p>
-              <h2 className="font-display mt-2 text-[clamp(24px,3vw,32px)] font-black text-navy-900">The verdict, before the noise.</h2>
-              <p className="mt-2 leading-relaxed text-slate-600">Two verified AI stories a day. What happened, what&apos;s proven, what isn&apos;t. <Link href="/how-we-verify" className="font-black text-navy-800 underline decoration-gold-400 decoration-2 underline-offset-4">Not first. Verified.</Link></p>
-            </div>
-            <NewsletterForm />
-          </section>
+              <div className="mt-5"><Badge verdict={top.verdict} /></div>
+              <h2 className="font-display mt-3 text-2xl leading-tight font-extrabold"><Link href={`/articles/${top.slug}`} className="hover:underline decoration-gold-400 decoration-4 underline-offset-4">{top.title}</Link></h2>
+              <p className="mt-3 leading-relaxed text-slate-600">{top.lede}</p>
+              <div className="mt-5 flex flex-wrap gap-3">
+                <Link href={`/articles/${top.slug}`} className="min-h-11 content-center rounded-full bg-navy-900 px-6 py-3 font-black text-white transition hover:bg-gold-400 hover:text-[#171200]">Read the verdict</Link>
+                <Link href="/sample" className="min-h-11 content-center rounded-full border border-slate-300 px-6 py-3 font-black text-navy-900 transition hover:border-gold-400">Sample issue</Link>
+              </div>
+            </article>
+          </div>
         </div>
       </section>
 
@@ -45,30 +42,32 @@ export default function Home() {
         <div className="flex flex-wrap items-end justify-between gap-6">
           <div><p className="text-xs font-black tracking-[0.2em] text-gold-500 uppercase">Claim by claim</p>
           <h2 id="latest" className="font-display mt-2 text-[clamp(30px,3.6vw,44px)] font-black">Latest verdicts</h2></div>
-          <p className="max-w-md leading-relaxed text-slate-600">Conflict, money, jobs, bans, lawsuits and cheating — the AI stories that affect people, with a verdict on every one.</p>
+          <p className="max-w-md leading-relaxed text-slate-600">Lawsuits, regulation, jobs and cheating — the AI stories that affect people, with a verdict on every one.</p>
         </div>
         <nav aria-label="Categories" className="mt-8 flex flex-wrap gap-3">
-          {categories.map((c) => <Link key={c.slug} href={`/category/${c.slug}`} className="rounded-full border border-slate-300 bg-white px-5 py-2.5 font-black transition hover:border-navy-900 hover:bg-navy-900 hover:text-white">{c.label}</Link>)}
-          <Link href="/search" className="rounded-full bg-navy-900 px-5 py-2.5 font-black text-white">⌕ Search verdicts</Link>
+          {categories.map((c) => <Link key={c.slug} href={`/category/${c.slug}`} className="min-h-11 content-center rounded-full border border-slate-300 bg-white px-5 py-2.5 font-black transition hover:border-navy-900 hover:bg-navy-900 hover:text-white">{c.label}</Link>)}
+          <Link href="/search" className="min-h-11 content-center rounded-full bg-navy-900 px-5 py-2.5 font-black text-white">⌕ Search verdicts</Link>
         </nav>
         <div className="mt-10 grid gap-7 md:grid-cols-2 xl:grid-cols-3">
-          {latest.map((a, i) => <ArticleCard key={a.slug} article={a} priority={i < 3} />)}
-        </div>
-      </section>
-
-      <section className="mx-auto max-w-7xl px-5 pb-16 lg:px-8"><MostWatched /></section>
-
-      <section className="mx-auto max-w-7xl px-5 pb-20 lg:px-8">
-        <div className="grid gap-7 md:grid-cols-2 xl:grid-cols-3">
-          {articles.slice(6).map((a) => <ArticleCard key={a.slug} article={a} />)}
+          {rest.map((a, i) => <ArticleCard key={a.slug} article={a} priority={i < 3} />)}
           <section className="flex flex-col justify-center rounded-3xl bg-navy-900 p-8 text-white shadow-2xl">
             <p className="text-xs font-black tracking-[0.2em] text-gold-400 uppercase">Corrections promise</p>
             <h2 className="font-display mt-3 text-3xl font-black">Spot an error? We fix it in public.</h2>
             <p className="mt-4 leading-relaxed text-slate-300">Material errors are corrected transparently, with the change stated — not silently edited away.</p>
+            <ul className="mt-5 space-y-2.5 leading-relaxed text-slate-200"><li>✓ Verdict on every story, claim by claim</li><li>✓ Primary sources named, allegations labelled</li><li>✓ What is not confirmed, stated plainly</li></ul>
             <Link href="/corrections" className="mt-6 font-black text-gold-400">Our corrections policy →</Link>
+          </section>
+          <section className="flex flex-col justify-center rounded-3xl border border-slate-200 bg-white p-8 shadow-xl">
+            <p className="text-xs font-black tracking-[0.2em] text-gold-500 uppercase">Sample issue</p>
+            <h2 className="font-display mt-3 text-3xl font-black">See exactly what lands in your inbox.</h2>
+            <p className="mt-4 leading-relaxed text-slate-600">One full verdict, formatted as the free daily briefing — direct answer, claim checks, what is not confirmed, sources.</p>
+            <Link href="/sample" className="mt-6 font-black text-navy-800 hover:text-gold-500">Read the sample →</Link>
           </section>
         </div>
       </section>
+
+      <section className="mx-auto max-w-7xl px-5 pb-16 lg:px-8"><MostWatched /></section>
+      <section className="mx-auto max-w-7xl px-5 pb-20 lg:px-8"><SubscribeBlock /></section>
     </main>
   );
 }

@@ -4,69 +4,83 @@ import { articles, formatDate, type Article } from "@/lib/articles";
 
 export function Badge({ verdict }: { verdict: Article["verdict"] }) {
   return verdict === "CONFIRMED"
-    ? <span className="inline-flex items-center gap-1.5 rounded-full bg-gold-400 px-3 py-1 text-[11px] font-black tracking-[0.12em] text-[#1a1400]">✓ CONFIRMED</span>
-    : <span className="inline-flex items-center gap-1.5 rounded-full bg-red-600 px-3 py-1 text-[11px] font-black tracking-[0.12em] text-white">● REPORTED — DEVELOPING</span>;
+    ? <span className="inline-flex items-center gap-1.5 rounded-full bg-gold-400 px-3 py-1 text-[11px] font-black tracking-[0.12em] text-[#1a1400] shadow">✓ CONFIRMED</span>
+    : <span className="inline-flex items-center gap-1.5 rounded-full bg-red-600 px-3 py-1 text-[11px] font-black tracking-[0.12em] text-white shadow">● REPORTED — DEVELOPING</span>;
 }
 
 export function ArticleCard({ article, priority = false }: { article: Article; priority?: boolean }) {
+  const watch = article.shortUrl ?? article.facebookUrl;
   return (
     <article className="group flex flex-col overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-[0_14px_40px_rgba(6,13,36,0.07)] transition duration-300 hover:-translate-y-1.5 hover:shadow-[0_28px_60px_rgba(6,13,36,0.16)]">
-      <Link href={`/articles/${article.slug}`} className="relative block aspect-[4/3] overflow-hidden bg-[linear-gradient(160deg,#eef1f9,#dfe6f5)] p-4" aria-label={article.title}>
+      <Link href={`/articles/${article.slug}`} className="relative block aspect-[16/9] overflow-hidden bg-navy-900" aria-label={article.title}>
         <Image src={article.image} alt={article.imageAlt} fill sizes="(max-width:768px) 100vw,(max-width:1200px) 50vw,33vw" priority={priority}
-          className="object-contain drop-shadow-[0_16px_24px_rgba(6,13,36,0.28)] transition duration-500 group-hover:scale-[1.03]" />
-        <span className="absolute bottom-3 left-3"><Badge verdict={article.verdict} /></span>
+          className="object-cover transition duration-500 group-hover:scale-[1.03]" />
       </Link>
       <div className="flex flex-1 flex-col gap-3 p-6">
-        <p className="text-xs font-bold tracking-[0.14em] text-slate-500 uppercase">
-          <Link className="text-navy-700 hover:text-gold-500" href={`/category/${article.category}`}>{article.categoryLabel}</Link>
-          <span aria-hidden> · </span><time dateTime={article.date}>{formatDate(article.date)}</time>
-        </p>
+        <div className="flex flex-wrap items-center gap-3"><Badge verdict={article.verdict} />
+          <p className="text-xs font-bold tracking-[0.14em] text-slate-500 uppercase">
+            <Link className="text-navy-700 hover:text-gold-500" href={`/category/${article.category}`}>{article.categoryLabel}</Link>
+            <span aria-hidden> · </span><time dateTime={article.date}>{formatDate(article.date)}</time>
+          </p></div>
         <h3 className="font-display text-[22px] leading-[1.15] font-extrabold">
           <Link href={`/articles/${article.slug}`} className="hover:underline decoration-gold-400 decoration-4 underline-offset-4">{article.title}</Link>
         </h3>
         <p className="flex-1 leading-relaxed text-slate-600">{article.lede}</p>
         <div className="flex items-center justify-between border-t border-slate-100 pt-4">
           <Link href={`/articles/${article.slug}`} className="font-black text-navy-800 hover:text-gold-500">Read the verdict →</Link>
-          {article.shortUrl && <a href={article.shortUrl} target="_blank" rel="noreferrer" className="text-sm font-bold text-slate-500 hover:text-navy-800">▶ Short</a>}
+          {watch && <a href={watch} target="_blank" rel="noreferrer" className="min-h-11 content-center text-sm font-bold text-slate-500 hover:text-navy-800">▶ Watch</a>}
         </div>
       </div>
     </article>
   );
 }
 
-export function NewsletterForm({ dark = false }: { dark?: boolean }) {
+let formSeq = 0;
+export function NewsletterForm({ dark = false, id }: { dark?: boolean; id?: string }) {
+  const fid = id ?? `nl-${++formSeq}`;
   return (
     <form action="/api/newsletter" method="post" className="w-full">
-      <label className="sr-only" htmlFor={dark ? "nl-dark" : "nl-light"}>Email address</label>
-      <div className={`flex flex-col gap-3 sm:flex-row ${dark ? "" : ""}`}>
-        <input id={dark ? "nl-dark" : "nl-light"} name="email" type="email" required autoComplete="email" placeholder="you@example.com"
-          className="min-w-0 flex-1 rounded-full border border-slate-300 bg-white px-5 py-3.5 text-slate-900 outline-none placeholder:text-slate-400 focus:ring-4 focus:ring-gold-400/50" />
+      <label className="sr-only" htmlFor={fid}>Email address</label>
+      <div className="flex flex-col gap-3 sm:flex-row">
+        <input id={fid} name="email" type="email" required autoComplete="email" placeholder="you@example.com"
+          className="min-h-12 min-w-0 flex-1 rounded-full border border-slate-300 bg-white px-5 py-3.5 text-slate-900 outline-none placeholder:text-slate-400 focus:ring-4 focus:ring-gold-400/50" />
         <input name="website" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden="true" />
-        <button className="rounded-full bg-navy-900 px-7 py-3.5 font-black text-white transition hover:bg-gold-400 hover:text-[#171200]">Get free verdicts</button>
+        <button className={`min-h-12 shrink-0 rounded-full px-7 py-3.5 font-black transition ${dark ? "bg-gold-400 text-[#171200] hover:bg-white" : "bg-navy-900 text-white hover:bg-gold-400 hover:text-[#171200]"}`}>Get free verdicts</button>
       </div>
-      <p className={`mt-3 text-sm ${dark ? "text-slate-300" : "text-slate-500"}`}>Free daily briefing. No spam, unsubscribe anytime. Paid tier comes later — only after the free list earns it.</p>
+      <p className={`mt-3 text-sm ${dark ? "text-slate-300" : "text-slate-500"}`}>Free daily briefing. No spam, unsubscribe anytime.</p>
     </form>
   );
 }
 
-export function MostWatched() {
-  const top = [...articles].filter((a) => a.views).sort((a, b) => (b.views ?? 0) - (a.views ?? 0));
+export function SubscribeBlock({ id }: { id?: string }) {
   return (
-    <section aria-labelledby="most-watched" className="overflow-hidden rounded-[28px] bg-navy-900 text-white shadow-2xl">
+    <section id={id} className="scroll-mt-40 rounded-[24px] border border-slate-200 bg-white p-7 shadow-[0_16px_45px_rgba(6,13,36,0.07)] md:p-9" aria-label="Free newsletter">
+      <p className="text-xs font-black tracking-[0.2em] text-gold-500 uppercase">Free newsletter</p>
+      <h2 className="font-display mt-2 text-[clamp(24px,3vw,32px)] font-black text-navy-900">The verdict, before the noise.</h2>
+      <p className="mt-2 mb-6 leading-relaxed text-slate-600">Two verified AI stories a day for busy professionals and founders — what happened, what&apos;s proven, what isn&apos;t. <Link href="/sample" className="font-black text-navy-800 underline decoration-gold-400 decoration-2 underline-offset-4">Read a sample issue</Link></p>
+      <NewsletterForm />
+    </section>
+  );
+}
+
+export function MostWatched() {
+  const picks = ["stubb-trump-ai-rules", "characterai-chats-sale", "jensen-huang-one-dollar-salary", "states-sue-ai-giants"]
+    .map((s) => articles.find((a) => a.slug === s)!).filter(Boolean);
+  return (
+    <section aria-labelledby="editors-picks" className="overflow-hidden rounded-[28px] bg-navy-900 text-white shadow-2xl">
       <div className="grid md:grid-cols-[1fr_1.6fr]">
         <div className="p-8 md:p-10">
-          <p className="text-xs font-black tracking-[0.18em] text-gold-400 uppercase">Audience signal</p>
-          <h2 id="most-watched" className="font-display mt-3 text-4xl font-black">Most watched</h2>
-          <p className="mt-4 leading-relaxed text-slate-300">Facebook views as of 17 Dec 2026. Conflict plus a famous name is what travels — so that is what we verify first.</p>
+          <p className="text-xs font-black tracking-[0.18em] text-gold-400 uppercase">Start here</p>
+          <h2 id="editors-picks" className="font-display mt-3 text-4xl font-black">Editor&apos;s picks</h2>
+          <p className="mt-4 leading-relaxed text-slate-300">The four verdicts that show the standard best: a primary filing, a court record, a leaked draft labelled as one, and a claim we refused to upgrade.</p>
         </div>
         <ol className="divide-y divide-white/10">
-          {top.map((a, i) => (
+          {picks.map((a, i) => (
             <li key={a.slug}>
-              <Link href={`/articles/${a.slug}`} className="flex items-center gap-5 p-6 transition hover:bg-white/5 md:px-10">
+              <Link href={`/articles/${a.slug}`} className="flex min-h-11 items-center gap-5 p-6 transition hover:bg-white/5 md:px-10">
                 <span className="font-display text-4xl font-black text-gold-400">{i + 1}</span>
                 <span className="flex-1"><span className="block font-display text-lg leading-snug font-extrabold">{a.title}</span>
-                <span className="text-sm text-slate-400">{formatDate(a.date)} · {a.verdict}</span></span>
-                <span className="text-right"><span className="font-display block text-2xl font-black">{a.views?.toLocaleString()}</span><span className="text-xs tracking-widest text-slate-400 uppercase">views</span></span>
+                <span className="text-sm text-slate-400">{formatDate(a.date)} · {a.verdict} · {a.sources.length} references</span></span>
               </Link>
             </li>
           ))}

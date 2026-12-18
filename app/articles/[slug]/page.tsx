@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { articles, formatDate, getArticle } from "@/lib/articles";
+import { articles, formatDate, getArticle, readMins } from "@/lib/articles";
 import { ArticleCard, Badge, NewsletterForm } from "@/components/ui";
 
 export function generateStaticParams() { return articles.map((a) => ({ slug: a.slug })); }
@@ -17,7 +17,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
   const { slug } = await params; const a = getArticle(slug); if (!a) notFound();
   const related = articles.filter((x) => x.slug !== a.slug).slice(0, 3);
   const schema = { "@context": "https://schema.org", "@type": "NewsArticle", headline: a.title, description: a.lede,
-    datePublished: a.date, dateModified: a.date, image: [`https://theverifiedaibrief.com${a.image}`],
+    datePublished: a.date, dateModified: a.updated, image: [`https://theverifiedaibrief.com${a.image}`],
     author: { "@type": "Organization", name: "The Verified AI Brief" },
     publisher: { "@type": "NewsMediaOrganization", name: "The Verified AI Brief", logo: { "@type": "ImageObject", url: "https://theverifiedaibrief.com/assets/logo.png" } },
     mainEntityOfPage: `https://theverifiedaibrief.com/articles/${a.slug}` };
@@ -39,15 +39,15 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
               <div className="mt-6"><Badge verdict={a.verdict} /></div>
               <h1 className="font-display mt-5 text-[clamp(32px,4.5vw,52px)] leading-[0.98] font-black">{a.title}</h1>
               <p className="mt-6 max-w-3xl text-xl leading-relaxed text-slate-300">{a.lede}</p>
-              <p className="mt-7 text-sm font-bold tracking-wide text-slate-400 uppercase">The Verified AI Brief · <time dateTime={a.date}>{formatDate(a.date)}</time></p>
+              <p className="mt-7 text-sm font-bold tracking-wide text-slate-400 uppercase">By The Verified AI Brief Editorial · <time dateTime={a.date}>{formatDate(a.date)}</time> · Updated <time dateTime={a.updated}>{formatDate(a.updated)}</time> · {readMins(a)} min read</p>
               <div className="mt-8 flex flex-wrap gap-3">
                 {a.shortUrl && <a href={a.shortUrl} target="_blank" rel="noreferrer" className="rounded-full bg-gold-400 px-6 py-3 font-black text-[#171200] hover:bg-white">▶ Watch the Short</a>}
                 {a.facebookUrl && <a href={a.facebookUrl} target="_blank" rel="noreferrer" className="rounded-full border border-white/30 px-6 py-3 font-black hover:border-gold-400 hover:text-gold-400">Watch on Facebook</a>}
                 <a href={`https://x.com/intent/post?text=${encodeURIComponent(a.title + " — verdict: " + a.verdict)}&url=${encodeURIComponent("https://theverifiedaibrief.com/articles/" + a.slug)}`} target="_blank" rel="noreferrer" className="rounded-full border border-white/30 px-6 py-3 font-black hover:border-gold-400 hover:text-gold-400">Share on X</a>
               </div>
             </div>
-            <figure className="relative mx-auto aspect-[9/16] w-full max-w-[340px] overflow-hidden rounded-[24px] bg-mist shadow-2xl ring-1 ring-slate-200">
-              <Image src={a.image} alt={a.imageAlt} fill priority sizes="(max-width:1024px) 100vw,35vw" className="object-contain" />
+            <figure className="relative mx-auto aspect-[16/9] w-full overflow-hidden rounded-[24px] bg-mist shadow-2xl ring-1 ring-slate-200">
+              <Image src={a.image} alt={a.imageAlt} fill priority sizes="(max-width:1024px) 100vw,35vw" className="object-cover" />
             </figure>
           </div>
         </header>
@@ -78,7 +78,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
             </section>
 
             <section aria-labelledby="sources" className="mt-12">
-              <h2 id="sources" className="font-display text-4xl font-black">Sources</h2>
+              <h2 id="sources" className="font-display text-4xl font-black">Sources</h2><p className="mt-3 text-slate-600">{a.sources.length} references checked for this story, primary source first. Where a publisher link is available it is linked directly; otherwise the outlet and date are named.</p>
               <ol className="mt-6 space-y-4">
                 {a.sources.map((s, i) => (
                   <li key={s.label} className="flex gap-4 rounded-2xl bg-white p-6 shadow">
@@ -91,7 +91,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
             </section>
           </div>
 
-          <aside className="space-y-7 lg:sticky lg:top-8 lg:self-start">
+          <aside className="space-y-7 lg:sticky lg:top-44 lg:self-start">
             <section className="rounded-3xl bg-navy-900 p-8 text-white shadow-2xl">
               <p className="text-xs font-black tracking-[0.2em] text-gold-400 uppercase">Free newsletter</p>
               <h2 className="font-display mt-3 text-3xl font-black">Get the next verdict first.</h2>

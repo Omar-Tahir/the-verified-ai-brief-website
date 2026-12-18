@@ -12,6 +12,7 @@ const nextConfig: NextConfig = {
     {key:"Cross-Origin-Opener-Policy",value:"same-origin"}
   ]}]},
   async redirects(){return [
+    {source:"/category/bans",destination:"/category/regulation",permanent:true},
     {source:"/about.html",destination:"/about",permanent:true},
     {source:"/contact.html",destination:"/contact",permanent:true},
     {source:"/privacy.html",destination:"/privacy",permanent:true},
