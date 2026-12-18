@@ -3,7 +3,7 @@ export const site = {
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://theverifiedaibrief.com",
   // Domain mailbox is the public identity; setup (SPF/DKIM/DMARC) is an owner launch step.
   email: "editor@theverifiedaibrief.com",
-  emailLive: false,
+  emailLive: true,
   social: {
     youtube: "https://www.youtube.com/@TheVerifiedAIBrief",
     youtubeLabel: "YouTube — @TheVerifiedAIBrief",
@@ -16,7 +16,7 @@ export const site = {
   legal: {
     entity: null as string | null, // PENDING OWNER INPUT: legal entity name
     jurisdiction: null as string | null, // PENDING OWNER INPUT: governing jurisdiction
-    emailProcessor: null as string | null, // PENDING OWNER INPUT: newsletter/email processor
+    emailProcessor: "Resend",
     hostingProcessor: "Vercel",
     effectiveDate: "18 December 2026",
   },
