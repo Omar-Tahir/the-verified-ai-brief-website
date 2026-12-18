@@ -31,6 +31,8 @@ export const articles: Article[] = [
     "image": "/assets/landscape/nvidia-chips.jpg",
     "cover": "/assets/nvidia-chips-china-cover.jpg",
     "imageAlt": "Cover art: $1.2B in banned Nvidia chips, reported and developing",
+    "shortUrl": "https://youtube.com/shorts/frkZ0dYbiYo",
+    "facebookUrl": "https://www.facebook.com/reel/1845799230062565/",
     "lede": "A June 2026 US State Department cable alleges an industrial-scale network moved at least $1.2 billion in restricted Nvidia chips to mainland China through Taiwan. Commerce Secretary Howard Lutnick told senators on 17 December 2026 that the reporting was \"fake news.\" No court has proven the $1.2 billion figure.",
     "keyFacts": [
       "Alleged amount: at least $1.2 billion in restricted chips and hardware over 18 months before June 2026.",
@@ -208,6 +210,7 @@ export const articles: Article[] = [
     "image": "/assets/landscape/google-1b.jpg",
     "cover": "/assets/google-1b-kids-cover.jpg",
     "imageAlt": "Cover art: Google $1B settlement over Gemini and under-13s",
+    "facebookUrl": "https://www.facebook.com/reel/1177284488356981/",
     "lede": "The US Federal Trade Commission says Google turned its Gemini AI on by default for children under 13 without parents' consent. Google has agreed to pay $1 billion — the largest children's-privacy penalty ever — while disputing the FTC's characterisation and admitting nothing. A judge must still approve the deal.",
     "keyFacts": [
       "Penalty: $1 billion, the largest ever obtained for a COPPA Rule violation.",
