@@ -6,6 +6,7 @@ import "./globals.css";
 import Ticker from "@/components/ticker";
 import { site } from "@/lib/config";
 import { NewsletterForm } from "@/components/ui";
+import ChatWidget from "@/components/chat-widget";
 
 const archivo = Archivo({ subsets: ["latin"], variable: "--font-archivo", display: "swap" });
 const serif = Source_Serif_4({ subsets: ["latin"], variable: "--font-serif", display: "swap", weight: ["600","700","800"] });
@@ -75,6 +76,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </div>
           <div className="border-t border-white/10 py-6 text-center text-sm">© {new Date().getFullYear()} The Verified AI Brief · AI news, verified before it&apos;s published.</div>
         </footer>
+        <ChatWidget />
       </body>
     </html>
   );
