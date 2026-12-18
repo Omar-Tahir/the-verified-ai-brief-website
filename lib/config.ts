@@ -13,6 +13,8 @@ export const site = {
     facebookLabel: "Facebook — The Verified AI Brief",
     x: "https://x.com/TheVABriefAI",
     xLabel: "X — @TheVABriefAI",
+    instagram: "https://www.instagram.com/thevabriefai",
+    instagramLabel: "Instagram — @thevabriefai",
   },
   legal: {
     entity: null as string | null, // PENDING OWNER INPUT: legal entity name
