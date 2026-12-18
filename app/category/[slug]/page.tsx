@@ -13,6 +13,7 @@ const definitions: Record<string, string> = {
   lawsuits: "Court filings, regulator actions and legal claims about AI — read from the complaint and the docket first, with allegations labelled as allegations until a court rules.",
   regulation: "Laws, proposals and government decisions that set the rules for AI. A proposal is never reported as a law, and a speech is never reported as a statute.",
   jobs: "What AI is doing to work: pay, hiring, firing and workplace rules — checked against filings, proposals and employer documents, not vibes.",
+  safety: "AI systems and the people they can harm — children, patients, workers and users — checked against regulator filings and company statements, with allegations labelled until a court or regulator settles them.",
   cheating: "AI in exams, credentials and professional documents. We separate proven misconduct from suspicion, and totals from subsets.",
 };
 export default async function Category({ params }: { params: Promise<{ slug: string }> }) {

@@ -8,12 +8,372 @@ export interface Article {
   analysis: string[]; whyItMatters: string; whatChangesVerdict: string;
   sources: Source[]; shortUrl?: string; facebookUrl?: string;
   views?: number; updated: string;
+  headline?: string; description?: string; verdictLabel?: string; cover?: string;
+  keyFacts?: string[]; faqs?: { q: string; a: string }[];
+  bodySections?: { heading: string; paragraphs: string[]; bullets?: string[]; after?: string[] }[];
 }
 export const categories = [
   { slug: "lawsuits", label: "AI Lawsuits" }, { slug: "regulation", label: "AI Regulation" },
-  { slug: "jobs", label: "AI Jobs" }, { slug: "cheating", label: "AI Cheating" },
+  { slug: "jobs", label: "AI Jobs" }, { slug: "cheating", label: "AI Cheating" }, { slug: "safety", label: "AI Safety" },
 ];
 export const articles: Article[] = [
+  {
+    "slug": "nvidia-chips-china-smuggling-lutnick",
+    "title": "$1.2B Banned Nvidia Chips to China? Lutnick Grilled",
+    "headline": "$1.2 Billion in Banned Nvidia Chips Allegedly Reached China — and Senators Want to Know Who Let It Happen",
+    "description": "A June 2026 State Department cable alleges $1.2B in banned Nvidia chips reached China via Taiwan. Lutnick called it fake news. What is verified?",
+    "verdict": "DEVELOPING",
+    "verdictLabel": "REPORTED – DEVELOPING",
+    "date": "2026-12-18",
+    "updated": "2026-12-18",
+    "category": "regulation",
+    "categoryLabel": "AI Regulation",
+    "image": "/assets/nvidia-chips-china-cover.jpg",
+    "cover": "/assets/nvidia-chips-china-cover.jpg",
+    "imageAlt": "Reel cover: $1.2B banned Nvidia chips headline with REPORTED-DEVELOPING tag, The Verified AI Brief branding",
+    "lede": "A June 2026 US State Department cable alleges an industrial-scale network moved at least $1.2 billion in restricted Nvidia chips to mainland China through Taiwan. Commerce Secretary Howard Lutnick told senators on 17 December 2026 that the reporting was \"fake news.\" No court has proven the $1.2 billion figure.",
+    "keyFacts": [
+      "Alleged amount: at least $1.2 billion in restricted chips and hardware over 18 months before June 2026.",
+      "Alleged route: networks based in and around Taiwan, using shell companies and fraudulent documents.",
+      "Chips named: Nvidia Blackwell Ultra, which has never been approved for export to China.",
+      "Enforcement claim: the State Department narrowed a suspect list to 12 companies; sources familiar with the matter allege Commerce took no action on any of them.",
+      "Official response: Howard Lutnick testified for more than three hours on 17 December 2026 and called the reporting \"fake news.\"",
+      "Legal status: no court has proven the $1.2 billion figure."
+    ],
+    "bodySections": [
+      {
+        "heading": "What happened?",
+        "paragraphs": [
+          "CBS News reported on 16 December 2026 that a six-page US State Department cable, written by officials in Taiwan in June 2026, warned of a \"systemic, industrial-scale diversion network\" for advanced semiconductors. The cable itself is not public; its contents are known through CBS reporting, relayed by Reuters, Taiwan News and Anadolu Agency on 16–17 December 2026.",
+          "According to that reporting, at least $1.2 billion in restricted chips and other hardware reached mainland China through networks in and around Taiwan during the 18 months before the cable. The shipments allegedly included Nvidia Blackwell Ultra chips. Blackwell-class hardware has never been approved for export to China under US export controls, which is why its alleged presence in the pipeline matters: this is not a grey-area licence dispute, it is an alleged diversion of hardware that was banned outright.",
+          "The cable reportedly describes shell companies, layered intermediaries and fraudulent documents claiming the chips were destined for data centres that did not exist. That method — paperwork for fictional end users — is the standard anatomy of export-control evasion, and it is why enforcement usually depends on entity-listing the intermediaries rather than inspecting every shipment."
+        ]
+      },
+      {
+        "heading": "The enforcement allegation: 12 companies, no action",
+        "paragraphs": [
+          "The most politically explosive claim is not the smuggling itself but the alleged inaction. Reporting based on the cable and sources familiar with the matter says State Department officials whittled a longer suspect list down to 12 companies, and that the Commerce Department — which runs export controls through its Bureau of Industry and Security — took no action on any of the 12.",
+          "That claim is an allegation from unnamed sources, not a documented finding. It is also the claim Lutnick's department most directly disputes. Readers should hold two separate questions apart: whether chips were diverted at scale, and whether Commerce knowingly sat on a suspect list. The first is alleged by a diplomatic cable; the second is alleged by sources familiar with internal deliberations. Neither has been tested in court."
+        ]
+      },
+      {
+        "heading": "What Lutnick told the Senate",
+        "paragraphs": [
+          "On 17 December 2026, Commerce Secretary Howard Lutnick testified for more than three hours before the Senate Banking Committee. Reuters, Al Jazeera, USA Today and CNN reported the hearing independently. Lutnick called the reporting \"fake news\" and told senators to \"stop quoting fake news.\" He said, \"I have never stopped any investigation,\" and blamed entity-list decisions on the trade team led by Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer.",
+          "That defence splits responsibility: Commerce enforces export controls, but Lutnick argues listing decisions were held up elsewhere in the administration during trade negotiations with China. Senators from both parties pressed him on how advanced Nvidia technology reached China despite the bans. The hearing produced a dispute about accountability, not a resolution of the underlying facts."
+        ]
+      },
+      {
+        "heading": "Taiwan's response",
+        "paragraphs": [
+          "Taiwan's Executive Yuan said on 17 December 2026 that export-control communication channels with the United States exist and that Taiwan will assist prosecutors, according to Reuters reporting relayed by Lianhe Zaobao. That is a commitment to cooperate, not an admission that the alleged network operated as described."
+        ]
+      }
+    ],
+    "checked": [
+      {
+        "claim": "A June 2026 State Department cable warned of industrial-scale chip diversion via Taiwan",
+        "finding": "CONFIRMED as reported — CBS News cable report, 16 Dec 2026, via Reuters / Taiwan News / Anadolu."
+      },
+      {
+        "claim": "At least $1.2B in restricted chips/hardware reached mainland China in 18 months",
+        "finding": "ALLEGED – DEVELOPING — Cable via CBS; no court finding."
+      },
+      {
+        "claim": "Shipments included Nvidia Blackwell Ultra, never approved for China",
+        "finding": "ALLEGED; export status CONFIRMED — Cable via CBS; export-control rules."
+      },
+      {
+        "claim": "Shell companies and fraudulent documents for nonexistent data centres were used",
+        "finding": "ALLEGED — Cable via CBS."
+      },
+      {
+        "claim": "Commerce took no action on 12 suspected companies",
+        "finding": "ALLEGED — Sources familiar, via CBS reporting."
+      },
+      {
+        "claim": "Lutnick called the reporting \"fake news\" and blamed the trade team on 17 Dec 2026",
+        "finding": "CONFIRMED — Reuters, Al Jazeera, USA Today, CNN hearing reports."
+      },
+      {
+        "claim": "Taiwan will assist prosecutors and has US export-control channels",
+        "finding": "CONFIRMED as stated — Taiwan Executive Yuan, 17 Dec 2026, via Reuters."
+      }
+    ],
+    "notConfirmed": "The smuggling claim is an official allegation, not a court finding. The claim that Commerce took no action on 12 suspected companies is an allegation from unnamed sources, not a documented finding, and Lutnick disputes the reporting.",
+    "analysis": [
+      "US diplomats warned in June 2026 that networks in and around Taiwan smuggled at least $1.2 billion in restricted chips and hardware, including Nvidia Blackwell Ultra, to mainland China over 18 months. The cable also alleges the Commerce Department took no action on 12 suspected companies. Commerce Secretary Howard Lutnick disputed the reporting under oath on 17 December 2026. The smuggling claim is an official allegation, not a court finding."
+    ],
+    "whyItMatters": "Export controls are the central US tool for slowing China's access to frontier AI compute. If $1.2 billion in banned hardware — including Blackwell Ultra — moved through a single regional network in 18 months, the controls are leaking at a scale that changes the policy calculation. If the figure is wrong or the enforcement claim is unfair, a cabinet secretary is being accused of negligence on the basis of an unpublished cable. Either way, the gap between the cable and the testimony is the story, and it will only close with documents: the cable itself, entity-list records, or indictments that name the alleged intermediaries.",
+    "whatChangesVerdict": "Watch for three things. First, whether any of the 12 suspected companies are named, entity-listed or charged. Second, whether the June 2026 cable is released or leaked in full, allowing the $1.2 billion estimate to be checked. Third, whether Congress follows the hearing with document requests on the entity-list delay Lutnick attributed to the trade team. Until then, the correct label is the one on our cover: reported, developing, unproven.",
+    "faqs": [
+      {
+        "q": "Did $1.2 billion in Nvidia chips really reach China?",
+        "a": "That is alleged, not proven. A June 2026 US State Department cable, reported by CBS News on 16 December 2026, estimated at least $1.2 billion in restricted chips and hardware reached mainland China through Taiwan-linked networks over 18 months. No court has verified the figure, and Commerce Secretary Howard Lutnick disputes the reporting."
+      },
+      {
+        "q": "What is Blackwell Ultra and why is it banned in China?",
+        "a": "Blackwell Ultra is Nvidia's high-end AI accelerator line. US export controls have never approved Blackwell-class chips for export to China, because they are the hardware used to train and run frontier AI models. The cable alleges Blackwell Ultra units were among the diverted shipments."
+      },
+      {
+        "q": "What did Howard Lutnick say to the Senate?",
+        "a": "Testifying before the Senate Banking Committee on 17 December 2026 for more than three hours, Lutnick called the reporting \"fake news,\" said \"I have never stopped any investigation,\" and blamed entity-list delays on the trade team of Scott Bessent and Jamieson Greer."
+      },
+      {
+        "q": "Were any companies punished over the alleged smuggling?",
+        "a": "The reporting alleges the Commerce Department took no action on a list of 12 suspected companies. That inaction claim comes from sources familiar with the matter and is disputed. No company has been publicly named from that list in the reporting we verified."
+      },
+      {
+        "q": "Is this story confirmed or developing?",
+        "a": "Developing. The hearing and Lutnick's statements are confirmed by multiple independent reports. The $1.2 billion smuggling figure and the no-action claim rest on an unpublished cable and unnamed sources, so The Verified AI Brief labels them allegations until documents or court findings appear."
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "Anadolu Agency",
+        "title": "US cable warned of 'industrial-scale' Nvidia chip diversion to China in June: Report",
+        "url": "https://www.aa.com.tr/en/americas/us-cable-warned-of-industrial-scale-nvidia-chip-diversion-to-china-in-june-report/4162401",
+        "publishedAt": "2026-12-17",
+        "accessedAt": "2026-12-18",
+        "type": "reporting",
+        "supports": "June cable; at least $1.2B; Blackwell Ultra; shell companies"
+      },
+      {
+        "publisher": "Taiwan News",
+        "title": "US officials warned 6 months ago of Taiwan-based Nvidia chip smuggling to China",
+        "url": "https://www.taiwannews.com.tw/news/6489844",
+        "publishedAt": "2026-12-17",
+        "accessedAt": "2026-12-18",
+        "type": "reporting",
+        "supports": "$1.2B over 18 months; 12 companies; no action alleged"
+      },
+      {
+        "publisher": "Reuters via Taiwan News",
+        "title": "Commerce Secretary Lutnick, facing bipartisan anger, deflects blame for Nvidia scandal",
+        "url": "https://www.taiwannews.com.tw/news/6490183",
+        "publishedAt": "2026-12-17",
+        "accessedAt": "2026-12-18",
+        "type": "reporting",
+        "supports": "Three-hour Senate Banking hearing; blame on Bessent and Greer"
+      },
+      {
+        "publisher": "Al Jazeera",
+        "title": "'You're hurting your country': Lutnick grilled over Nvidia scandal",
+        "url": "https://www.aljazeera.com/amp/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal",
+        "publishedAt": "2026-12-17",
+        "accessedAt": "2026-12-18",
+        "type": "reporting",
+        "supports": "Lutnick called cable reporting fake news under oath"
+      },
+      {
+        "publisher": "CNA (Reuters)",
+        "title": "Nvidia shares jump as Lutnick defends China chip controls",
+        "url": "https://www.channelnewsasia.com/business/nvidia-shares-jump-lutnick-defends-china-chip-controls-6723681",
+        "publishedAt": "2026-12-17",
+        "accessedAt": "2026-12-18",
+        "type": "reporting",
+        "supports": "Entity-list delay dispute; trade-team blame"
+      },
+      {
+        "publisher": "Reuters",
+        "title": "Nvidia shares jump as Lutnick defends China chip controls",
+        "url": "https://www.reuters.com/world/china/nvidia-shares-jump-as-lutnick-defends-china-chip-controls-2026-12-17/",
+        "publishedAt": "2026-12-17",
+        "accessedAt": "2026-12-18",
+        "type": "reporting",
+        "supports": "Hearing defence of export controls"
+      },
+      {
+        "publisher": "TechCrunch",
+        "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+        "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+        "publishedAt": "2026-12-17",
+        "accessedAt": "2026-12-18",
+        "type": "reporting",
+        "supports": "Three hours of questioning; fake-news refrain"
+      }
+    ]
+  },
+  {
+    "slug": "google-1b-ftc-settlement-gemini-children",
+    "title": "Google $1B FTC Settlement Over Gemini for Under-13s",
+    "headline": "Google Agrees Record $1 Billion FTC Settlement Over Gemini for Children Under 13",
+    "description": "Google agreed a record $1B FTC settlement over Gemini for under-13s. What the FTC alleged, what Google disputes, and what parents get.",
+    "verdict": "CONFIRMED",
+    "verdictLabel": "VERIFIED settlement — allegations disputed, judge approval pending",
+    "date": "2026-12-18",
+    "updated": "2026-12-18",
+    "category": "safety",
+    "categoryLabel": "AI Safety",
+    "image": "/assets/google-1b-kids-cover.jpg",
+    "cover": "/assets/google-1b-kids-cover.jpg",
+    "imageAlt": "Reel cover: Google AI on for kids $1B headline with gold VERIFIED badge, The Verified AI Brief branding",
+    "lede": "The US Federal Trade Commission says Google turned its Gemini AI on by default for children under 13 without parents' consent. Google has agreed to pay $1 billion — the largest children's-privacy penalty ever — while disputing the FTC's characterisation and admitting nothing. A judge must still approve the deal.",
+    "keyFacts": [
+      "Penalty: $1 billion, the largest ever obtained for a COPPA Rule violation.",
+      "Previous record: TikTok's $400 million settlement in August 2026.",
+      "Allegation: Gemini and Gemini-powered Search were turned on by default for under-13s, allegedly from May 2025, without adequate notice or parental consent.",
+      "Google's position: disputes the FTC's characterisation, says it relied on cherry-picked quotes, admitted nothing.",
+      "Remedy: AI-free Search option for schools and Family Link parents; delete children's Gemini personal information without consent; COPPA compliance programme.",
+      "Status: FTC commissioners voted 2–0; a US district judge must approve the proposed order."
+    ],
+    "bodySections": [
+      {
+        "heading": "What happened?",
+        "paragraphs": [
+          "On 16 December 2026, the Federal Trade Commission announced that Google will pay a record $1 billion to settle charges that it turned its Gemini chatbot and Gemini-powered Search features on by default for children under 13 without clearly notifying parents or obtaining their consent. The FTC filed its complaint and a proposed stipulated order in the US District Court for the Northern District of California the same day. Reuters first reported the settlement; the FTC press release and Google's own blog post are the primary sources.",
+          "The legal hook is the Children's Online Privacy Protection Rule — COPPA. COPPA requires services directed at children, or with actual knowledge they collect personal information from under-13s, to notify parents and obtain consent before collecting that data, including before material changes. The FTC alleges Google violated both COPPA and the FTC Act: the second charge is deception — telling parents they controlled their children's Gemini access while, the FTC says, they could not switch the Search AI feature off."
+        ]
+      },
+      {
+        "heading": "What the FTC alleges",
+        "paragraphs": [
+          "According to the FTC complaint, in May 2025 Google enabled the teen version of Gemini — built for ages 13 to 17 — for children under 13, with no additional safeguards, despite internal warnings to delay until a version tailored for younger children existed. The complaint further alleges internal testing showed the teen version could surface information about vaping and sexual encounters. That testing detail is an allegation in a complaint Google disputes; we report it labelled as such, not as established fact.",
+          "The FTC's core claim is about defaults and consent, not about whether AI belongs in classrooms. Parents and schools, the agency says, were not adequately told Gemini was on, were not asked for consent, and in Search had no way to turn the AI feature off. Defaults are where platform power lives: a feature switched on for millions of children reaches them long before any parent reads a settings page."
+        ]
+      },
+      {
+        "heading": "What Google says",
+        "paragraphs": [
+          "Google did not admit the allegations. Spokesman José Castañeda said the FTC relied on cherry-picked quotes, and that Gemini was turned off by default on parentally supervised under-13 accounts in October 2025, as reported by CNA. In a 16 December 2026 blog post, Chris Phillips, Google's VP and General Manager of Education, announced the product changes: K-12 school administrators globally will be able to choose a Search version without AI Overviews, AI Mode or Lens, parents get the same choice through Family Link, and Gemini will be off by default for schools. Google framed these as controls rolling out \"in the coming months,\" not as concessions extracted by the FTC — though they match what the proposed order requires."
+        ]
+      },
+      {
+        "heading": "What the proposed order requires",
+        "paragraphs": [
+          "Beyond the $1 billion penalty, the proposed stipulated order would require Google to:"
+        ],
+        "bullets": [
+          "Provide a version of Search with no AI chatbot modes for users under 13, at no higher price and with no retaliation for choosing it.",
+          "Give parents on/off controls over conversational AI for their children.",
+          "Delete personal information collected from children through Gemini, unless parents consent to retention or deletion is managed by schools.",
+          "Stop misrepresenting how far its conversational AI is made for children or the scope of parental controls.",
+          "Run a COPPA compliance programme for its conversational AI products."
+        ],
+        "after": [
+          "The commission vote authorising the filing was 2–0. Stipulated orders have the force of law only when approved and signed by the district judge, so every obligation above is proposed until the court acts."
+        ]
+      }
+    ],
+    "checked": [
+      {
+        "claim": "Google agreed to pay $1B, largest COPPA penalty ever",
+        "finding": "CONFIRMED — FTC press release, 16 Dec 2026."
+      },
+      {
+        "claim": "Prior COPPA record was TikTok's $400M (Aug 2026)",
+        "finding": "CONFIRMED — CNA / The Register, 16–17 Dec 2026."
+      },
+      {
+        "claim": "Gemini turned on by default for under-13s without adequate notice/consent",
+        "finding": "FTC ALLEGATION — FTC complaint, 16 Dec 2026."
+      },
+      {
+        "claim": "Teen version pushed to under-13s in May 2025 with no extra safeguards",
+        "finding": "FTC ALLEGATION — FTC complaint via The Register."
+      },
+      {
+        "claim": "Internal testing allowed vaping/sexual-encounter info",
+        "finding": "FTC ALLEGATION — FTC complaint; disputed by Google."
+      },
+      {
+        "claim": "Proposed order: AI-free Search, parental controls, data deletion, compliance programme",
+        "finding": "CONFIRMED as proposed — FTC press release / proposed order."
+      },
+      {
+        "claim": "Google disputes characterisation, admitted nothing; Gemini off by default on supervised accounts since Oct 2025",
+        "finding": "CONFIRMED as stated — Google via CNA, 16 Dec 2026."
+      },
+      {
+        "claim": "Judge approval still required; commission vote 2–0",
+        "finding": "CONFIRMED — FTC press release."
+      }
+    ],
+    "notConfirmed": "Google disputes the FTC's characterisation and admitted nothing. A judge must still approve the deal: the proposed order has the force of law only when approved and signed by the district judge.",
+    "analysis": [
+      "On 16 December 2026 the FTC announced Google will pay a record $1 billion to settle charges it enabled Gemini for under-13s by default without adequately notifying parents or obtaining consent, in violation of the COPPA Rule. The proposed order forces an AI-free Search option for schools and parents and deletion of children's Gemini data without consent. Google disputes the FTC's characterisation, admitted no wrongdoing, and the settlement needs a federal judge's approval to have force of law."
+    ],
+    "whyItMatters": "This is the first billion-dollar penalty built on an AI default. The precedent is not \"AI in schools is banned\" — it is \"AI switched on for children without parental consent is a COPPA violation with a record price tag.\" Every company shipping a chatbot into classrooms now knows the regulator's theory: notice, consent, and a real off-switch, or liability. Parents gain something concrete too — an AI-free Search option and deletion rights — but only once the judge signs and Google ships the controls.",
+    "whatChangesVerdict": "Three dates matter. The district judge's decision on the proposed order. Google's rollout of the AI-free Search controls to school administrators and Family Link parents, promised in the coming months. And the $1 billion payment itself, which follows court approval. Until the order is signed, describe this correctly: a record settlement agreed, allegations disputed, approval pending.",
+    "faqs": [
+      {
+        "q": "Why is Google paying $1 billion?",
+        "a": "Google agreed to pay $1 billion to settle FTC charges that it turned Gemini on by default for children under 13 without adequately notifying parents or obtaining consent, violating the COPPA children's-privacy rule. It is the largest COPPA penalty ever. Google disputes the FTC's characterisation and admitted no wrongdoing."
+      },
+      {
+        "q": "Did Google admit it broke the law?",
+        "a": "No. Google did not admit the allegations. Its spokesman said the FTC relied on cherry-picked quotes, and Google says Gemini was turned off by default on parentally supervised under-13 accounts in October 2025."
+      },
+      {
+        "q": "What changes for parents and schools?",
+        "a": "Under the proposed order, schools and Family Link parents get a Search version with no AI Overviews, AI Mode or Lens, plus on/off controls for conversational AI. Google must delete children's Gemini personal information unless parents consent to keeping it or schools manage deletion. Google says controls roll out in the coming months."
+      },
+      {
+        "q": "Is the settlement final?",
+        "a": "Not yet. FTC commissioners voted 2–0 to file the complaint and proposed stipulated order on 16 December 2026. The order has the force of law only when a US district judge in the Northern District of California approves and signs it."
+      },
+      {
+        "q": "How does $1 billion compare with previous children's-privacy penalties?",
+        "a": "It is 2.5 times the previous COPPA record: TikTok's $400 million settlement in August 2026. The FTC calls the Google penalty the largest amount ever obtained for a COPPA Rule violation."
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "Federal Trade Commission",
+        "title": "FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children's Privacy Law by Turning its Gemini Service on by Default for Children",
+        "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+        "publishedAt": "2026-12-16",
+        "accessedAt": "2026-12-18",
+        "type": "regulator",
+        "supports": "$1B record COPPA penalty; proposed order; 2–0 vote; judge approval required"
+      },
+      {
+        "publisher": "Google",
+        "title": "Providing schools and parents controls for AI products",
+        "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
+        "publishedAt": "2026-12-16",
+        "accessedAt": "2026-12-18",
+        "type": "company",
+        "supports": "AI-free Search choice for schools and Family Link parents; Gemini off by default for schools"
+      },
+      {
+        "publisher": "CNA (Reuters)",
+        "title": "Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+        "url": "https://www.channelnewsasia.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-in-ftc-settlement-6720971",
+        "publishedAt": "2026-12-16",
+        "accessedAt": "2026-12-18",
+        "type": "reporting",
+        "supports": "Settlement first reported; Google blog controls; dispute"
+      },
+      {
+        "publisher": "The Register",
+        "title": "Google coughs up $1B payout after switching Gemini on for kids",
+        "url": "https://www.theregister.com/legal/2026/12/17/google-coughs-up-1b-payout-after-switching-gemini-on-for-kids/5317278",
+        "publishedAt": "2026-12-17",
+        "accessedAt": "2026-12-18",
+        "type": "reporting",
+        "supports": "May 2025 teen version allegation; $400M TikTok prior record; court approval"
+      },
+      {
+        "publisher": "The Hacker News",
+        "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+        "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+        "publishedAt": "2026-12-17",
+        "accessedAt": "2026-12-18",
+        "type": "reporting",
+        "supports": "COPPA/FTC Act charges; deletion requirement"
+      },
+      {
+        "publisher": "Daily Pioneer",
+        "title": "Google pays $1bn in FTC settlement over AI in schools",
+        "url": "https://dailypioneer.com/technology/google-to-pay-1-billion-let-schools-turn-off-ai-in-search-in-ftc-deal",
+        "publishedAt": "2026-12-17",
+        "accessedAt": "2026-12-18",
+        "type": "reporting",
+        "supports": "2–0 vote; AI-free Search; no higher price or retaliation"
+      }
+    ]
+  },
   {
     slug: "states-sue-ai-giants", title: "US states sue AI giants — and ask for $0",
     verdict: "CONFIRMED", date: "2026-12-17", updated: "2026-12-18", category: "lawsuits", categoryLabel: "AI Lawsuits",
@@ -632,7 +992,7 @@ export const formatDate = (iso: string) =>
 export const refMin = Math.min(...articles.map((a) => a.sources.length));
 export const refMax = Math.max(...articles.map((a) => a.sources.length));
 export const refWording = `${refMin}–${refMax} linked references per story, primary source included`;
-export const readMins=(a:Article)=>Math.max(1,Math.round(([a.title,a.lede,a.notConfirmed,a.whyItMatters,a.whatChangesVerdict,...a.analysis,...a.checked.flatMap(c=>[c.claim,c.finding]),...a.sources.map(s=>s.publisher+" "+s.title+" "+s.supports)].join(" ").split(/\s+/).length)/170));
+export const readMins=(a:Article)=>Math.max(1,Math.round(([a.title,a.lede,a.notConfirmed,a.whyItMatters,a.whatChangesVerdict,...a.analysis,...a.checked.flatMap(c=>[c.claim,c.finding]),...(a.keyFacts??[]),...(a.bodySections??[]).flatMap(s=>[s.heading,...s.paragraphs,...(s.bullets??[]),...(s.after??[])]),...(a.faqs??[]).flatMap(f=>[f.q,f.a]),...a.sources.map(s=>s.publisher+" "+s.title+" "+s.supports)].join(" ").split(/\s+/).length)/170));
 
 export interface Correction { date: string; slug: string; was: string; now: string; }
 export const corrections: Correction[] = [

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { EditorialArt } from "@/components/art";
 import { corrections } from "@/lib/articles";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { articles, formatDate, getArticle, readMins, refWording } from "@/lib/articles";
@@ -9,20 +10,23 @@ import { ArticleCard, Badge, NewsletterForm } from "@/components/ui";
 export function generateStaticParams() { return articles.map((a) => ({ slug: a.slug })); }
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params; const a = getArticle(slug); if (!a) return {};
-  return { title: a.title, description: a.lede, alternates: { canonical: `/articles/${a.slug}` },
-    openGraph: { type: "article", title: a.title, description: a.lede, publishedTime: a.date },
-    twitter: { card: "summary_large_image", title: a.title, description: a.lede } };
+  const description = a.description ?? a.lede;
+  return { title: a.title, description, alternates: { canonical: `/articles/${a.slug}` },
+    openGraph: { type: "article", title: a.title, description, publishedTime: a.date, modifiedTime: a.updated, images: [{ url: a.image, alt: a.imageAlt }] },
+    twitter: { card: "summary_large_image", title: a.title, description, images: [a.image] } };
 }
 
 export default async function ArticlePage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params; const a = getArticle(slug); if (!a) notFound();
   const related = [...articles.filter((x) => x.slug !== a.slug && x.category === a.category), ...articles.filter((x) => x.slug !== a.slug && x.category !== a.category)].slice(0, 3);
   const articleCorrections = corrections.filter((c) => c.slug === a.slug);
-  const schema = { "@context": "https://schema.org", "@type": "NewsArticle", headline: a.title, description: a.lede,
+  const schema = { "@context": "https://schema.org", "@type": "NewsArticle", headline: a.headline ?? a.title, description: a.description ?? a.lede,
     datePublished: a.date, dateModified: a.updated, image: [`https://theverifiedaibrief.com${a.image}`],
     author: { "@type": "Organization", name: "The Verified AI Brief" },
     publisher: { "@type": "NewsMediaOrganization", name: "The Verified AI Brief", logo: { "@type": "ImageObject", url: "https://theverifiedaibrief.com/assets/logo.png" } },
     mainEntityOfPage: `https://theverifiedaibrief.com/articles/${a.slug}` };
+  const faqSchema = a.faqs?.length ? { "@context": "https://schema.org", "@type": "FAQPage",
+    mainEntity: a.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) } : null;
   const crumbs = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
     { "@type": "ListItem", position: 1, name: "Home", item: "https://theverifiedaibrief.com/" },
     { "@type": "ListItem", position: 2, name: a.categoryLabel, item: `https://theverifiedaibrief.com/category/${a.category}` },
@@ -31,6 +35,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
     <main id="main">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(crumbs) }} />
+      {faqSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />}
       <article>
         <header className="bg-navy-900 text-white">
           <div className="mx-auto grid max-w-7xl gap-10 px-5 py-14 lg:grid-cols-[1.3fr_0.7fr] lg:px-8 lg:py-20">
@@ -39,7 +44,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
                 <Link href="/" className="hover:text-gold-400">Home</Link> / <Link href={`/category/${a.category}`} className="hover:text-gold-400">{a.categoryLabel}</Link>
               </nav>
               <div className="mt-6"><Badge verdict={a.verdict} /></div>
-              <h1 className="font-display mt-5 text-[clamp(32px,4.5vw,52px)] leading-[0.98] font-black">{a.title}</h1>
+              <h1 className="font-display mt-5 text-[clamp(32px,4.5vw,52px)] leading-[0.98] font-black">{a.headline ?? a.title}</h1>
               <p className="mt-6 max-w-3xl text-xl leading-relaxed text-slate-300">{a.lede}</p>
               <p className="mt-7 text-sm font-bold tracking-wide text-slate-400 uppercase">By The Verified AI Brief Editorial · <time dateTime={a.date}>{formatDate(a.date)}</time> · Updated <time dateTime={a.updated}>{formatDate(a.updated)}</time> · {readMins(a)} min read</p>
               <div className="mt-8 flex flex-wrap gap-3">
@@ -48,7 +53,9 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
                 <a href={`https://x.com/intent/post?text=${encodeURIComponent(a.title + " — verdict: " + a.verdict)}&url=${encodeURIComponent("https://theverifiedaibrief.com/articles/" + a.slug)}`} target="_blank" rel="noreferrer" className="rounded-full border border-white/30 px-6 py-3 font-black hover:border-gold-400 hover:text-gold-400">Share on X</a>
               </div>
             </div>
-            <figure className="relative mx-auto aspect-[16/9] w-full overflow-hidden rounded-[24px] shadow-2xl ring-1 ring-slate-200"><EditorialArt slug={a.slug} title={a.title} className="h-full w-full" /></figure>
+            {a.cover
+              ? <figure className="relative mx-auto aspect-[9/16] w-full max-w-[400px] overflow-hidden rounded-[24px] shadow-2xl ring-1 ring-slate-200 justify-self-center"><Image src={a.cover} alt={a.imageAlt} fill sizes="(max-width: 1024px) 90vw, 400px" className="object-cover" /></figure>
+              : <figure className="relative mx-auto aspect-[16/9] w-full overflow-hidden rounded-[24px] shadow-2xl ring-1 ring-slate-200"><EditorialArt slug={a.slug} title={a.title} className="h-full w-full" /></figure>}
           </div>
         </header>
 
@@ -56,13 +63,25 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
           <div className="max-w-3xl">
             <section aria-labelledby="direct-answer" className="rounded-3xl border-l-8 border-gold-400 bg-white p-8 shadow-xl">
               <h2 id="direct-answer" className="text-xs font-black tracking-[0.2em] text-gold-500 uppercase">Direct answer</h2>
-              <p className="font-display mt-3 text-2xl leading-snug font-extrabold">Our verdict: {a.verdict === "CONFIRMED" ? "CONFIRMED" : "REPORTED — DEVELOPING"}.</p>
-              <p className="mt-3 leading-relaxed text-slate-600">{a.lede}</p>
+              <p className="font-display mt-3 text-2xl leading-snug font-extrabold">Our verdict: {a.verdictLabel ?? (a.verdict === "CONFIRMED" ? "CONFIRMED" : "REPORTED — DEVELOPING")}.</p>
+              <p className="mt-3 leading-relaxed text-slate-600">{a.bodySections ? a.analysis[0] : a.lede}</p>
             </section>
 
+            {a.keyFacts && <section aria-labelledby="key-facts" className="mt-12 rounded-3xl bg-white p-8 shadow-lg ring-1 ring-slate-100">
+              <h2 id="key-facts" className="font-display text-3xl font-black">Key facts</h2>
+              <ul className="mt-4 list-disc space-y-2.5 pl-5 leading-relaxed text-slate-700">{a.keyFacts.map((k) => <li key={k.slice(0,32)}>{k}</li>)}</ul>
+            </section>}
+            {a.bodySections?.map((s) => (
+              <section key={s.heading} className="mt-12">
+                <h2 className="font-display text-4xl font-black">{s.heading}</h2>
+                {s.paragraphs.map((para) => <p key={para.slice(0,24)} className="mt-5 text-lg leading-[1.75] text-slate-700">{para}</p>)}
+                {s.bullets && <ul className="mt-5 list-disc space-y-2.5 pl-5 text-lg leading-relaxed text-slate-700">{s.bullets.map((b) => <li key={b.slice(0,32)}>{b}</li>)}</ul>}
+                {s.after?.map((para) => <p key={para.slice(0,24)} className="mt-5 text-lg leading-[1.75] text-slate-700">{para}</p>)}
+              </section>
+            ))}
             <section aria-labelledby="checked" className="mt-14">
-              <h2 id="checked" className="font-display text-4xl font-black">What we checked</h2>
-              {a.analysis.map((para) => <p key={para.slice(0,24)} className="mt-5 text-lg leading-[1.75] text-slate-700">{para}</p>)}
+              <h2 id="checked" className="font-display text-4xl font-black">{a.bodySections ? "Claim check" : "What we checked"}</h2>
+              {!a.bodySections && a.analysis.map((para) => <p key={para.slice(0,24)} className="mt-5 text-lg leading-[1.75] text-slate-700">{para}</p>)}
               <div className="mt-7 overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-lg">
                 {a.checked.map((c, i) => (
                   <div key={c.claim} className={`grid gap-2 p-7 md:grid-cols-[1fr_1.4fr] md:gap-8 ${i ? "border-t border-slate-100" : ""}`}>
@@ -98,9 +117,13 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
               </div>
             </section>
 
+            {a.faqs && <section aria-labelledby="faq" className="mt-12">
+              <h2 id="faq" className="font-display text-4xl font-black">FAQ</h2>
+              {a.faqs.map((f) => <div key={f.q} className="mt-7"><h3 className="font-display text-xl font-extrabold">{f.q}</h3><p className="mt-2 text-lg leading-[1.75] text-slate-700">{f.a}</p></div>)}
+            </section>}
             <section aria-labelledby="sources" className="mt-12">
               <h2 id="sources" className="font-display text-4xl font-black">Sources</h2>
-              <p className="tabular mt-3 text-slate-600">{a.sources.length} linked references checked for this story, primary source first. Every entry links to the document or report itself.</p>
+              <p className="tabular mt-3 text-slate-600">{a.sources.length} linked references checked for this story{a.sources.some((s) => ["primary","court","regulator","company"].includes(s.type)) ? ", primary source first" : " — the underlying cable is not public, so every entry is reporting on it"}. Every entry links to the document or report itself.</p>
               <ol className="mt-6 space-y-4">
                 {a.sources.map((s, i) => (
                   <li key={s.url} id={`source-${i + 1}`} className="flex gap-4 rounded-2xl bg-white p-6 shadow">
