@@ -5,6 +5,7 @@ export interface Article {
   slug: string; title: string; verdict: Verdict; date: string; category: string;
   categoryLabel: string; image: string; imageAlt: string; lede: string;
   checked: { claim: string; finding: string }[]; notConfirmed: string;
+  analysis: string[]; whyItMatters: string; whatChangesVerdict: string;
   sources: Source[]; shortUrl?: string; facebookUrl?: string;
   views?: number; updated: string;
 }
@@ -24,6 +25,9 @@ export const articles: Article[] = [
       { claim: "Compute conditions", finding: "The filing asks that no more than 10% of compute go to advancement unless at least 10% goes to safety work." },
     ],
     notConfirmed: "A filed complaint is an allegation and a request, not a court ruling. Whether any court orders a halt is undecided.",
+    analysis: ['The $0 headline is the story, but it is not the whole remedy. A complaint that asks for no damages while seeking fees, costs and an injunction is asking a court to change how models are trained and overseen, not to write a cheque. That distinction matters because an injunction, if granted, would bind future conduct in a way a settlement payment would not.', 'Read the compute condition carefully: it is a proposed condition in a filing, not a rule any company is currently under. Until a court acts, the confirmed fact is the request and its terms — four states, named defendants, independent safety oversight — not any change to how AI systems are built.', "There is also a reporting trap in the defendant list: suits like this are often described as 'states versus AI' as if the technology itself were on trial. The filing names companies and asks for oversight conditions. Keeping the parties and the remedy precise is what separates a verdict from a slogan."],
+    whyItMatters: 'For founders and executives, this is a signal about where state-level pressure is heading: safety oversight and training conditions, pursued without a damages claim. Even an unsuccessful suit can shape what regulators ask for next and what boards are expected to document.',
+    whatChangesVerdict: "A court order granting or denying the requested halt, an amended complaint changing the plaintiff list or remedy, or a settlement with binding safety conditions would each change this verdict from 'suit filed' to an outcome.",
     sources: [
   {
     "publisher": "Rhode Island Attorney General",
@@ -92,6 +96,9 @@ export const articles: Article[] = [
       { claim: "Independent confirmation is missing", finding: "We could not settle the claim against primary records, so we do not present it as confirmed fact." },
     ],
     notConfirmed: "Whether a degree was genuinely earned by an AI agent, and on what terms, is NOT confirmed. Treat viral versions of this claim with caution until primary evidence appears.",
+    analysis: ["This story is a claim about a system, not just a person. If an agent can complete coursework and oral-exam calls, the question for institutions is what their assessments actually measure. But that larger question does not convert a first-person account into a confirmed degree: the university's own position and records are the missing primary evidence.", 'Note the dispute inside the reporting itself. The account says rules were broken according to the university, and a review followed. A story where the institution contests the legitimacy of the outcome cannot be labelled confirmed, however widely it is shared.', "The strongest version of this claim and the weakest version are very different stories. An agent completing assessed work under a human's enrolment tests assessment design; a university knowingly awarding a degree to software would test accreditation. The evidence supports discussing the first, not asserting the second."],
+    whyItMatters: 'For professionals, the practical lesson is narrower than the headline: automated agents are now capable enough to stress-test weak assessment and identity checks. Employers and course providers relying on unsupervised online completion should assume that capability exists.',
+    whatChangesVerdict: 'A statement or record from the university confirming the degree and its terms, or a completed review finding, would let us upgrade or close this verdict. Until then it stays developing.',
     sources: [
   {
     "publisher": "Riley Walz, NYT Opinion essay (reprint)",
@@ -160,6 +167,9 @@ export const articles: Article[] = [
       { claim: "The G20 outcome", finding: "The declaration left AI policy to each country's own national policies rather than setting global rules." },
     ],
     notConfirmed: "Predictions about AI timelines are forecasts, not facts. We confirm who said what; we do not confirm the prediction itself.",
+    analysis: ['Two statements can both be confirmed while pointing in opposite directions. A warning about catastrophe timelines is a forecast by a named leader; a declaration leaving policy to national rules is a documented outcome. Confirming the quotes and the text is not the same as confirming the forecast.', 'The gap between the warning and the declaration is precisely the news: there is no agreed global rulebook emerging from this summit, and the United States position, as reported, rejects one. Readers should not mistake summit language about national policies for an international standard.', 'Summit declarations are negotiated text, and their silences are deliberate. When a declaration assigns AI policy to national rules after a public warning about catastrophe timelines, the absence of a global mechanism is itself the confirmed outcome readers should plan around.'],
+    whyItMatters: 'For businesses operating across borders, fragmented national AI rules mean compliance cannot be built once and reused everywhere. The confirmed outcome here — national policy, not global rules — is the planning assumption until a binding framework says otherwise.',
+    whatChangesVerdict: 'A binding multilateral AI agreement, or national rules that materially diverge in ways affecting deployment, would update this verdict. A new prediction alone would not.',
     sources: [
   {
     "publisher": "Prime Minister of Canada",
@@ -238,6 +248,9 @@ export const articles: Article[] = [
       { claim: "Her defence", finding: "Editing-only use; fake cases were cited in the rulings." },
     ],
     notConfirmed: "Claims that the judge let ChatGPT decide cases go beyond the finding. The censure and the clearance are both part of the record.",
+    analysis: ["The censure and the clearance must travel together. Reporting that stops at 'judge used ChatGPT' implies decisions were delegated; the finding did not establish that. What was established is serious enough: AI-assisted drafting with fake cases cited across 27 rulings, and a disciplinary sanction.", "Her editing-only defence also matters for how workplaces should read this. Even 'only editing' with a generative tool can introduce fabricated citations into a document that carries legal authority, which is why verification of every reference remains a human duty.", 'Institutions will be tempted to respond with blanket bans. The record here supports a more precise rule: AI may assist drafting, but every citation, quote and reference must be verified by the human who signs. That duty existed before ChatGPT; the tool only made skipping it easier to detect.'],
+    whyItMatters: 'For any professional whose name goes on a document — legal, financial, medical, academic — this is the cautionary case: the signature owns the errors, including the ones a model invented. Checking citations is not optional polish; it is the job.',
+    whatChangesVerdict: 'Publication of the full disciplinary reasoning, or a successful appeal, would refine this verdict. Evidence that decisions themselves were delegated would change it fundamentally.',
     sources: [
   {
     "publisher": "ANSA via Corriere delle Alpi",
@@ -307,6 +320,9 @@ export const articles: Article[] = [
       { claim: "Under-18 accounts", finding: "The company says they will not transfer." },
     ],
     notConfirmed: "The under-18 assurance is the company's position, not a court ruling. The court's decision on the transfer was pending when we published; do not read the sale as approved or blocked.",
+    analysis: ['Bankruptcy turns user data into an asset with a price, and this case tests the limits of that logic. The ombudsman process exists because chat histories are not ordinary inventory: they can contain health, legal and intimate disclosures people never expected to be sold.', "Watch the age question closely. With more than 100 million accounts of unverified age in the reporting, 'exclude minors' is only as strong as the ability to know who is a minor. That is why the ombudsman's treat-unknown-as-minor recommendation, and whether it binds the buyer, is the detail that decides how protective this sale really is.", "Consent is the other fault line. Adults who opt in to transfer are making a choice; accounts whose age is unknown cannot meaningfully be sorted by assumption. The ombudsman's recommendations recognise that asymmetry, which is why their status — recommendation or binding condition — matters so much."],
+    whyItMatters: 'For founders, the lesson is that privacy promises made at signup can be tested in bankruptcy court. Data minimisation and clear transfer terms are not just compliance paperwork; they determine what can happen to your users if the company fails.',
+    whatChangesVerdict: "The court's final sale order and its exact conditions on minors, unknown-age accounts and opt-in consent would move this from a contested proposal to a settled outcome.",
     sources: [
   {
     "publisher": "US Bankruptcy Court, Delaware via Stretto",
@@ -384,6 +400,9 @@ export const articles: Article[] = [
       { claim: "Official proposal confirmed 15 Dec", finding: "Commission proposal supersedes the leaked-draft phase; Parliament and Council must still agree, then member states transpose." },
     ],
     notConfirmed: "This is NOT law yet. It is a formal proposal that can change in Parliament and Council; we keep DEVELOPING until adopted.",
+    analysis: ['A proposal is not a law, and the distance between the two is where most workplace-AI headlines go wrong. The Commission has now formally proposed that algorithms not decide dismissal or significant discipline and that workers can request human review. Parliament and Council can amend, delay or reject it, and member states would still transpose it.', 'The scope also needs precision: reporting indicates the human-decision requirement targets significant discipline and termination, not every automated scheduling or productivity tool. Reading it as a ban on workplace AI altogether overstates the text.', 'Employers should also separate decision support from decision making in their own documentation. A system that ranks or flags is different from a system that dismisses, and the proposal targets the consequential end of that spectrum. Mapping which tools sit where is useful preparation regardless of the final text.'],
+    whyItMatters: 'For employers in Europe, the direction of travel is clear even before adoption: documented human oversight of consequential people-decisions, and restrictions on sensitive inferences such as brain data and emotion. Systems bought today should be able to show a human decision-maker tomorrow.',
+    whatChangesVerdict: 'Adoption by Parliament and Council, with final scope intact or narrowed, would upgrade this verdict. Withdrawal or a text that drops the human-decision requirement would close it the other way.',
     sources: [
   {
     "publisher": "European Commission",
@@ -463,6 +482,9 @@ export const articles: Article[] = [
       { claim: "Forfeited unvested equity of about $189M", finding: "Nvidia's valuation assuming maximum performance, as reported by CNBC; other estimates differ, so we attribute it." },
     ],
     notConfirmed: "Investigations and lawsuits around Huang and Nvidia are allegations and inquiries, not findings. We do not present them as fact.",
+    analysis: ['A $1 salary is a governance signal, not a pay cut in any ordinary sense. The filing pairs it with no cash incentive through fiscal 2028, no new equity in that annual cycle, and forfeited unvested equity valued by Nvidia at about $189 million assuming maximum performance. Each element has its own scope and expiry, which is why we report them separately.', "Context cuts both ways. Huang's wealth is overwhelmingly tied to Nvidia stock, so base salary was never the main component of his compensation; at the same time, forfeiture and a frozen equity cycle are real consequences recorded in a securities filing, not a press-release gesture.", "Pay filings reward slow reading. 'No new equity' applies to a named annual process, 'no cash incentive' to a named period, and the forfeiture figure to a stated valuation assumption. Stripping those qualifiers turns a precise governance record into a misleading headline."],
+    whyItMatters: "For investors and founders, the document to read is the 8-K itself: it shows how a board records accountability after conduct findings, and how precisely pay consequences can be bounded. Headlines that say 'works for $1' without the forfeiture and cycle limits undersell the filing.",
+    whatChangesVerdict: 'A later filing restoring salary, incentives or equity, or findings from the investigations referenced in company disclosures, would update this verdict. Allegations alone would not change the confirmed pay terms.',
     sources: [
   {
     "publisher": "SEC EDGAR / NVIDIA",
@@ -519,6 +541,7 @@ export const articles: Article[] = [
     "supports": "Reinstatement context"
   }
 ],
+    facebookUrl: "https://www.facebook.com/reel/1226372776980827/",
   },
   {
     slug: "korea-ai-exam-ban", title: "South Korea votes 222–0: cheat with AI in the college exam, face a ban of up to 10 years",
@@ -531,6 +554,9 @@ export const articles: Article[] = [
       { claim: "The 474 misconduct figure", finding: "Reported during the exam period is total misconduct — it is NOT 474 AI-cheating cases, and we do not present it that way." },
     ],
     notConfirmed: "Passage by lawmakers is confirmed; claims about how many students actually used AI to cheat are not established by the misconduct totals.",
+    analysis: ['A 222–0 vote is about as clear a legislative signal as exists, and the penalty structure is the point: serious cheating, including AI and electronic devices, impersonation and leaked questions, can invalidate results and bar retakes for up to ten years, raised from one. Mere possession of a prohibited device carries invalidation and a one-year ban.', 'The numbers around the exam need the same care as the law. Hundreds of misconduct cases were reported, but total misconduct is not AI cheating, and confirmed smart-device cases are a subset. Inflating the subset into the total is exactly how a true story becomes a false statistic.', 'Deterrence only works if detection is trusted. A ten-year ban paired with disputed detection would create its own injustice, which is why the distinction between possession, use and serious cheating in the penalty structure deserves as much attention as the headline number.'],
+    whyItMatters: "For education providers everywhere, Korea's answer is deterrence through consequences that match the stakes of a high-pressure entrance exam. Institutions designing AI policy should note both halves: severe penalties, and detection that still has to prove what actually happened.",
+    whatChangesVerdict: 'Promulgation and enforcement data — how many bans are imposed, for what conduct, and whether they survive challenge — would deepen this verdict from law passed to law in practice.',
     sources: [
   {
     "publisher": "Yonhap",
@@ -603,7 +629,10 @@ export const getArticle = (slug: string) => articles.find((a) => a.slug === slug
 export const formatDate = (iso: string) =>
   new Date(iso + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
 
-export const readMins=(a:Article)=>Math.max(1,Math.round(([a.title,a.lede,a.notConfirmed,...a.checked.flatMap(c=>[c.claim,c.finding])].join(" ").split(/\s+/).length)/180));
+export const refMin = Math.min(...articles.map((a) => a.sources.length));
+export const refMax = Math.max(...articles.map((a) => a.sources.length));
+export const refWording = `${refMin}–${refMax} linked references per story, primary source included`;
+export const readMins=(a:Article)=>Math.max(1,Math.round(([a.title,a.lede,a.notConfirmed,a.whyItMatters,a.whatChangesVerdict,...a.analysis,...a.checked.flatMap(c=>[c.claim,c.finding]),...a.sources.map(s=>s.publisher+" "+s.title+" "+s.supports)].join(" ").split(/\s+/).length)/170));
 
 export interface Correction { date: string; slug: string; was: string; now: string; }
 export const corrections: Correction[] = [
@@ -612,6 +641,6 @@ export const corrections: Correction[] = [
 ];
 // Build-time validation (CLAUDE.md §6): fail on unlinked sources or <5 per article.
 for (const a of articles) {
-  if (a.sources.length < 5 || a.sources.length > 7) throw new Error(`${a.slug}: ${a.sources.length} sources, claim is 5-7`);
+  if (a.sources.length < 5 || a.sources.length > 7) throw new Error(`${a.slug}: ${a.sources.length} sources, outside the 5-7 validation band`);
   for (const s of a.sources) if (!s.url || !/^https:\/\//.test(s.url)) throw new Error(`${a.slug}: source without URL (${s.publisher})`);
 }

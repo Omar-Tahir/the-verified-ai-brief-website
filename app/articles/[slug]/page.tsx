@@ -3,7 +3,7 @@ import { EditorialArt } from "@/components/art";
 import { corrections } from "@/lib/articles";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { articles, formatDate, getArticle, readMins } from "@/lib/articles";
+import { articles, formatDate, getArticle, readMins, refWording } from "@/lib/articles";
 import { ArticleCard, Badge, NewsletterForm } from "@/components/ui";
 
 export function generateStaticParams() { return articles.map((a) => ({ slug: a.slug })); }
@@ -62,6 +62,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
 
             <section aria-labelledby="checked" className="mt-14">
               <h2 id="checked" className="font-display text-4xl font-black">What we checked</h2>
+              {a.analysis.map((para) => <p key={para.slice(0,24)} className="mt-5 text-lg leading-[1.75] text-slate-700">{para}</p>)}
               <div className="mt-7 overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-lg">
                 {a.checked.map((c, i) => (
                   <div key={c.claim} className={`grid gap-2 p-7 md:grid-cols-[1fr_1.4fr] md:gap-8 ${i ? "border-t border-slate-100" : ""}`}>
@@ -75,6 +76,26 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
             <section aria-labelledby="not-confirmed" className="mt-12 rounded-3xl bg-red-50 p-8 ring-1 ring-red-100">
               <h2 id="not-confirmed" className="font-display text-3xl font-black text-red-800">What is not confirmed</h2>
               <p className="mt-4 text-lg leading-relaxed text-red-900/80">{a.notConfirmed}</p>
+            </section>
+
+            <section aria-labelledby="know" className="mt-12 grid gap-6 md:grid-cols-2">
+              <div className="rounded-3xl bg-white p-8 shadow-lg ring-1 ring-slate-100">
+                <h2 id="know" className="font-display text-2xl font-black">What we know</h2>
+                <ul className="mt-4 space-y-3 leading-relaxed text-slate-600">{a.checked.map((c) => <li key={c.claim}><strong className="text-slate-900">✓ {c.claim}.</strong> {c.finding}</li>)}</ul>
+              </div>
+              <div className="rounded-3xl bg-red-50 p-8 ring-1 ring-red-100">
+                <h2 className="font-display text-2xl font-black text-red-800">What we don&apos;t know</h2>
+                <p className="mt-4 leading-relaxed text-red-900/80">{a.notConfirmed}</p>
+              </div>
+            </section>
+
+            <section aria-labelledby="why" className="mt-12">
+              <h2 id="why" className="font-display text-4xl font-black">Why it matters</h2>
+              <p className="mt-5 text-lg leading-[1.75] text-slate-700">{a.whyItMatters}</p>
+              <div className="mt-7 rounded-3xl border-l-8 border-navy-800 bg-white p-8 shadow-lg">
+                <h3 className="text-xs font-black tracking-[0.2em] text-gold-500 uppercase">What would change this verdict</h3>
+                <p className="mt-3 leading-relaxed text-slate-700">{a.whatChangesVerdict}</p>
+              </div>
             </section>
 
             <section aria-labelledby="sources" className="mt-12">
@@ -104,7 +125,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
             </section>
             <section className="rounded-3xl bg-white p-8 shadow-xl">
               <h2 className="font-display text-2xl font-black">Our standard</h2>
-              <p className="mt-3 leading-relaxed text-slate-600">Primary sources first, then 5–7 independent references. Allegations stay labelled as allegations.</p>
+              <p className="mt-3 leading-relaxed text-slate-600">{refWording}. Allegations stay labelled as allegations.</p>
               <Link href="/how-we-verify" className="mt-4 inline-block font-black text-navy-800 hover:text-gold-500">How we verify →</Link>
             </section>
           </aside>

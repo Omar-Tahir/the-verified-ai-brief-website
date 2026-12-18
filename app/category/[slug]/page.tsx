@@ -1,23 +1,51 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { notFound } from "next/navigation";
-import { articles, categories } from "@/lib/articles";
-import { ArticleCard, SubscribeBlock } from "@/components/ui";
+import { articles, categories, refWording } from "@/lib/articles";
+import { ArticleCard, Badge, SubscribeBlock } from "@/components/ui";
+import { EditorialArt } from "@/components/art";
 export function generateStaticParams() { return categories.map((c) => ({ slug: c.slug })); }
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params; const c = categories.find((x) => x.slug === slug); if (!c) return {};
   return { title: c.label, description: `Verified ${c.label} stories with CONFIRMED or DEVELOPING verdicts, claim checks and primary sources.`, alternates: { canonical: `/category/${c.slug}` } };
 }
+const definitions: Record<string, string> = {
+  lawsuits: "Court filings, regulator actions and legal claims about AI — read from the complaint and the docket first, with allegations labelled as allegations until a court rules.",
+  regulation: "Laws, proposals and government decisions that set the rules for AI. A proposal is never reported as a law, and a speech is never reported as a statute.",
+  jobs: "What AI is doing to work: pay, hiring, firing and workplace rules — checked against filings, proposals and employer documents, not vibes.",
+  cheating: "AI in exams, credentials and professional documents. We separate proven misconduct from suspicion, and totals from subsets.",
+};
 export default async function Category({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params; const c = categories.find((x) => x.slug === slug); if (!c) notFound();
   const list = articles.filter((a) => a.category === c.slug);
+  const lead = list[0];
   return <main id="main">
-    <header className="bg-navy-900 text-white"><div className="mx-auto max-w-7xl px-5 py-16 lg:px-8">
-      <p className="text-xs font-black tracking-[0.2em] text-gold-400 uppercase">Section</p>
-      <h1 className="font-display mt-3 text-[clamp(32px,4.5vw,48px)] font-black">{c.label}</h1>
-      <p className="mt-4 max-w-2xl text-lg text-slate-300">{c.label} verdicts: what counts here is a claim with public consequences, checked against primary documents. Confirmed means proven; developing means not yet.{list.length<3?" This is a new section — the archive is growing two verdicts a day; subscribe below and read the methodology while it fills.":""}</p>
+    <header className="bg-navy-900 text-white"><div className="mx-auto grid max-w-7xl items-center gap-10 px-5 py-16 lg:grid-cols-[1.2fr_0.8fr] lg:px-8">
+      <div>
+        <p className="text-xs font-black tracking-[0.2em] text-gold-400 uppercase">Section · <span className="tabular">{list.length}</span> {list.length === 1 ? "verdict" : "verdicts"}</p>
+        <h1 className="font-display mt-3 text-[clamp(32px,4.5vw,48px)] font-black">{c.label}</h1>
+        <p className="mt-4 max-w-2xl text-lg leading-relaxed text-slate-300"><strong className="text-white">What counts as a verdict here:</strong> {definitions[c.slug]}</p>
+        <p className="mt-3 max-w-2xl leading-relaxed text-slate-400">Confirmed means proven against primary documents. Developing means credible reporting, facts still moving — and we say so on the card, not in a footnote.</p>
+        <div className="mt-7 flex flex-wrap gap-3">
+          <Link href="#subscribe" className="min-h-11 content-center rounded-full bg-gold-400 px-6 py-3 font-black text-[#171200] hover:bg-white">Subscribe free</Link>
+          <Link href="/how-we-verify" className="min-h-11 content-center rounded-full border border-white/30 px-6 py-3 font-black hover:border-gold-400 hover:text-gold-400">How we verify</Link>
+        </div>
+      </div>
+      <aside className="rounded-3xl border border-white/15 bg-white/5 p-7" aria-label="Section standard">
+        {lead && <figure className="relative aspect-[16/9] overflow-hidden rounded-2xl"><EditorialArt slug={lead.slug} title={lead.title} className="h-full w-full" /></figure>}
+        <p className="mt-5 text-xs font-black tracking-[0.2em] text-gold-400 uppercase">The standard in this section</p>
+        <ul className="mt-3 space-y-2 leading-relaxed text-slate-200">
+          <li>✓ {refWording}</li>
+          <li>✓ Allegations labelled, never stated as fact</li>
+          <li>✓ What is not confirmed, stated on every verdict</li>
+          <li>✓ Corrections in public</li>
+        </ul>
+        {list.length < 3 && <p className="mt-4 leading-relaxed text-slate-300">New section: the archive grows two verdicts a day. The methodology and subscribe block carry this page until it fills — no lone card in empty space.</p>}
+        {lead && <p className="mt-4 flex items-center gap-3"><Badge verdict={lead.verdict} /><Link href={`/articles/${lead.slug}`} className="font-bold text-white underline decoration-gold-400 decoration-2 underline-offset-4">Latest: {lead.title}</Link></p>}
+      </aside>
     </div></header>
     <section className="mx-auto max-w-7xl px-5 py-16 lg:px-8">
       {list.length ? <div className="grid gap-7 md:grid-cols-2 xl:grid-cols-3">{list.map((a) => <ArticleCard key={a.slug} article={a} />)}</div>
       : <p className="text-lg text-slate-600">No verdicts in this section yet.</p>}
-    </section><section className="mx-auto max-w-7xl px-5 pb-20 lg:px-8"><SubscribeBlock /></section></main>;
+    </section><section id="subscribe" className="mx-auto max-w-7xl scroll-mt-40 px-5 pb-20 lg:px-8"><SubscribeBlock /></section></main>;
 }

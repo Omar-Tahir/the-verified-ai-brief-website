@@ -1,4 +1,5 @@
 // Bespoke editorial SVG art: navy/gold conceptual motifs, per-story variation, no baked headline text.
+// Variant A (default): deep navy, motif + orbital rings + data ticks. B: seal & ledger. C: light editorial.
 const motifs: Record<string, React.ReactNode> = {
   scales: (<><path d="M320 60v180M240 90h160M240 90l-45 80h90zM400 90l-45 80h90z" stroke="#f2b705" strokeWidth="7" fill="none" strokeLinejoin="round"/><path d="M195 170a45 18 0 0 0 90 0M355 170a45 18 0 0 0 90 0" fill="#f2b705" opacity=".85"/><rect x="270" y="245" width="100" height="14" rx="7" fill="#f2b705"/></>),
   shield: (<><path d="M320 45l95 35v85c0 65-42 105-95 130-53-25-95-65-95-130V80z" fill="none" stroke="#f2b705" strokeWidth="8"/><path d="M275 165l32 32 62-68" stroke="#fff" strokeWidth="13" fill="none" strokeLinecap="round" strokeLinejoin="round"/></>),
@@ -14,14 +15,37 @@ export const artMotif: Record<string, string> = {
   "turin-judge-chatgpt-rulings": "shield", "characterai-chats-sale": "chat",
   "eu-algorithm-firing-draft": "human", "jensen-huang-one-dollar-salary": "coin", "korea-ai-exam-ban": "exam",
 };
-export function EditorialArt({ slug, title, className = "" }: { slug: string; title: string; className?: string }) {
+const seed = (slug: string) => [...slug].reduce((n, c) => n + c.charCodeAt(0), 0);
+
+export function EditorialArt({ slug, title, className = "", variant = "a" }: { slug: string; title: string; className?: string; variant?: "a" | "b" | "c" }) {
+  const motif = motifs[artMotif[slug] ?? "shield"];
+  const s = seed(slug);
+  const ticks = Array.from({ length: 7 }, (_, i) => 70 + ((s * (i + 3)) % 500));
+  if (variant === "b") return (
+    <svg viewBox="0 0 640 360" role="img" aria-label={`Editorial illustration for: ${title}`} className={className} preserveAspectRatio="xMidYMid slice">
+      <rect width="640" height="360" fill="#0a1738" />
+      {Array.from({ length: 6 }, (_, i) => <path key={i} d={`M60 ${70 + i * 42}h${300 + ((s + i * 37) % 160)}`} stroke="#24366e" strokeWidth="10" strokeLinecap="round" />)}
+      <circle cx="500" cy="180" r="112" fill="none" stroke="#f2b705" strokeWidth="6" />
+      <circle cx="500" cy="180" r="92" fill="#101f4d" stroke="#8fa3d9" strokeWidth="2" strokeDasharray="4 8" />
+      <g transform="translate(302,68) scale(0.62)">{motif}</g>
+      <path d="M0 336h640" stroke="#f2b705" strokeWidth="4" />
+    </svg>);
+  if (variant === "c") return (
+    <svg viewBox="0 0 640 360" role="img" aria-label={`Editorial illustration for: ${title}`} className={className} preserveAspectRatio="xMidYMid slice">
+      <rect width="640" height="360" fill="#f4f1e8" />
+      <circle cx="320" cy="175" r="138" fill="#0b183d" />
+      <circle cx="320" cy="175" r="152" fill="none" stroke="#d99e00" strokeWidth="3" />
+      {motif}
+      <path d="M48 48h120M48 312h120M472 48h120M472 312h120" stroke="#16295e" strokeWidth="4" strokeLinecap="round" opacity=".5" />
+    </svg>);
   return (
     <svg viewBox="0 0 640 360" role="img" aria-label={`Editorial illustration for: ${title}`} className={className} preserveAspectRatio="xMidYMid slice">
-      <defs><linearGradient id={`g-${slug}`} x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#0b183d"/><stop offset="1" stopColor="#04091f"/></linearGradient></defs>
+      <defs><linearGradient id={`g-${slug}`} x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#0d1d4d"/><stop offset="1" stopColor="#04091f"/></linearGradient></defs>
       <rect width="640" height="360" fill={`url(#g-${slug})`} />
-      <path d="M0 318h640" stroke="#f2b705" strokeWidth="3" opacity=".7" />
-      <circle cx="565" cy="55" r="90" fill="#16295e" opacity=".55" /><circle cx="60" cy="315" r="70" fill="#16295e" opacity=".45" />
-      {motifs[artMotif[slug] ?? "shield"]}
-    </svg>
-  );
+      <circle cx="320" cy="172" r="142" fill="none" stroke="#24366e" strokeWidth="2" />
+      <circle cx="320" cy="172" r="162" fill="none" stroke="#f2b705" strokeWidth="2" strokeDasharray="3 12" opacity=".65" />
+      {ticks.map((x, i) => <rect key={i} x={x} y={292 - ((s + i * 29) % 44)} width="5" height={26 + ((s + i * 29) % 44)} fill="#8fa3d9" opacity=".45" />)}
+      <path d="M0 318h640" stroke="#f2b705" strokeWidth="3" opacity=".8" />
+      {motif}
+    </svg>);
 }
