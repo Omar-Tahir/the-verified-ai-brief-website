@@ -64,6 +64,12 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
               <p className="mt-3 leading-relaxed text-slate-600">{a.bodySections ? a.analysis[0] : a.lede}</p>
             </section>
 
+            {a.photos?.map((p) => (
+              <figure key={p.src} className="mt-10 overflow-hidden rounded-3xl bg-white shadow-lg ring-1 ring-slate-100">
+                <div className="relative aspect-[4/3] w-full"><Image src={p.src} alt={p.alt} fill sizes="(max-width: 1024px) 90vw, 768px" className="object-cover object-top" /></div>
+                <figcaption className="p-5 text-sm leading-relaxed text-slate-600">{p.caption} <span className="text-slate-400">{p.credit}.</span></figcaption>
+              </figure>
+            ))}
             {a.keyFacts && <section aria-labelledby="key-facts" className="mt-12 rounded-3xl bg-white p-8 shadow-lg ring-1 ring-slate-100">
               <h2 id="key-facts" className="font-display text-3xl font-black">Key facts</h2>
               <ul className="mt-4 list-disc space-y-2.5 pl-5 leading-relaxed text-slate-700">{a.keyFacts.map((k) => <li key={k.slice(0,32)}>{k}</li>)}</ul>
@@ -138,6 +144,15 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
           </div>
 
           <aside className="space-y-7 lg:sticky lg:top-44 lg:self-start">
+            {a.cover && (a.shortUrl || a.facebookUrl) && (
+              <section className="overflow-hidden rounded-3xl bg-navy-900 text-white shadow-2xl" aria-label="Watch the verdict video">
+                <div className="relative mx-auto aspect-[9/16] max-h-[520px] w-full"><Image src={a.cover} alt={`Reel cover: ${a.title}`} fill sizes="360px" className="object-cover" /></div>
+                <div className="space-y-3 p-6">
+                  {a.shortUrl && <a href={a.shortUrl} target="_blank" rel="noreferrer" className="block rounded-full bg-gold-400 px-6 py-3 text-center font-black text-[#171200] hover:bg-white">▶ Watch the Short</a>}
+                  {a.facebookUrl && <a href={a.facebookUrl} target="_blank" rel="noreferrer" className="block rounded-full border border-white/30 px-6 py-3 text-center font-black hover:border-gold-400 hover:text-gold-400">Watch on Facebook</a>}
+                </div>
+              </section>
+            )}
             <section className="rounded-3xl bg-navy-900 p-8 text-white shadow-2xl">
               <p className="text-xs font-black tracking-[0.2em] text-gold-400 uppercase">Free newsletter</p>
               <h2 className="font-display mt-3 text-3xl font-black">Get the next verdict first.</h2>

@@ -1,6 +1,7 @@
 export type Verdict = "CONFIRMED" | "DEVELOPING";
 export interface Source { publisher: string; title: string; url: string; publishedAt?: string; accessedAt: string;
   type: "primary" | "court" | "regulator" | "company" | "reporting" | "data"; supports: string; }
+export interface ArticlePhoto { src: string; alt: string; caption: string; credit: string; }
 export interface Article {
   slug: string; title: string; verdict: Verdict; date: string; category: string;
   categoryLabel: string; image: string; imageAlt: string; lede: string;
@@ -11,6 +12,7 @@ export interface Article {
   headline?: string; description?: string; verdictLabel?: string; cover?: string;
   keyFacts?: string[]; faqs?: { q: string; a: string }[];
   bodySections?: { heading: string; paragraphs: string[]; bullets?: string[]; after?: string[] }[];
+  photos?: ArticlePhoto[];
 }
 export const categories = [
   { slug: "lawsuits", label: "AI Lawsuits" }, { slug: "regulation", label: "AI Regulation" },
@@ -988,6 +990,20 @@ export const articles: Article[] = [
     facebookUrl: "https://www.facebook.com/reel/1487220583590393/",
   },
 ];
+// Real credited photos (Wikimedia Commons / White House) + reel covers, Omar-approved 2026-12-19.
+const photoMap: Record<string, { cover: string; photos: ArticlePhoto[] }> = {
+  "nvidia-chips-china-smuggling-lutnick": { cover: "/assets/nvidia-chips-china-cover.jpg", photos: [{ src: "/assets/photos/nvidia-chips.jpg", alt: "Commerce Secretary Howard Lutnick official portrait", caption: "Commerce Secretary Howard Lutnick, who disputed the chip-diversion reporting under oath.", credit: "Photo: Daniel Torok / The White House, public domain, via Wikimedia Commons" }] },
+  "google-1b-ftc-settlement-gemini-children": { cover: "/assets/google-1b-kids-cover.jpg", photos: [{ src: "/assets/photos/google-1b.jpg", alt: "Googleplex sign at Google headquarters", caption: "The Googleplex in Mountain View, California.", credit: "Photo: Erik Möller, public domain, via Wikimedia Commons" }] },
+  "states-sue-ai-giants": { cover: "/assets/states-sue.jpg", photos: [{ src: "/assets/photos/states-sue.jpg", alt: "Rhode Island Attorney General Peter Neronha", caption: "Rhode Island Attorney General Peter Neronha, a lead plaintiff in the states' suit.", credit: "Photo: Kenneth C. Zirkel, CC BY-SA 4.0, via Wikimedia Commons" }] },
+  "ai-agent-degree": { cover: "/assets/ai-degree.jpg", photos: [{ src: "/assets/photos/ai-degree.jpg", alt: "Graduates at a university graduation ceremony", caption: "A university graduation ceremony (illustrative photo).", credit: "Photo: Sbmt, CC BY-SA 3.0, via Wikimedia Commons" }] },
+  "stubb-trump-ai-rules": { cover: "/assets/stubb-trump.jpg", photos: [{ src: "/assets/photos/stubb-trump.jpg", alt: "Finland President Alexander Stubb arriving at the White House", caption: "Finland's President Alexander Stubb arriving at the White House for a meeting with President Donald Trump.", credit: "Photo: The White House, public domain, via Wikimedia Commons" }] },
+  "turin-judge-chatgpt-rulings": { cover: "/assets/turin-judge.jpg", photos: [{ src: "/assets/photos/turin-judge.jpg", alt: "A judge's gavel in a courtroom", caption: "A courtroom gavel (illustrative photo).", credit: "Photo: Joe Gratz, CC0, via Wikimedia Commons" }] },
+  "characterai-chats-sale": { cover: "/assets/characterai.jpg", photos: [{ src: "/assets/photos/characterai.jpg", alt: "A person holding a smartphone", caption: "Chat histories at issue were created on phones and computers like this one (illustrative photo).", credit: "Photo: Dennis Cortés, CC0, via Wikimedia Commons" }] },
+  "eu-algorithm-firing-draft": { cover: "/assets/eu-algorithm.jpg", photos: [{ src: "/assets/photos/eu-algorithm.jpg", alt: "European Parliament building in Brussels", caption: "The European Parliament in Brussels, which must approve the proposal before it can become law.", credit: "Photo: Steven Lek, CC BY-SA 4.0, via Wikimedia Commons" }] },
+  "jensen-huang-one-dollar-salary": { cover: "/assets/huang-dollar.jpg", photos: [{ src: "/assets/photos/huang-dollar.jpg", alt: "Nvidia chief executive Jensen Huang speaking at Stanford", caption: "Nvidia chief executive Jensen Huang speaking at Stanford.", credit: "Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons" }] },
+  "korea-ai-exam-ban": { cover: "/assets/korea-ban.jpg", photos: [{ src: "/assets/photos/korea-ban.jpg", alt: "Students taking a computerized exam", caption: "Students taking a computerized exam (illustrative photo).", credit: "Photo: Michael Surran, CC BY-SA 2.0, via Wikimedia Commons" }] },
+};
+for (const a of articles) { const p = photoMap[a.slug]; if (p) { a.cover = p.cover; a.photos = p.photos; } }
 export const getArticle = (slug: string) => articles.find((a) => a.slug === slug);
 export const formatDate = (iso: string) =>
   new Date(iso + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
@@ -1005,6 +1021,7 @@ export const corrections: Correction[] = [
 // Build-time validation (CLAUDE.md §6): fail on unlinked sources or <5 per article.
 for (const a of articles) {
   if (!a.image.startsWith("/assets/landscape/") || !a.imageAlt) throw new Error(`${a.slug}: missing consistent landscape cover art`);
+  if (!a.cover || !a.photos?.length || a.photos.some((p) => !p.src || !p.alt || !p.caption || !p.credit)) throw new Error(`${a.slug}: missing reel cover or credited photo`);
   if (a.sources.length < 5 || a.sources.length > 7) throw new Error(`${a.slug}: ${a.sources.length} sources, outside the 5-7 validation band`);
   for (const s of a.sources) if (!s.url || !/^https:\/\//.test(s.url)) throw new Error(`${a.slug}: source without URL (${s.publisher})`);
 }
