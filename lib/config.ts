@@ -1,8 +1,9 @@
 export const site = {
   name: "The Verified AI Brief",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://theverifiedaibrief.com",
-  // Domain mailbox is the public identity; setup (SPF/DKIM/DMARC) is an owner launch step.
-  email: "editor@theverifiedaibrief.com",
+  // Public contact inbox (receives mail). The domain sending address is
+  // Resend-verified for sending only, so it stays out of public display.
+  email: "theverifiedaibrief@gmail.com",
   emailLive: true,
   social: {
     youtube: "https://www.youtube.com/@TheVerifiedAIBrief",

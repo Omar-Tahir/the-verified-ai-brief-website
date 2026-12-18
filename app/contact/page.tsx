@@ -6,7 +6,7 @@ export default function Contact() {
     <StaticPage kicker="Contact" title="Talk to the newsroom" lede="Corrections first: send the story link, the claim, and the primary source. Tips with documents beat tips with screenshots.">
       <div>
         <h2>Direct email</h2><p>We aim to respond within two working days. The form below is the fastest route for corrections.</p>
-        <p><a href="mailto:editor@theverifiedaibrief.com">editor@theverifiedaibrief.com</a></p>
+        <p><a href="mailto:theverifiedaibrief@gmail.com">theverifiedaibrief@gmail.com</a></p>
       </div>
       <form action="/api/contact" method="post" className="rounded-3xl bg-white p-8 shadow-xl">
         <h2>Send a message</h2>

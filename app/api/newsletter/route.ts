@@ -68,7 +68,10 @@ export async function POST(req: Request) {
   // Welcome email for new signups only; its failure must not lose the signup.
   if (created) {
     const welcome = await resend(key, "/emails", {
+      // From uses the Resend-verified domain for deliverability; that mailbox
+      // does not receive mail yet, so replies go to the public Gmail inbox.
       from: "The Verified AI Brief <editor@theverifiedaibrief.com>",
+      reply_to: "theverifiedaibrief@gmail.com",
       to: [email],
       subject: "Welcome to The Verified AI Brief — not first, verified",
       text: [
@@ -78,7 +81,7 @@ export async function POST(req: Request) {
         "",
         "AI news without the hype. Verified before it's published.",
         "",
-        "You can unsubscribe at any time using the unsubscribe link in any briefing email, or by writing to editor@theverifiedaibrief.com.",
+        "You can unsubscribe at any time using the unsubscribe link in any briefing email, or by writing to theverifiedaibrief@gmail.com.",
         "",
         "— The Verified AI Brief Editorial",
         "https://theverifiedaibrief.com",
