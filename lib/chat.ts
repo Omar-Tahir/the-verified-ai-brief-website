@@ -313,7 +313,7 @@ export async function geminiPhrase(question: string, base: ChatResult): Promise<
   try {
     const ctrl = new AbortController();
     const timer = setTimeout(() => ctrl.abort(), 8000);
-    const res = await fetch("https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent", {
+    const res = await fetch("https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent", {
       method: "POST",
       signal: ctrl.signal,
       headers: { "Content-Type": "application/json", "x-goog-api-key": key },
@@ -337,7 +337,7 @@ export async function geminiPhrase(question: string, base: ChatResult): Promise<
             ],
           },
         ],
-        generationConfig: { maxOutputTokens: 600, temperature: 0.2, thinkingConfig: { thinkingBudget: 0 } },
+        generationConfig: { maxOutputTokens: 600 },
       }),
     });
     clearTimeout(timer);
