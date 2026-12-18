@@ -37,7 +37,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
                 <Link href="/" className="hover:text-gold-400">Home</Link> / <Link href={`/category/${a.category}`} className="hover:text-gold-400">{a.categoryLabel}</Link>
               </nav>
               <div className="mt-6"><Badge verdict={a.verdict} /></div>
-              <h1 className="font-display mt-5 text-[clamp(38px,5.5vw,68px)] leading-[0.98] font-black">{a.title}</h1>
+              <h1 className="font-display mt-5 text-[clamp(32px,4.5vw,52px)] leading-[0.98] font-black">{a.title}</h1>
               <p className="mt-6 max-w-3xl text-xl leading-relaxed text-slate-300">{a.lede}</p>
               <p className="mt-7 text-sm font-bold tracking-wide text-slate-400 uppercase">The Verified AI Brief · <time dateTime={a.date}>{formatDate(a.date)}</time></p>
               <div className="mt-8 flex flex-wrap gap-3">
@@ -46,8 +46,8 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
                 <a href={`https://x.com/intent/post?text=${encodeURIComponent(a.title + " — verdict: " + a.verdict)}&url=${encodeURIComponent("https://theverifiedaibrief.com/articles/" + a.slug)}`} target="_blank" rel="noreferrer" className="rounded-full border border-white/30 px-6 py-3 font-black hover:border-gold-400 hover:text-gold-400">Share on X</a>
               </div>
             </div>
-            <figure className="relative min-h-[420px] overflow-hidden rounded-[28px] ring-1 ring-white/15 lg:min-h-[560px]">
-              <Image src={a.image} alt={a.imageAlt} fill priority sizes="(max-width:1024px) 100vw,35vw" className="object-cover object-top" />
+            <figure className="relative mx-auto aspect-[9/16] w-full max-w-[340px] overflow-hidden rounded-[24px] bg-mist shadow-2xl ring-1 ring-slate-200">
+              <Image src={a.image} alt={a.imageAlt} fill priority sizes="(max-width:1024px) 100vw,35vw" className="object-contain" />
             </figure>
           </div>
         </header>
@@ -91,7 +91,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
             </section>
           </div>
 
-          <aside className="space-y-7 lg:sticky lg:top-44 lg:self-start">
+          <aside className="space-y-7 lg:sticky lg:top-8 lg:self-start">
             <section className="rounded-3xl bg-navy-900 p-8 text-white shadow-2xl">
               <p className="text-xs font-black tracking-[0.2em] text-gold-400 uppercase">Free newsletter</p>
               <h2 className="font-display mt-3 text-3xl font-black">Get the next verdict first.</h2>

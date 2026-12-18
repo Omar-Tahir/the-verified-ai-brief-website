@@ -4,7 +4,7 @@ export default function StaticPage({ kicker, title, lede, children }: { kicker: 
     <header className="bg-[radial-gradient(900px_420px_at_90%_-10%,#27408f_0,transparent_55%),linear-gradient(135deg,#04091f,#0b183d)] text-white">
       <div className="mx-auto max-w-7xl px-5 py-16 lg:px-8 lg:py-20">
         <p className="text-xs font-black tracking-[0.2em] text-gold-400 uppercase">{kicker}</p>
-        <h1 className="font-display mt-4 max-w-4xl text-[clamp(42px,6vw,76px)] leading-[0.98] font-black">{title}</h1>
+        <h1 className="font-display mt-4 max-w-4xl text-[clamp(32px,4.5vw,48px)] leading-[0.98] font-black">{title}</h1>
         <p className="mt-6 max-w-3xl text-xl leading-relaxed text-slate-300">{lede}</p>
       </div>
     </header>

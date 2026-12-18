@@ -34,7 +34,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             {ticker.map((a, i) => <Link key={i} href={`/articles/${a.slug}`} className="whitespace-nowrap hover:text-gold-400"><span className="text-gold-400">● {a.verdict}</span>&nbsp; {a.title}</Link>)}
           </div>
         </div>
-        <header className="sticky top-0 z-40 bg-navy-900/95 text-white shadow-[0_18px_50px_rgba(4,9,31,0.35)] backdrop-blur">
+        <header className="relative z-40 bg-navy-900 text-white shadow-[0_18px_50px_rgba(4,9,31,0.35)] backdrop-blur">
           <div className="mx-auto flex max-w-7xl items-center gap-4 px-5 py-4 lg:px-8">
             <Link href="/" className="flex items-center gap-4">
               <Image src="/assets/logo.png" alt="The Verified AI Brief gold shield logo" width={56} height={56} className="rounded-2xl ring-2 ring-gold-400/70" priority />

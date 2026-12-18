@@ -11,10 +11,9 @@ export function Badge({ verdict }: { verdict: Article["verdict"] }) {
 export function ArticleCard({ article, priority = false }: { article: Article; priority?: boolean }) {
   return (
     <article className="group flex flex-col overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-[0_14px_40px_rgba(6,13,36,0.07)] transition duration-300 hover:-translate-y-1.5 hover:shadow-[0_28px_60px_rgba(6,13,36,0.16)]">
-      <Link href={`/articles/${article.slug}`} className="relative block aspect-[16/10] overflow-hidden bg-navy-900" aria-label={article.title}>
+      <Link href={`/articles/${article.slug}`} className="relative block aspect-[4/3] overflow-hidden bg-[linear-gradient(160deg,#eef1f9,#dfe6f5)] p-4" aria-label={article.title}>
         <Image src={article.image} alt={article.imageAlt} fill sizes="(max-width:768px) 100vw,(max-width:1200px) 50vw,33vw" priority={priority}
-          className="object-cover object-top transition duration-500 group-hover:scale-[1.04]" />
-        <span className="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-navy-950/70 to-transparent" />
+          className="object-contain drop-shadow-[0_16px_24px_rgba(6,13,36,0.28)] transition duration-500 group-hover:scale-[1.03]" />
         <span className="absolute bottom-3 left-3"><Badge verdict={article.verdict} /></span>
       </Link>
       <div className="flex flex-1 flex-col gap-3 p-6">
@@ -41,9 +40,9 @@ export function NewsletterForm({ dark = false }: { dark?: boolean }) {
       <label className="sr-only" htmlFor={dark ? "nl-dark" : "nl-light"}>Email address</label>
       <div className={`flex flex-col gap-3 sm:flex-row ${dark ? "" : ""}`}>
         <input id={dark ? "nl-dark" : "nl-light"} name="email" type="email" required autoComplete="email" placeholder="you@example.com"
-          className="min-w-0 flex-1 rounded-full border border-white/20 bg-white px-5 py-3.5 text-slate-900 outline-none placeholder:text-slate-400 focus:ring-4 focus:ring-gold-400/50" />
+          className="min-w-0 flex-1 rounded-full border border-slate-300 bg-white px-5 py-3.5 text-slate-900 outline-none placeholder:text-slate-400 focus:ring-4 focus:ring-gold-400/50" />
         <input name="website" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden="true" />
-        <button className="rounded-full bg-gold-400 px-7 py-3.5 font-black text-[#171200] transition hover:bg-white">Get free verdicts</button>
+        <button className="rounded-full bg-navy-900 px-7 py-3.5 font-black text-white transition hover:bg-gold-400 hover:text-[#171200]">Get free verdicts</button>
       </div>
       <p className={`mt-3 text-sm ${dark ? "text-slate-300" : "text-slate-500"}`}>Free daily briefing. No spam, unsubscribe anytime. Paid tier comes later — only after the free list earns it.</p>
     </form>

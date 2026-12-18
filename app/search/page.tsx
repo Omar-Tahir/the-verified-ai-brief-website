@@ -4,6 +4,6 @@ export const metadata: Metadata = { title: "Search verdicts", description: "Sear
 export default function Search() {
   return <main><header className="bg-navy-900 text-white"><div className="mx-auto max-w-7xl px-5 py-16 lg:px-8">
     <p className="text-xs font-black tracking-[0.2em] text-gold-400 uppercase">Instant search</p>
-    <h1 className="font-display mt-3 text-[clamp(42px,6vw,72px)] font-black">Search verdicts</h1></div></header>
+    <h1 className="font-display mt-3 text-[clamp(32px,4.5vw,48px)] font-black">Search verdicts</h1></div></header>
     <section className="mx-auto max-w-7xl px-5 py-14 lg:px-8"><SearchClient /></section></main>;
 }
