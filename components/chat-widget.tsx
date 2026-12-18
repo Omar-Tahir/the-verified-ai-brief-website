@@ -9,7 +9,7 @@ export default function ChatWidget() {
   const [open, setOpen] = useState(false);
   const [input, setInput] = useState("");
   const [busy, setBusy] = useState(false);
-  const [msgs, setMsgs] = useState<Msg[]>([{ role: "bot", text: "Ask the verdicts. I answer only from stories we've checked against linked sources — if we haven't verified it, I'll say so." }]);
+  const [msgs, setMsgs] = useState<Msg[]>([{ role: "bot", text: "Ask the verdicts. I only answer questions about The Verified AI Brief — our published verdicts, their linked sources, how we verify, and the newsletter. Anything else, I'll politely decline." }]);
   const logRef = useRef<HTMLDivElement>(null);
   useEffect(() => { logRef.current?.scrollTo({ top: logRef.current.scrollHeight }); }, [msgs, open]);
 
