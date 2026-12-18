@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import Image from "next/image";
+import { EditorialArt } from "@/components/art";
+import { corrections } from "@/lib/articles";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { articles, formatDate, getArticle, readMins } from "@/lib/articles";
@@ -9,13 +10,14 @@ export function generateStaticParams() { return articles.map((a) => ({ slug: a.s
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params; const a = getArticle(slug); if (!a) return {};
   return { title: a.title, description: a.lede, alternates: { canonical: `/articles/${a.slug}` },
-    openGraph: { type: "article", title: a.title, description: a.lede, publishedTime: a.date, images: [{ url: a.image, alt: a.imageAlt }] },
-    twitter: { card: "summary_large_image", title: a.title, description: a.lede, images: [a.image] } };
+    openGraph: { type: "article", title: a.title, description: a.lede, publishedTime: a.date },
+    twitter: { card: "summary_large_image", title: a.title, description: a.lede } };
 }
 
 export default async function ArticlePage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params; const a = getArticle(slug); if (!a) notFound();
-  const related = articles.filter((x) => x.slug !== a.slug).slice(0, 3);
+  const related = [...articles.filter((x) => x.slug !== a.slug && x.category === a.category), ...articles.filter((x) => x.slug !== a.slug && x.category !== a.category)].slice(0, 3);
+  const articleCorrections = corrections.filter((c) => c.slug === a.slug);
   const schema = { "@context": "https://schema.org", "@type": "NewsArticle", headline: a.title, description: a.lede,
     datePublished: a.date, dateModified: a.updated, image: [`https://theverifiedaibrief.com${a.image}`],
     author: { "@type": "Organization", name: "The Verified AI Brief" },
@@ -26,7 +28,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
     { "@type": "ListItem", position: 2, name: a.categoryLabel, item: `https://theverifiedaibrief.com/category/${a.category}` },
     { "@type": "ListItem", position: 3, name: a.title }] };
   return (
-    <main>
+    <main id="main">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(crumbs) }} />
       <article>
@@ -46,9 +48,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
                 <a href={`https://x.com/intent/post?text=${encodeURIComponent(a.title + " — verdict: " + a.verdict)}&url=${encodeURIComponent("https://theverifiedaibrief.com/articles/" + a.slug)}`} target="_blank" rel="noreferrer" className="rounded-full border border-white/30 px-6 py-3 font-black hover:border-gold-400 hover:text-gold-400">Share on X</a>
               </div>
             </div>
-            <figure className="relative mx-auto aspect-[16/9] w-full overflow-hidden rounded-[24px] bg-mist shadow-2xl ring-1 ring-slate-200">
-              <Image src={a.image} alt={a.imageAlt} fill priority sizes="(max-width:1024px) 100vw,35vw" className="object-cover" />
-            </figure>
+            <figure className="relative mx-auto aspect-[16/9] w-full overflow-hidden rounded-[24px] shadow-2xl ring-1 ring-slate-200"><EditorialArt slug={a.slug} title={a.title} className="h-full w-full" /></figure>
           </div>
         </header>
 
@@ -78,16 +78,21 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
             </section>
 
             <section aria-labelledby="sources" className="mt-12">
-              <h2 id="sources" className="font-display text-4xl font-black">Sources</h2><p className="mt-3 text-slate-600">{a.sources.length} references checked for this story, primary source first. Where a publisher link is available it is linked directly; otherwise the outlet and date are named.</p>
+              <h2 id="sources" className="font-display text-4xl font-black">Sources</h2>
+              <p className="tabular mt-3 text-slate-600">{a.sources.length} linked references checked for this story, primary source first. Every entry links to the document or report itself.</p>
               <ol className="mt-6 space-y-4">
                 {a.sources.map((s, i) => (
-                  <li key={s.label} className="flex gap-4 rounded-2xl bg-white p-6 shadow">
-                    <span className="font-display text-2xl font-black text-gold-500">{i + 1}</span>
-                    <span className="leading-relaxed text-slate-700">{s.url ? <a className="font-bold text-navy-800 underline decoration-gold-400 decoration-2 underline-offset-4" href={s.url} target="_blank" rel="noreferrer">{s.label}</a> : s.label}</span>
+                  <li key={s.url} id={`source-${i + 1}`} className="flex gap-4 rounded-2xl bg-white p-6 shadow">
+                    <span className="tabular font-display text-2xl font-black text-gold-500">{i + 1}</span>
+                    <span className="leading-relaxed text-slate-700">
+                      <a className="font-bold text-navy-800 underline decoration-gold-400 decoration-2 underline-offset-4 hover:text-gold-500" href={s.url} target="_blank" rel="noopener noreferrer">{s.publisher} — {s.title}</a>
+                      <span className="block text-sm text-slate-500">{s.type}{s.publishedAt ? ` · ${formatDate(s.publishedAt)}` : ""} · accessed {formatDate(s.accessedAt)} · supports: {s.supports}</span>
+                    </span>
                   </li>
                 ))}
               </ol>
-              <p className="mt-6 text-slate-600">Spot an error? <Link href="/corrections" className="font-black text-navy-800 underline decoration-gold-400 decoration-2 underline-offset-4">Tell us</Link> — material errors are corrected transparently.</p>
+              {articleCorrections.length > 0 && <div className="mt-8 rounded-2xl bg-amber-50 p-6 ring-1 ring-amber-200"><h3 className="font-display text-xl font-extrabold">Corrections &amp; updates</h3>{articleCorrections.map((c) => <p key={c.date} className="mt-2 leading-relaxed text-slate-700"><strong>{formatDate(c.date)}:</strong> {c.was} {c.now}</p>)}</div>}
+              <p className="mt-6 text-slate-600">Spot an error? <Link href="/corrections" className="font-black text-navy-800 underline decoration-gold-400 decoration-2 underline-offset-4">Flag it</Link> — material errors are corrected transparently.</p>
             </section>
           </div>
 

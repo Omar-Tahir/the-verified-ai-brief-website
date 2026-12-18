@@ -13,7 +13,7 @@ export async function POST(req: Request) {
   if (webhook) {
     const res = await fetch(webhook, { method: "POST", headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ name, email, topic, message }) }).catch(() => null);
-    if (!res?.ok) return Response.json({ error: "Delivery failed. Email theverifiedaibrief@gmail.com instead." }, { status: 502 });
+    if (!res?.ok) return Response.json({ error: "Delivery failed. Use the contact form again shortly." }, { status: 502 });
   }
   return formRedirect(req, "/contact?sent=ok");
 }

@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { EditorialArt } from "@/components/art";
 import Link from "next/link";
 import { articles, categories } from "@/lib/articles";
 import { ArticleCard, Badge, MostWatched, NewsletterForm, SubscribeBlock } from "@/components/ui";
@@ -7,7 +7,7 @@ export default function Home() {
   const top = articles.find((a) => a.slug === "stubb-trump-ai-rules")!;
   const rest = articles.filter((a) => a.slug !== top.slug);
   return (
-    <main>
+    <main id="main">
       <section className="border-b border-slate-200 bg-[linear-gradient(180deg,#ffffff,#f2f4fa)]">
         <div className="mx-auto max-w-7xl px-5 py-10 lg:px-8 lg:py-14">
           <div className="rise grid items-center gap-10 lg:grid-cols-[1.1fr_0.9fr]">
@@ -17,14 +17,14 @@ export default function Home() {
               <p className="mt-5 max-w-xl text-lg leading-relaxed text-slate-600">Two stories a day, checked claim by claim against primary sources. Every story carries a verdict — <strong>CONFIRMED</strong> or <strong>REPORTED — DEVELOPING</strong> — so you know what&apos;s proven before you act on it.</p>
               <div id="subscribe" className="mt-8 max-w-xl scroll-mt-40"><NewsletterForm id="nl-hero" /></div>
               <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm font-bold text-slate-600">
-                <li>✓ Primary sources first</li><li>✓ 5–7 references per story</li><li>✓ Allegations labelled</li>
+                <li>✓ Primary sources first</li><li>✓ {Math.min(...articles.map(a=>a.sources.length))}–{Math.max(...articles.map(a=>a.sources.length))} linked references per story</li><li className="tabular">✓ {articles.length} verdicts published</li><li>✓ Allegations labelled</li>
                 <li><Link href="/corrections" className="underline decoration-gold-400 decoration-2 underline-offset-4">✓ Corrections in public</Link></li>
               </ul>
             </div>
             <article className="rounded-[24px] border border-slate-200 bg-white p-6 shadow-[0_30px_70px_rgba(6,13,36,0.14)]" aria-label="Sample verdict">
               <p className="text-xs font-black tracking-[0.2em] text-slate-400 uppercase">Sample verdict · Top story</p>
               <div className="relative mt-4 aspect-[16/9] overflow-hidden rounded-2xl">
-                <Image src={top.image} alt={top.imageAlt} fill priority sizes="(max-width:1024px) 100vw,40vw" className="object-cover" />
+                <EditorialArt slug={top.slug} title={top.title} className="h-full w-full" />
               </div>
               <div className="mt-5"><Badge verdict={top.verdict} /></div>
               <h2 className="font-display mt-3 text-2xl leading-tight font-extrabold"><Link href={`/articles/${top.slug}`} className="hover:underline decoration-gold-400 decoration-4 underline-offset-4">{top.title}</Link></h2>
@@ -54,7 +54,7 @@ export default function Home() {
             <p className="text-xs font-black tracking-[0.2em] text-gold-400 uppercase">Corrections promise</p>
             <h2 className="font-display mt-3 text-3xl font-black">Spot an error? We fix it in public.</h2>
             <p className="mt-4 leading-relaxed text-slate-300">Material errors are corrected transparently, with the change stated — not silently edited away.</p>
-            <ul className="mt-5 space-y-2.5 leading-relaxed text-slate-200"><li>✓ Verdict on every story, claim by claim</li><li>✓ Primary sources named, allegations labelled</li><li>✓ What is not confirmed, stated plainly</li></ul>
+            <ul className="mt-5 space-y-2.5 leading-relaxed text-slate-200"><li>✓ Verdict on every story, claim by claim</li><li>✓ Primary sources linked, allegations labelled</li><li>✓ What is not confirmed, stated plainly</li></ul>
             <Link href="/corrections" className="mt-6 font-black text-gold-400">Our corrections policy →</Link>
           </section>
           <section className="flex flex-col justify-center rounded-3xl border border-slate-200 bg-white p-8 shadow-xl">

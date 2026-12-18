@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { EditorialArt } from "@/components/art";
 import Link from "next/link";
 import { articles, formatDate, type Article } from "@/lib/articles";
 
@@ -13,8 +13,7 @@ export function ArticleCard({ article, priority = false }: { article: Article; p
   return (
     <article className="group flex flex-col overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-[0_14px_40px_rgba(6,13,36,0.07)] transition duration-300 hover:-translate-y-1.5 hover:shadow-[0_28px_60px_rgba(6,13,36,0.16)]">
       <Link href={`/articles/${article.slug}`} className="relative block aspect-[16/9] overflow-hidden bg-navy-900" aria-label={article.title}>
-        <Image src={article.image} alt={article.imageAlt} fill sizes="(max-width:768px) 100vw,(max-width:1200px) 50vw,33vw" priority={priority}
-          className="object-cover transition duration-500 group-hover:scale-[1.03]" />
+        <EditorialArt slug={article.slug} title={article.title} className="h-full w-full transition duration-500 group-hover:scale-[1.03]" />
       </Link>
       <div className="flex flex-1 flex-col gap-3 p-6">
         <div className="flex flex-wrap items-center gap-3"><Badge verdict={article.verdict} />
@@ -26,9 +25,10 @@ export function ArticleCard({ article, priority = false }: { article: Article; p
           <Link href={`/articles/${article.slug}`} className="hover:underline decoration-gold-400 decoration-4 underline-offset-4">{article.title}</Link>
         </h3>
         <p className="flex-1 leading-relaxed text-slate-600">{article.lede}</p>
+        <p className="tabular text-sm font-bold text-slate-500">{article.sources.length} linked references</p>
         <div className="flex items-center justify-between border-t border-slate-100 pt-4">
           <Link href={`/articles/${article.slug}`} className="font-black text-navy-800 hover:text-gold-500">Read the verdict →</Link>
-          {watch && <a href={watch} target="_blank" rel="noreferrer" className="min-h-11 content-center text-sm font-bold text-slate-500 hover:text-navy-800">▶ Watch</a>}
+          {watch && <a href={watch} target="_blank" rel="noreferrer" className="min-h-11 content-center text-sm font-bold text-slate-500 hover:text-navy-800">▶ Watch the Short</a>}
         </div>
       </div>
     </article>

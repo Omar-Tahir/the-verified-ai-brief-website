@@ -1,0 +1,27 @@
+// Bespoke editorial SVG art: navy/gold conceptual motifs, per-story variation, no baked headline text.
+const motifs: Record<string, React.ReactNode> = {
+  scales: (<><path d="M320 60v180M240 90h160M240 90l-45 80h90zM400 90l-45 80h90z" stroke="#f2b705" strokeWidth="7" fill="none" strokeLinejoin="round"/><path d="M195 170a45 18 0 0 0 90 0M355 170a45 18 0 0 0 90 0" fill="#f2b705" opacity=".85"/><rect x="270" y="245" width="100" height="14" rx="7" fill="#f2b705"/></>),
+  shield: (<><path d="M320 45l95 35v85c0 65-42 105-95 130-53-25-95-65-95-130V80z" fill="none" stroke="#f2b705" strokeWidth="8"/><path d="M275 165l32 32 62-68" stroke="#fff" strokeWidth="13" fill="none" strokeLinecap="round" strokeLinejoin="round"/></>),
+  globe: (<><circle cx="320" cy="170" r="105" fill="none" stroke="#f2b705" strokeWidth="7"/><ellipse cx="320" cy="170" rx="48" ry="105" fill="none" stroke="#8fa3d9" strokeWidth="4"/><path d="M215 170h210M232 112h176M232 228h176" stroke="#8fa3d9" strokeWidth="4"/></>),
+  doc: (<><rect x="245" y="45" width="150" height="250" rx="10" fill="#f6f7fb"/><path d="M270 95h100M270 130h100M270 165h70" stroke="#16295e" strokeWidth="9" strokeLinecap="round"/><path d="M272 225l22 22 46-52" stroke="#d99e00" strokeWidth="12" fill="none" strokeLinecap="round"/></>),
+  chat: (<><rect x="205" y="80" width="230" height="130" rx="24" fill="#f6f7fb"/><path d="M270 210l-15 55 70-55" fill="#f6f7fb"/><circle cx="270" cy="145" r="13" fill="#16295e"/><circle cx="320" cy="145" r="13" fill="#d99e00"/><circle cx="370" cy="145" r="13" fill="#16295e"/><rect x="430" y="55" width="58" height="58" rx="12" fill="none" stroke="#f2b705" strokeWidth="7"/><path d="M445 70v28M445 106v.1" stroke="#f2b705" strokeWidth="8" strokeLinecap="round"/></>),
+  human: (<><circle cx="320" cy="105" r="42" fill="#f2b705"/><path d="M235 285c8-62 45-92 85-92s77 30 85 92z" fill="#f6f7fb"/><path d="M150 120h70M420 120h70" stroke="#8fa3d9" strokeWidth="6" strokeLinecap="round" strokeDasharray="2 14"/></>),
+  coin: (<><circle cx="320" cy="170" r="105" fill="none" stroke="#f2b705" strokeWidth="9"/><circle cx="320" cy="170" r="86" fill="none" stroke="#8fa3d9" strokeWidth="3"/><text x="320" y="205" textAnchor="middle" fontSize="105" fontWeight="800" fill="#fff" fontFamily="Georgia,serif">$1</text></>),
+  exam: (<><rect x="230" y="50" width="180" height="240" rx="12" fill="#f6f7fb"/><path d="M258 105h124M258 145h124M258 185h80" stroke="#16295e" strokeWidth="9" strokeLinecap="round"/><circle cx="392" cy="248" r="42" fill="#b91c1c"/><path d="M372 228l40 40M412 228l-40 40" stroke="#fff" strokeWidth="11" strokeLinecap="round"/></>),
+};
+export const artMotif: Record<string, string> = {
+  "states-sue-ai-giants": "scales", "ai-agent-degree": "doc", "stubb-trump-ai-rules": "globe",
+  "turin-judge-chatgpt-rulings": "shield", "characterai-chats-sale": "chat",
+  "eu-algorithm-firing-draft": "human", "jensen-huang-one-dollar-salary": "coin", "korea-ai-exam-ban": "exam",
+};
+export function EditorialArt({ slug, title, className = "" }: { slug: string; title: string; className?: string }) {
+  return (
+    <svg viewBox="0 0 640 360" role="img" aria-label={`Editorial illustration for: ${title}`} className={className} preserveAspectRatio="xMidYMid slice">
+      <defs><linearGradient id={`g-${slug}`} x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#0b183d"/><stop offset="1" stopColor="#04091f"/></linearGradient></defs>
+      <rect width="640" height="360" fill={`url(#g-${slug})`} />
+      <path d="M0 318h640" stroke="#f2b705" strokeWidth="3" opacity=".7" />
+      <circle cx="565" cy="55" r="90" fill="#16295e" opacity=".55" /><circle cx="60" cy="315" r="70" fill="#16295e" opacity=".45" />
+      {motifs[artMotif[slug] ?? "shield"]}
+    </svg>
+  );
+}
