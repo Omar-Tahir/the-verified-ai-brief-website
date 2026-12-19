@@ -208,6 +208,186 @@ export const articles: Article[] = [
     ]
   },
   {
+    "slug": "kaiser-nurses-strike-ai-december-21",
+    "title": "25,000 Kaiser nurses strike over AI — Dec 21",
+    "headline": "25,000 Kaiser Nurses to Strike Over AI on December 21 — Union Demands Written Limits, Kaiser Calls It Unnecessary",
+    "description": "California nurses representing 25,000 RNs and nurse practitioners confirmed a 48-hour Kaiser strike from 21 Dec over AI protections. Kaiser disputes the union's unsafe-AI claim and says hospitals stay open.",
+    "verdict": "CONFIRMED",
+    "verdictLabel": "CONFIRMED strike — 'unsafe AI' is the union's allegation, Kaiser disputes it",
+    "date": "2026-12-19",
+    "updated": "2026-12-19",
+    "category": "jobs",
+    "categoryLabel": "AI Jobs",
+    "image": "/assets/landscape/kaiser-nurses-strike.jpg",
+    "cover": "/assets/kaiser-nurses-strike-cover.jpg",
+    "imageAlt": "Cover art: 25,000 nurses strike over AI, December 21, 22 facilities, 48 hours",
+    "lede": "About 25,000 registered nurses and nurse practitioners represented by the California Nurses Association will strike at 22 Kaiser Permanente facilities in California for 48 hours from 7 a.m. on 21 December 2026, their union confirmed on 18 December. The dispute is over written contract limits on artificial intelligence. The union calls Kaiser's AI use unsafe — that is its allegation. Kaiser disputes it, calls the strike unnecessary, and says its hospitals and medical offices will remain open.",
+    "keyFacts": [
+      "Strike: 7 a.m. Monday 21 December to 7 a.m. Wednesday 23 December 2026 — 48 hours, covering the 21 and 22 December strike days.",
+      "Who: about 25,000 registered nurses and nurse practitioners represented by CNA/NNU at 22 Kaiser Permanente facilities in Northern and Central California and Los Angeles. That is the represented workforce; neither side has said how many will actually walk out.",
+      "Union demands: written protections on AI, protection of nurse and patient data, limits on nurses' liability when AI harms patients, and — added in the 18 December confirmation — the ability to opt out of AI a nurse believes is unsafe.",
+      "Kaiser's position: AI does not deliver nursing care or replace clinical judgment, those principles are already in the contract, its proposal adds explicit AI protections, and the strike is unnecessary and irresponsible during the holidays and peak respiratory virus season.",
+      "Kaiser says hospitals and medical offices will remain open under contingency plans. A late deal could still call the strike off."
+    ],
+    "bodySections": [
+      {
+        "heading": "What happened?",
+        "paragraphs": [
+          "The California Nurses Association/National Nurses United (CNA/NNU) gave Kaiser Permanente formal notice on 11 December 2026 of a two-day strike, then confirmed on 18 December that it is going ahead: 7 a.m. on Monday 21 December to 7 a.m. on Wednesday 23 December, at 22 listed facilities from Antioch, Fremont and Fresno to Oakland, Sacramento, San Francisco, San Jose and Los Angeles. Becker's Hospital Review and the Victorville Daily Press independently carried the notice, dates and facility count.",
+          "The union says nurses have been through dozens of negotiation sessions since July 2026 with little to no movement on its AI proposal. Its core demand is contract language that protects nurses and patient data, limits worker liability when AI harms patients, and — in the 18 December release — gives nurses the ability to opt out of using AI they believe to be unsafe. CNA president Michelle Gutierrez Vo, a Kaiser Fremont nurse, put it bluntly: 'We believe our patients should not be treated like guinea pigs and we want written protections against unsafe A.I. for ourselves and our patients.'"
+        ]
+      },
+      {
+        "heading": "Allegation versus Kaiser's answer",
+        "paragraphs": [
+          "Read the labels carefully. That the strike notice was given, confirmed, and covers these dates and facilities is confirmed by both sides' own statements. That Kaiser's AI is 'unsafe', 'unproven, untested, and unregulated' is the union's allegation — its releases name no specific AI product, and no regulator or court finding is cited. The union's claims that Kaiser spends hundreds of millions of dollars on AI products and made $35 billion in profits are likewise union claims, not figures we have verified.",
+          "Kaiser answers in its own published statements of 14 and 15 December. It says it embraces responsible AI, that 'AI does not deliver nursing care or replace clinical judgment', and that those principles are already embedded in its contract with CNA — quoting contract language that new technologies shall not replace registered nurses, interfere with their clinical judgment, or require them to practise in a way that jeopardises their licence. Kaiser says its current proposal adds further protections and makes them explicitly apply to AI, that the two sides had reached 12 tentative agreements by 14 December, and that calling a strike during the holidays and peak respiratory virus season is 'irresponsible' and 'unnecessary'. Neither side has published the exact AI wording it is proposing, so the precise gap between the two positions cannot be checked from public documents."
+        ]
+      },
+      {
+        "heading": "What patients should expect",
+        "paragraphs": [
+          "Kaiser says it has robust contingency plans, that hospitals and medical offices will remain open, and that members can access care through kp.org and its mobile app around the clock. The union says it gave 10 days' advance notice precisely so alternative patient-care plans could be made. A settlement before 21 December could still call the strike off — Workers Rights News reported on 16 December that no deal had been announced and bargaining was continuing."
+        ]
+      }
+    ],
+    "checked": [
+      {
+        "claim": "Strike notice given 11 Dec, confirmed going ahead 18 Dec, 7 a.m. 21 Dec–7 a.m. 23 Dec 2026",
+        "finding": "CONFIRMED — CNA/NNU releases of 11 and 18 Dec (primary); Kaiser statements respond to the same notice and dates."
+      },
+      {
+        "claim": "About 25,000 RNs and nurse practitioners at 22 facilities in Northern/Central California and Los Angeles",
+        "finding": "CONFIRMED as the represented workforce — CNA/NNU; carried independently by Becker's and Victorville Daily Press. Actual walkout numbers are not stated by either side."
+      },
+      {
+        "claim": "Dozens of bargaining sessions since July 2026, little movement on AI",
+        "finding": "CONFIRMED that sessions have run since July (both sides); 'little to no movement' is the union's characterisation."
+      },
+      {
+        "claim": "Demands: data protection, liability limits, written AI safeguards, opt-out from AI believed unsafe",
+        "finding": "CONFIRMED as the union's stated demands — CNA/NNU 11 Dec, opt-out added 18 Dec."
+      },
+      {
+        "claim": "Patients 'should not be treated like guinea pigs' — Michelle Gutierrez Vo",
+        "finding": "CONFIRMED quote — CNA/NNU releases."
+      },
+      {
+        "claim": "Kaiser's AI is unsafe, unproven and unregulated",
+        "finding": "ALLEGATION — the union's claim. No specific AI product is named and no regulator/court finding is cited; Kaiser disputes it."
+      },
+      {
+        "claim": "Kaiser: AI does not deliver nursing care or replace clinical judgment; protections already in contract; proposal adds AI protections",
+        "finding": "CONFIRMED as Kaiser's stated position — Kaiser statements 14–15 Dec, including quoted contract language."
+      },
+      {
+        "claim": "12 tentative agreements by 14 Dec; strike 'unnecessary'/'irresponsible' in holidays and peak respiratory season",
+        "finding": "CONFIRMED as Kaiser's stated position — Kaiser 14–15 Dec; Workers Rights News reported no settlement as of 16 Dec."
+      },
+      {
+        "claim": "Hospitals and medical offices stay open under contingency plans",
+        "finding": "CONFIRMED as Kaiser's stated plan — Kaiser 14 Dec statement."
+      },
+      {
+        "claim": "Kaiser spends hundreds of millions on AI; $35B profits",
+        "finding": "UNVERIFIED union claims — stated in CNA/NNU releases, not independently confirmed here."
+      }
+    ],
+    "notConfirmed": "Whether Kaiser's AI tools are actually unsafe is not established: the union names no specific product and cites no regulator or court finding, and Kaiser disputes the claim. Neither side has published its exact proposed AI contract wording, how many of the 25,000 represented nurses will actually walk out, or whether a late deal will call the strike off. The union's spending and profit figures are its own claims.",
+    "analysis": [
+      "This is a confirmed strike over an unproven allegation, and both halves matter. The walkout itself — notice, dates, facilities, demands — is documented by the union and answered by Kaiser in its own statements. The reason given for it, unsafe AI at the bedside, is contested: nurses want data, liability and opt-out protections written into their contract, while Kaiser says clinical judgment is already protected and its offer goes further. What neither side has published is the actual contract language, which is where this dispute will really be settled."
+    ],
+    "whyItMatters": "Hospitals everywhere are putting AI into charting, triage and monitoring, and this is one of the largest workforces yet to make AI terms a strike issue. The questions are the ones every clinician now faces: whose data trains the tool, who is liable when it errs, and can a nurse refuse a tool she believes is unsafe? Whatever Kaiser and CNA finally sign will be read by health systems and unions well beyond California.",
+    "whatChangesVerdict": "Three things. First, whether a deal before 7 a.m. on 21 December calls the strike off, or it runs the full 48 hours. Second, the final contract text — published AI language on data, liability and opt-outs would show who actually won the point. Third, any named AI product, regulator finding or documented patient harm, which would move 'unsafe AI' from allegation toward evidence. Until then the label stands: confirmed strike, disputed allegation.",
+    "faqs": [
+      {
+        "q": "When is the Kaiser nurses strike?",
+        "a": "From 7 a.m. on Monday 21 December to 7 a.m. on Wednesday 23 December 2026 — 48 hours covering the 21 and 22 December strike days — at 22 Kaiser Permanente facilities in Northern and Central California and Los Angeles, per the CNA/NNU confirmation of 18 December."
+      },
+      {
+        "q": "Why are the nurses striking?",
+        "a": "Their union says Kaiser has not agreed written contract protections on AI: protecting nurse and patient data, limiting nurses' liability when AI harms patients, and letting nurses opt out of AI they believe is unsafe. Kaiser disputes that its AI is unsafe and says protections already exist and its proposal adds more."
+      },
+      {
+        "q": "Will Kaiser hospitals close?",
+        "a": "Kaiser says no: hospitals and medical offices will remain open under contingency plans, with care available through kp.org and its mobile app. The union says it gave 10 days' notice so alternative care plans could be made."
+      },
+      {
+        "q": "Is it proven that Kaiser's AI is unsafe?",
+        "a": "No. 'Unsafe AI' is the union's allegation. Its releases name no specific AI product and cite no regulator or court finding, and Kaiser says AI does not deliver nursing care or replace clinical judgment. The strike is confirmed; the allegation is disputed."
+      },
+      {
+        "q": "Could the strike still be called off?",
+        "a": "Yes. Bargaining was continuing and no settlement had been announced as of the 18 December union confirmation; a late deal before 21 December could cancel or shorten the walkout."
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "California Nurses Association / National Nurses United",
+        "title": "25,000 Kaiser Permanente nurses to strike Dec. 21 and Dec. 22 over unsafe A.I.",
+        "url": "https://www.nationalnursesunited.org/press/kaiser-permanente-nurses-to-strike-dec-21-and-dec-22-over-unsafe-ai",
+        "publishedAt": "2026-12-18",
+        "accessedAt": "2026-12-19",
+        "type": "primary",
+        "supports": "Strike confirmation; 25,000 RNs/NPs, 22 facilities, dates; data, liability and opt-out demands; Gutierrez Vo quote"
+      },
+      {
+        "publisher": "California Nurses Association / National Nurses United",
+        "title": "Kaiser Permanente nurses give notice they plan to hold two-day strike over unsafe A.I.",
+        "url": "https://www.nationalnursesunited.org/press/kaiser-permanente-nurses-give-notice-they-plan-to-hold-two-day-strike-over-unsafe-ai",
+        "publishedAt": "2026-12-11",
+        "accessedAt": "2026-12-19",
+        "type": "primary",
+        "supports": "Original 10-day strike notice; dozens of sessions since July 2026; facility list"
+      },
+      {
+        "publisher": "Kaiser Permanente",
+        "title": "Kaiser Permanente Statement on CNA Strike Notice in Northern California",
+        "url": "https://about.kaiserpermanente.org/who-we-are/labor-relations/cna-bargaining/cna-bargaining-northern-california/kaiser-permanente-statement-on-cna-strike-notice-in-northern-cal",
+        "publishedAt": "2026-12-14",
+        "accessedAt": "2026-12-19",
+        "type": "company",
+        "supports": "Kaiser's answer: AI does not replace clinical judgment; strike unnecessary/irresponsible; hospitals stay open"
+      },
+      {
+        "publisher": "Kaiser Permanente",
+        "title": "Before you strike, know the facts about AI at Kaiser Permanente",
+        "url": "https://about.kaiserpermanente.org/who-we-are/labor-relations/cna-bargaining/cna-bargaining-northern-california/bargaining-update-before-you-strike-know-the-facts-about-ai-at-kp",
+        "publishedAt": "2026-12-15",
+        "accessedAt": "2026-12-19",
+        "type": "company",
+        "supports": "Quoted existing contract protections; proposal adds explicit AI protections; 12 tentative agreements"
+      },
+      {
+        "publisher": "Becker's Hospital Review",
+        "title": "25,000 Kaiser nurses plan strike over AI",
+        "url": "https://www.beckershospitalreview.com/hr/25000-kaiser-nurses-plan-strike-over-ai/",
+        "publishedAt": "2026-12-14",
+        "accessedAt": "2026-12-19",
+        "type": "reporting",
+        "supports": "Independent report of notice, dates, demands and Kaiser's response"
+      },
+      {
+        "publisher": "Victorville Daily Press",
+        "title": "Kaiser nurses protest AI, plan a two-day strike days before Christmas",
+        "url": "https://www.vvdailypress.com/story/news/2026/12/15/25000-california-kaiser-nurses-plan-strike-ai-risks-nurse-patient-safety/93240894007/",
+        "publishedAt": "2026-12-15",
+        "accessedAt": "2026-12-19",
+        "type": "reporting",
+        "supports": "Independent report of 25,000 nurses, 22 facilities and strike window"
+      },
+      {
+        "publisher": "Workers Rights News",
+        "title": "25,000 Kaiser Permanente nurses in California set a two-day strike over AI starting Dec. 21",
+        "url": "https://www.workersrights.news/kaiser-nurses-48-hour-ai-strike-dec-21/",
+        "publishedAt": "2026-12-16",
+        "accessedAt": "2026-12-19",
+        "type": "reporting",
+        "supports": "No settlement announced as of 16 Dec; 12th tentative agreement; bargaining continuing"
+      }
+    ]
+  },
+  {
     "slug": "ai-bill-of-rights-framework",
     "title": "AI Bill of Rights: 10 demands, not law yet",
     "headline": "House Democrats Unveil a 10-Point AI Bill of Rights — Government Review Before Frontier Models Launch",
@@ -1365,6 +1545,7 @@ export const articles: Article[] = [
 // Real credited photos (Wikimedia Commons / White House) + reel covers, Omar-approved 2026-12-19.
 const photoMap: Record<string, { cover: string; photos: ArticlePhoto[] }> = {
   "meta-whatsapp-rival-ai-cma-order": { cover: "/assets/meta-whatsapp-cma-cover.jpg", photos: [{ src: "/assets/photos/meta-whatsapp-cma.jpg", alt: "Entrance sign to Meta Platforms headquarters in Menlo Park, California", caption: "The entrance to Meta Platforms headquarters in Menlo Park, California. Meta owns WhatsApp.", credit: "Photo: LPS.1, CC0, via Wikimedia Commons" }] },
+  "kaiser-nurses-strike-ai-december-21": { cover: "/assets/kaiser-nurses-strike-cover.jpg", photos: [{ src: "/assets/photos/kaiser-nurses-strike.jpg", alt: "Kaiser Permanente Modesto Medical Center in California", caption: "Kaiser Permanente Modesto Medical Center, one of the 22 facilities listed in the strike notice (file photo, 2007).", credit: "Photo: LTSIERRA, public domain, via Wikimedia Commons" }] },
   "ai-bill-of-rights-framework": { cover: "/assets/ai-bill-of-rights-cover.jpg", photos: [{ src: "/assets/photos/ai-bill-of-rights.jpg", alt: "The United States Capitol illuminated at dusk", caption: "The United States Capitol in Washington, seat of the House of Representatives.", credit: "Photo: Architect of the Capitol, public domain, via Wikimedia Commons" }] },
   "nvidia-chips-china-smuggling-lutnick": { cover: "/assets/nvidia-chips-china-cover.jpg", photos: [{ src: "/assets/photos/nvidia-chips.jpg", alt: "Commerce Secretary Howard Lutnick official portrait", caption: "Commerce Secretary Howard Lutnick, who disputed the chip-diversion reporting under oath.", credit: "Photo: Daniel Torok / The White House, public domain, via Wikimedia Commons" }] },
   "google-1b-ftc-settlement-gemini-children": { cover: "/assets/google-1b-kids-cover.jpg", photos: [{ src: "/assets/photos/google-1b.jpg", alt: "Googleplex sign at Google headquarters", caption: "The Googleplex in Mountain View, California.", credit: "Photo: Erik Möller, public domain, via Wikimedia Commons" }] },
