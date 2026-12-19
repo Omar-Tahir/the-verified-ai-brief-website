@@ -1,9 +1,9 @@
 "use client";
 import Link from "next/link";
 import { useState } from "react";
-import { articles } from "@/lib/articles";
 
-export default function Ticker() {
+export interface TickerItem { slug: string; title: string; verdict: string }
+export default function Ticker({ articles }: { articles: TickerItem[] }) {
   const [paused, setPaused] = useState(false);
   const items = [...articles, ...articles];
   return (

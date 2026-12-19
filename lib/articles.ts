@@ -8,7 +8,7 @@ export interface Article {
   checked: { claim: string; finding: string }[]; notConfirmed: string;
   analysis: string[]; whyItMatters: string; whatChangesVerdict: string;
   sources: Source[]; shortUrl?: string; facebookUrl?: string;
-  views?: number; updated: string;
+  views?: number; updated: string; publishedAt?: string; updatedAt?: string;
   headline?: string; description?: string; verdictLabel?: string; cover?: string;
   keyFacts?: string[]; faqs?: { q: string; a: string }[];
   bodySections?: { heading: string; paragraphs: string[]; bullets?: string[]; after?: string[] }[];
@@ -577,6 +577,7 @@ export const articles: Article[] = [
   },
   {
     "slug": "nvidia-chips-china-smuggling-lutnick",
+    "publishedAt": "2026-12-18T16:12:00+05:00", "updatedAt": "2026-12-18T16:12:00+05:00",
     "title": "$1.2B Banned Nvidia Chips to China? Lutnick Grilled",
     "headline": "$1.2 Billion in Banned Nvidia Chips Allegedly Reached China — and Senators Want to Know Who Let It Happen",
     "description": "A June 2026 State Department cable alleges $1.2B in banned Nvidia chips reached China via Taiwan. Lutnick called it fake news. What is verified?",
@@ -756,6 +757,7 @@ export const articles: Article[] = [
   },
   {
     "slug": "google-1b-ftc-settlement-gemini-children",
+    "publishedAt": "2026-12-18T16:12:00+05:00", "updatedAt": "2026-12-18T16:12:00+05:00",
     "title": "Google $1B FTC Settlement Over Gemini for Under-13s",
     "headline": "Google Agrees Record $1 Billion FTC Settlement Over Gemini for Children Under 13",
     "description": "Google agreed a record $1B FTC settlement over Gemini for under-13s. What the FTC alleged, what Google disputes, and what parents get.",
@@ -1584,3 +1586,8 @@ for (const a of articles) {
   if (a.sources.length < 5 || a.sources.length > 7) throw new Error(`${a.slug}: ${a.sources.length} sources, outside the 5-7 validation band`);
   for (const s of a.sources) if (!s.url || !/^https:\/\//.test(s.url)) throw new Error(`${a.slug}: source without URL (${s.publisher})`);
 }
+
+// Full ISO timestamps for schema/meta/sitemap. Exact publish time only where known;
+// otherwise the article's real date at start of day PKT (no fabricated precision).
+export const publishedISO = (a: Article) => a.publishedAt ?? `${a.date}T00:00:00+05:00`;
+export const updatedISO = (a: Article) => a.updatedAt ?? `${a.updated}T00:00:00+05:00`;

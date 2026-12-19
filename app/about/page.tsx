@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import StaticPage from "@/components/static-page";
 import { site } from "@/lib/config";
-export const metadata: Metadata = { title: "Not first. Verified.", description: "The Verified AI Brief is an AI newsroom built on one rule: credibility before virality. We publish three verified Shorts daily and a verdict page for every story.", alternates: { canonical: "/about" } };
+export const metadata: Metadata = { title: "Not first. Verified.", description: "The Verified AI Brief is an AI newsroom built on one rule: credibility before virality. We publish three verified Shorts daily and a verdict page for every story.", alternates: { canonical: "/about" },
+  openGraph: { type: "website", url: "/about", title: "About — Not first. Verified.", description: "The Verified AI Brief is an AI newsroom built on one rule: credibility before virality. Three verified Shorts daily and a verdict page for every story.", images: [{ url: "/assets/logo.png", alt: "The Verified AI Brief gold shield logo" }] },
+  twitter: { card: "summary_large_image", title: "About — Not first. Verified.", description: "Credibility before virality: three verified stories daily, claim-by-claim checks, primary sources first.", images: ["/assets/logo.png"] } };
 export default function Page() {
   return <StaticPage kicker="About" title="Not first. Verified." lede="The Verified AI Brief is an AI newsroom built on one rule: credibility before virality. We publish three verified Shorts daily and a verdict page for every story."><div><h2>What we do</h2><p>We track the AI stories that affect people — lawsuits, bans, jobs, cheating, money and government power — and check every claim before publishing. Each story carries a verdict: <strong>CONFIRMED</strong> when evidence settles it, <strong>REPORTED — DEVELOPING</strong> when it does not yet.</p></div>
 <div><h2>Why verdicts</h2><p>AI news moves faster than facts. Headlines repeat allegations as truth and predictions as outcomes. Our claim-by-claim checks separate what is proven, what is alleged, and what is simply not known yet.</p></div>

@@ -5,6 +5,7 @@ import Link from "next/link";
 import "./globals.css";
 import Ticker from "@/components/ticker";
 import { site } from "@/lib/config";
+import { articles } from "@/lib/articles";
 import { NewsletterForm } from "@/components/ui";
 import ChatWidget from "@/components/chat-widget";
 
@@ -33,7 +34,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:bg-gold-400 focus:px-5 focus:py-3 focus:font-black focus:text-black">Skip to content</a>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(org) }} />
-        <Ticker />
+        <Ticker articles={articles.map((a) => ({ slug: a.slug, title: a.title, verdict: a.verdict }))} />
         <header className="sticky top-0 z-40 bg-navy-900 text-white shadow-[0_18px_50px_rgba(4,9,31,0.35)] backdrop-blur">
           <div className="mx-auto flex max-w-7xl items-center gap-2.5 px-4 py-3 sm:gap-4 sm:px-5 sm:py-4 lg:px-8">
             <Link href="/" className="flex min-w-0 items-center gap-2.5 sm:gap-4">

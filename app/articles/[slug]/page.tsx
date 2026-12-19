@@ -3,15 +3,17 @@ import { corrections } from "@/lib/articles";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { articles, formatDate, getArticle, readMins, refWording } from "@/lib/articles";
+import { articles, formatDate, getArticle, publishedISO, readMins, refWording, updatedISO } from "@/lib/articles";
 import { ArticleCard, Badge, NewsletterForm } from "@/components/ui";
 
+export const dynamic = "force-static";
 export function generateStaticParams() { return articles.map((a) => ({ slug: a.slug })); }
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params; const a = getArticle(slug); if (!a) return {};
   const description = a.description ?? a.lede;
   return { title: a.title, description, alternates: { canonical: `/articles/${a.slug}` },
-    openGraph: { type: "article", title: a.title, description, publishedTime: a.date, modifiedTime: a.updated, images: [{ url: a.image, alt: a.imageAlt }] },
+    authors: [{ name: "Omar — Founder", url: "/masthead" }, { name: "Elias Grant (Nexus) — AI Verification Editor", url: "/masthead" }],
+    openGraph: { type: "article", url: `/articles/${a.slug}`, title: a.title, description, publishedTime: publishedISO(a), modifiedTime: updatedISO(a), authors: ["https://theverifiedaibrief.com/masthead"], section: a.categoryLabel, images: [{ url: a.image, alt: a.imageAlt }] },
     twitter: { card: "summary_large_image", title: a.title, description, images: [a.image] } };
 }
 
@@ -20,8 +22,10 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
   const related = [...articles.filter((x) => x.slug !== a.slug && x.category === a.category), ...articles.filter((x) => x.slug !== a.slug && x.category !== a.category)].slice(0, 3);
   const articleCorrections = corrections.filter((c) => c.slug === a.slug);
   const schema = { "@context": "https://schema.org", "@type": "NewsArticle", headline: a.headline ?? a.title, description: a.description ?? a.lede,
-    datePublished: a.date, dateModified: a.updated, image: [`https://theverifiedaibrief.com${a.image}`],
-    author: { "@type": "Organization", name: "The Verified AI Brief" },
+    datePublished: publishedISO(a), dateModified: updatedISO(a), image: [`https://theverifiedaibrief.com${a.image}`],
+    articleSection: a.categoryLabel, isAccessibleForFree: true,
+    author: [{ "@type": "Person", name: "Omar", jobTitle: "Founder", url: "https://theverifiedaibrief.com/masthead" },
+             { "@type": "Person", name: "Elias Grant (Nexus)", jobTitle: "AI Verification Editor", url: "https://theverifiedaibrief.com/masthead" }],
     publisher: { "@type": "NewsMediaOrganization", name: "The Verified AI Brief", logo: { "@type": "ImageObject", url: "https://theverifiedaibrief.com/assets/logo.png" } },
     mainEntityOfPage: `https://theverifiedaibrief.com/articles/${a.slug}` };
   const faqSchema = a.faqs?.length ? { "@context": "https://schema.org", "@type": "FAQPage",
@@ -45,7 +49,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
               <div className="mt-6"><Badge verdict={a.verdict} /></div>
               <h1 className="font-display mt-5 text-[clamp(32px,4.5vw,52px)] leading-[0.98] font-black">{a.headline ?? a.title}</h1>
               <p className="mt-6 max-w-3xl text-xl leading-relaxed text-slate-300">{a.lede}</p>
-              <p className="mt-7 text-sm font-bold tracking-wide text-slate-400 uppercase">By The Verified AI Brief Editorial · <time dateTime={a.date}>{formatDate(a.date)}</time> · Updated <time dateTime={a.updated}>{formatDate(a.updated)}</time> · {readMins(a)} min read</p>
+              <p className="mt-7 text-sm font-bold tracking-wide text-slate-400 uppercase">By The Verified AI Brief Editorial · <time dateTime={publishedISO(a)}>{formatDate(a.date)}</time> · Updated <time dateTime={updatedISO(a)}>{formatDate(a.updated)}</time> · {readMins(a)} min read</p>
               <div className="mt-8 flex flex-wrap gap-3">
                 {a.shortUrl && <a href={a.shortUrl} target="_blank" rel="noreferrer" className="rounded-full bg-gold-400 px-6 py-3 font-black text-[#171200] hover:bg-white">▶ Watch the Short</a>}
                 {a.facebookUrl && <a href={a.facebookUrl} target="_blank" rel="noreferrer" className="rounded-full border border-white/30 px-6 py-3 font-black hover:border-gold-400 hover:text-gold-400">Watch on Facebook</a>}
@@ -98,17 +102,6 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
             <section aria-labelledby="not-confirmed" className="mt-12 rounded-3xl bg-red-50 p-8 ring-1 ring-red-100">
               <h2 id="not-confirmed" className="font-display text-3xl font-black text-red-800">What is not confirmed</h2>
               <p className="mt-4 text-lg leading-relaxed text-red-900/80">{a.notConfirmed}</p>
-            </section>
-
-            <section aria-labelledby="know" className="mt-12 grid gap-6 md:grid-cols-2">
-              <div className="rounded-3xl bg-white p-8 shadow-lg ring-1 ring-slate-100">
-                <h2 id="know" className="font-display text-2xl font-black">What we know</h2>
-                <ul className="mt-4 space-y-3 leading-relaxed text-slate-600">{a.checked.map((c) => <li key={c.claim}><strong className="text-slate-900">✓ {c.claim}.</strong> {c.finding}</li>)}</ul>
-              </div>
-              <div className="rounded-3xl bg-red-50 p-8 ring-1 ring-red-100">
-                <h2 className="font-display text-2xl font-black text-red-800">What we don&apos;t know</h2>
-                <p className="mt-4 leading-relaxed text-red-900/80">{a.notConfirmed}</p>
-              </div>
             </section>
 
             <section aria-labelledby="why" className="mt-12">
