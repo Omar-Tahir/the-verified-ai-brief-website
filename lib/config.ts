@@ -17,8 +17,8 @@ export const site = {
     instagramLabel: "Instagram — @thevabriefai",
   },
   legal: {
-    entity: null as string | null, // PENDING OWNER INPUT: legal entity name
-    jurisdiction: null as string | null, // PENDING OWNER INPUT: governing jurisdiction
+    entity: "Operated by founder Omar" as string | null, // Registered entity to be named if/when formed
+    jurisdiction: null as string | null, // Not stated; do not invent
     emailProcessor: "Resend",
     hostingProcessor: "Vercel",
     effectiveDate: "18 December 2026",
