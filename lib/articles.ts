@@ -20,6 +20,194 @@ export const categories = [
 ];
 export const articles: Article[] = [
   {
+    "slug": "meta-whatsapp-rival-ai-cma-order",
+    "title": "Meta ordered to keep rival AI on WhatsApp — no finding yet",
+    "headline": "Britain Orders Meta to Keep Rival AI Agents on WhatsApp — or Risk 5% of Global Sales",
+    "description": "UK CMA interim order, 14 Dec 2026: Meta must let rival AI assistants message UK WhatsApp users on pre-probe terms. No law-breaking finding; 5% is a penalty ceiling, not a fine.",
+    "verdict": "CONFIRMED",
+    "verdictLabel": "CONFIRMED interim order — NO law-breaking finding",
+    "date": "2026-12-19",
+    "updated": "2026-12-19",
+    "category": "regulation",
+    "categoryLabel": "AI Regulation",
+    "image": "/assets/landscape/meta-whatsapp-cma.jpg",
+    "cover": "/assets/meta-whatsapp-cma-cover.jpg",
+    "imageAlt": "Cover art: Meta must keep rival AI on WhatsApp, interim order, no finding yet",
+    "lede": "Britain's Competition and Markets Authority (CMA) imposed interim measures on Meta on 14 December 2026, ordering it to keep rival general-purpose AI assistants and agents operating on WhatsApp for UK users while the regulator investigates whether Meta has broken competition law. The order is confirmed. A law-breaking finding is not: the CMA says the measures protect competition during the investigation and do not prejudge its outcome.",
+    "keyFacts": [
+      "Interim directions made 17:30 GMT, 14 December 2026, in CMA case 51816, under section 35 of the Competition Act 1998; in force immediately.",
+      "Investigation opened 9 December 2026 under Chapter II of the Competition Act 1998 (abuse of a dominant position).",
+      "Meta must let third-party general-purpose AI assistants and agents message users with UK (+44) numbers on terms, including fees, no less favourable than other WhatsApp Business Platform businesses had on 8 December 2026.",
+      "Meta must amend its WhatsApp Business Platform terms within five working days, must not enforce the AI-provider restriction against UK messages meanwhile, and must report compliance in writing within 15 working days.",
+      "Agents forced to announce discontinuation may send a further message saying their UK service is restored; punitive or retaliatory circumvention is barred.",
+      "Penalty ceiling for non-compliance without reasonable excuse: up to 5% of worldwide turnover, plus daily penalties of up to 5% of daily worldwide turnover. No penalty has been imposed.",
+      "Meta launched its Muse agent in the UK on 23 November 2026 with prominent WhatsApp access, the CMA says. Meta says there is no reason for the CMA to intervene."
+    ],
+    "bodySections": [
+      {
+        "heading": "What happened?",
+        "paragraphs": [
+          "On 9 December 2026 the CMA opened a Chapter II investigation into whether Meta is abusing a dominant position by preventing third-party AI assistants and agents from engaging with users through WhatsApp, while making its own Muse agent readily accessible and prominently placed. The CMA said Meta launched Muse in the UK on 23 November 2026, incorporating prominent and direct access to millions of WhatsApp users, while taking steps to reverse and prohibit access for a number of competing agents. That dominance-and-abuse concern is the allegation under investigation, not a finding.",
+          "Five days later, at 17:30 GMT on 14 December 2026, the CMA imposed binding interim measures in case 51816. Chief executive Sarah Cardell said the regulator had \"acted swiftly given Meta's imminent threat to remove rival AI agents from WhatsApp\" and was stepping in to prevent rivals being shut out while the investigation continues. TechCrunch reported that personal AI assistant Instinct had told users its agent had to stop serving them on WhatsApp after 14 December — the kind of removal the order is meant to hold off for UK numbers."
+        ]
+      },
+      {
+        "heading": "What the order actually requires",
+        "paragraphs": [
+          "The directions require Meta to permit third-party general-purpose AI assistants and agents to deliver messages to users with UK (+44) telephone numbers on terms and conditions, including fees and charges, no less favourable than those applicable to other businesses using the WhatsApp Business Platform on 8 December 2026 — the day before the CMA notified Meta of the investigation. Within five working days Meta must vary its WhatsApp Business Platform terms to permit those messages; the directions note Meta may comply by adding the UK to the countries excluded from the AI Providers clause (paragraph 4.7). Until the terms change, Meta must not apply or enforce that restriction against UK-number messages.",
+          "Agents that had to notify users their WhatsApp service was being discontinued must be allowed to send a further message saying the service is restored in the UK. Meta must not circumvent the directions, including through punitive or retaliatory measures, and must notify the CMA in writing of its compliance measures within 15 working days. The directions stay in force until replaced, varied, superseded or withdrawn — or for three years from 14 December 2026 if none of that happens first."
+        ]
+      },
+      {
+        "heading": "The 5% figure, and Meta's response",
+        "paragraphs": [
+          "The 5% in the headline is a ceiling, not a fine. Under sections 35A and 35B of the Competition Act 1998, failure without reasonable excuse to comply with interim measures directions can bring a fixed penalty of up to 5% of worldwide turnover, daily penalties of up to 5% of daily worldwide turnover, or both. No such penalty has been imposed in this case, and the CMA states plainly that no assumption should be made at this stage about whether competition law has been broken.",
+          "Meta disputes the intervention. A spokesperson told reporters there is \"no reason for the CMA to intervene in the WhatsApp Business API,\" arguing that many AI options are available through app stores, operating systems, devices, websites and industry partnerships, and that the CMA's logic \"incorrectly assumes the WhatsApp Business API is a key distribution channel for these chatbots.\" Meta also says its policy applies to all AI assistants and that Muse itself does not use the WhatsApp Business API to serve customers. That is the company's position, attributed here as such; the investigation will test it against the CMA's concern."
+        ]
+      }
+    ],
+    "checked": [
+      {
+        "claim": "CMA imposed interim measures on Meta, 14 Dec 2026, case 51816",
+        "finding": "CONFIRMED — CMA case page, press release and signed directions, 17:30 GMT 14 Dec 2026 (primary)."
+      },
+      {
+        "claim": "Investigation opened 9 Dec 2026 under Chapter II, Competition Act 1998",
+        "finding": "CONFIRMED — CMA case page and 9 Dec launch release (primary)."
+      },
+      {
+        "claim": "Rivals must be allowed to message UK (+44) users on terms/fees no less favourable than other WhatsApp Business Platform businesses had on 8 Dec 2026",
+        "finding": "CONFIRMED — Directions paragraph 2 (primary)."
+      },
+      {
+        "claim": "Amend terms within five working days; do not enforce AI-provider restriction meanwhile",
+        "finding": "CONFIRMED — Directions paragraphs 3–4 (primary)."
+      },
+      {
+        "claim": "Restoration notices allowed; no circumvention or retaliation; compliance report within 15 working days",
+        "finding": "CONFIRMED — Directions paragraphs 5–7 (primary)."
+      },
+      {
+        "claim": "Up to 5% of worldwide turnover at risk",
+        "finding": "CONFIRMED as penalty ceiling for non-compliance without reasonable excuse, plus daily penalties. No penalty imposed — CMA press release notes to editors."
+      },
+      {
+        "claim": "Muse launched in the UK 23 Nov 2026 with prominent WhatsApp access while rivals faced removal",
+        "finding": "CONFIRMED as CMA's stated basis for concern — 9 Dec launch release (primary). Whether that amounts to abuse is under investigation."
+      },
+      {
+        "claim": "Meta says there is no reason for the CMA to intervene; many AI options exist outside WhatsApp",
+        "finding": "CONFIRMED as Meta's stated position — Reuters and AFP reporting of Meta spokesperson, 14–15 Dec 2026."
+      },
+      {
+        "claim": "Order can run up to three years unless varied or withdrawn",
+        "finding": "CONFIRMED — Directions paragraph 10 (primary)."
+      },
+      {
+        "claim": "Meta has been found to have broken competition law",
+        "finding": "NOT TRUE — Interim measures only; CMA says they do not prejudge the investigation outcome."
+      }
+    ],
+    "notConfirmed": "There is no finding that Meta holds a dominant position or has abused one, and no penalty has been imposed. The CMA has not published a final decision date. Whether Meta amends its terms by adding the UK to the excluded countries, how fully rival services are restored in practice, and whether the WhatsApp Business API is a key distribution channel — the point Meta disputes — all remain to be established.",
+    "analysis": [
+      "This is a freeze, not a verdict. The CMA moved five days after opening its investigation because, on its account, rival agents faced imminent removal at the moment the market is forming; the order restores the pre-investigation status quo for UK numbers while evidence is gathered. Reading it as a ruling that Meta broke the law would overstate the document: the directions and both CMA releases say the opposite.",
+      "The scope is narrow and precise. It covers messages from third-party general-purpose AI assistants and agents to UK (+44) numbers through the WhatsApp Business Platform, priced against the 8 December baseline. It does not guarantee rivals every WhatsApp feature, and it does not decide Meta's wider policy outside the UK. Meta's counter-argument — that users can reach AI assistants through app stores, devices and websites — goes to whether WhatsApp access matters enough to protect, which is exactly what the investigation must now assess."
+    ],
+    "whyItMatters": "WhatsApp is where hundreds of millions of people already message, so whether rival AI agents can live inside it — or only Meta's Muse — shapes who gets distribution in the agent market. The UK order keeps that door open for UK users during the probe, with a 5%-of-global-turnover ceiling behind it. For AI builders, it is a live test of whether platform owners may reserve their messaging surface for their own agent; for users, it decides whose AI they can choose inside the app they already use.",
+    "whatChangesVerdict": "Watch three things. First, Meta's terms amendment within five working days and its written compliance report within 15 working days. Second, whether rival agents actually restore UK service and on what fees. Third, the investigation itself: a finding on dominance and abuse, or a closure with no infringement, would replace this interim verdict. Until then the accurate label stands: confirmed interim order, no law-breaking finding.",
+    "faqs": [
+      {
+        "q": "Did the UK find that Meta broke the law?",
+        "a": "No. The CMA imposed interim measures on 14 December 2026 while it investigates. It says the measures do not prejudge the outcome and no assumption should be made about whether competition law has been broken."
+      },
+      {
+        "q": "What must Meta do now?",
+        "a": "Let third-party general-purpose AI assistants and agents message users with UK (+44) numbers on terms, including fees, no less favourable than other WhatsApp Business Platform businesses had on 8 December 2026; amend its terms within five working days; not enforce the AI-provider restriction against UK messages meanwhile; allow restoration notices; and report compliance in writing within 15 working days."
+      },
+      {
+        "q": "Is Meta facing a 5% fine?",
+        "a": "Not imposed. Five percent of worldwide turnover is the statutory ceiling for a fixed penalty if Meta fails without reasonable excuse to comply with the interim directions, with daily penalties of up to 5% of daily worldwide turnover also possible."
+      },
+      {
+        "q": "Why did the CMA act so fast?",
+        "a": "It opened the investigation on 9 December 2026 and imposed measures five days later, saying Meta's imminent threat to remove rival agents risked shutting them out of WhatsApp at a critical moment, weeks after Muse launched in the UK on 23 November 2026 with prominent placement."
+      },
+      {
+        "q": "What does Meta say?",
+        "a": "Meta says there is no reason for the CMA to intervene in the WhatsApp Business API, that many AI options are available via app stores, operating systems, devices, websites and partnerships, and that the CMA wrongly assumes the Business API is a key distribution channel for chatbots."
+      },
+      {
+        "q": "How long does the order last?",
+        "a": "Until it is replaced, varied, superseded or withdrawn — or three years from 14 December 2026 if none of that happens first."
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "UK Competition and Markets Authority (CMA)",
+        "title": "Suspected abuse of a dominant position by Meta in relation to its treatment of third-party AI assistants and agents on its WhatsApp platform in the UK",
+        "url": "https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk",
+        "publishedAt": "2026-12-14",
+        "accessedAt": "2026-12-19",
+        "type": "primary",
+        "supports": "Case 51816 timeline; interim measures imposed 14 Dec; investigation opened 9 Dec; no prejudgment"
+      },
+      {
+        "publisher": "UK Competition and Markets Authority (CMA)",
+        "title": "Interim Directions made under Section 35 of the Competition Act 1998 — Case No. 51816",
+        "url": "https://assets.publishing.service.gov.uk/media/6b202bde78006c37f8f0c960/directions_made_under_section_35_of_the_CA98.pdf",
+        "publishedAt": "2026-12-14",
+        "accessedAt": "2026-12-19",
+        "type": "primary",
+        "supports": "+44 scope; 8 Dec terms baseline; five/15-working-day duties; restoration; anti-retaliation; three-year duration; 17:30 GMT"
+      },
+      {
+        "publisher": "UK Competition and Markets Authority (CMA)",
+        "title": "CMA orders Meta to allow rival AI agents access to WhatsApp",
+        "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
+        "publishedAt": "2026-12-14",
+        "accessedAt": "2026-12-19",
+        "type": "regulator",
+        "supports": "Interim measures announcement; Cardell quote; 5% penalty ceiling; no assumption of law-breaking"
+      },
+      {
+        "publisher": "UK Competition and Markets Authority (CMA)",
+        "title": "CMA launches investigation into Meta preventing rival AI agents being used via WhatsApp",
+        "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
+        "publishedAt": "2026-12-09",
+        "accessedAt": "2026-12-19",
+        "type": "regulator",
+        "supports": "Muse UK launch 23 Nov 2026 prominent on WhatsApp; dominance/abuse concern; Chapter II investigation"
+      },
+      {
+        "publisher": "Reuters via Euronext",
+        "title": "British competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp",
+        "url": "https://live.euronext.com/en/financial-news/british-competition-watchdog-orders-meta-allow-rival-ai-agents-operate-whatsapp",
+        "publishedAt": "2026-12-15",
+        "accessedAt": "2026-12-19",
+        "type": "reporting",
+        "supports": "Meta response: no reason to intervene; many AI options outside WhatsApp; penalty ceiling"
+      },
+      {
+        "publisher": "TechCrunch",
+        "title": "UK's CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+        "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+        "publishedAt": "2026-12-15",
+        "accessedAt": "2026-12-19",
+        "type": "reporting",
+        "supports": "Instinct cutoff after 14 Dec; Meta spokesperson quote; Muse vs Business API distinction"
+      },
+      {
+        "publisher": "AFP via The Edge Malaysia",
+        "title": "UK orders Meta to let rival AI agents on WhatsApp",
+        "url": "https://ceomorningbrief.theedgemalaysia.com/article/2026/1269/World/27/829928",
+        "publishedAt": "2026-12-15",
+        "accessedAt": "2026-12-19",
+        "type": "reporting",
+        "supports": "Independent wire report of order; Meta contacted by AFP: no reason to intervene; up to 5% of global revenue"
+      }
+    ]
+  },
+  {
     "slug": "ai-bill-of-rights-framework",
     "title": "AI Bill of Rights: 10 demands, not law yet",
     "headline": "House Democrats Unveil a 10-Point AI Bill of Rights — Government Review Before Frontier Models Launch",
@@ -1176,6 +1364,7 @@ export const articles: Article[] = [
 ];
 // Real credited photos (Wikimedia Commons / White House) + reel covers, Omar-approved 2026-12-19.
 const photoMap: Record<string, { cover: string; photos: ArticlePhoto[] }> = {
+  "meta-whatsapp-rival-ai-cma-order": { cover: "/assets/meta-whatsapp-cma-cover.jpg", photos: [{ src: "/assets/photos/meta-whatsapp-cma.jpg", alt: "Entrance sign to Meta Platforms headquarters in Menlo Park, California", caption: "The entrance to Meta Platforms headquarters in Menlo Park, California. Meta owns WhatsApp.", credit: "Photo: LPS.1, CC0, via Wikimedia Commons" }] },
   "ai-bill-of-rights-framework": { cover: "/assets/ai-bill-of-rights-cover.jpg", photos: [{ src: "/assets/photos/ai-bill-of-rights.jpg", alt: "The United States Capitol illuminated at dusk", caption: "The United States Capitol in Washington, seat of the House of Representatives.", credit: "Photo: Architect of the Capitol, public domain, via Wikimedia Commons" }] },
   "nvidia-chips-china-smuggling-lutnick": { cover: "/assets/nvidia-chips-china-cover.jpg", photos: [{ src: "/assets/photos/nvidia-chips.jpg", alt: "Commerce Secretary Howard Lutnick official portrait", caption: "Commerce Secretary Howard Lutnick, who disputed the chip-diversion reporting under oath.", credit: "Photo: Daniel Torok / The White House, public domain, via Wikimedia Commons" }] },
   "google-1b-ftc-settlement-gemini-children": { cover: "/assets/google-1b-kids-cover.jpg", photos: [{ src: "/assets/photos/google-1b.jpg", alt: "Googleplex sign at Google headquarters", caption: "The Googleplex in Mountain View, California.", credit: "Photo: Erik Möller, public domain, via Wikimedia Commons" }] },
