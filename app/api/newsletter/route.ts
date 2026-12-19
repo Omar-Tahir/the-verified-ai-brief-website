@@ -76,7 +76,7 @@ export async function POST(req: Request) {
       text: [
         "Welcome to The Verified AI Brief.",
         "",
-        "What to expect: two verified stories a day, checked claim by claim against primary sources. Every verdict is labelled Confirmed, Reported / Developing, Alleged, or Disputed — allegations are never stated as fact, and sources are linked so you can check the receipts yourself.",
+        "What to expect: three verified stories a day, checked claim by claim against primary sources. Every verdict is labelled Confirmed, Reported / Developing, Alleged, or Disputed — allegations are never stated as fact, and sources are linked so you can check the receipts yourself.",
         "",
         "AI news without the hype. Verified before it's published.",
         "",

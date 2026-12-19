@@ -14,7 +14,7 @@ export default function Home() {
             <div>
               <p className="text-xs font-black tracking-[0.2em] text-gold-500 uppercase">For busy professionals &amp; founders</p>
               <h1 className="font-display mt-4 max-w-2xl text-[clamp(34px,4.6vw,54px)] leading-[1.02] font-black text-navy-900">AI news without the hype. <span className="text-gold-500">Verified before it&apos;s published.</span></h1>
-              <p className="mt-5 max-w-xl text-lg leading-relaxed text-slate-600">Two stories a day, checked claim by claim against primary sources. Every story carries a verdict — <strong>CONFIRMED</strong> or <strong>REPORTED — DEVELOPING</strong> — so you know what&apos;s proven before you act on it.</p>
+              <p className="mt-5 max-w-xl text-lg leading-relaxed text-slate-600">Three stories a day, checked claim by claim against primary sources. Every story carries a verdict — <strong>CONFIRMED</strong> or <strong>REPORTED — DEVELOPING</strong> — so you know what&apos;s proven before you act on it.</p>
               <div id="subscribe" className="mt-8 max-w-xl scroll-mt-40"><NewsletterForm id="nl-hero" /></div>
               <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm font-bold text-slate-600">
                 <li>✓ Primary sources first</li><li>✓ {Math.min(...articles.map(a=>a.sources.length))}–{Math.max(...articles.map(a=>a.sources.length))} linked references per story, primary included</li><li className="tabular">✓ {articles.length} verdicts published</li><li>✓ Allegations labelled</li>

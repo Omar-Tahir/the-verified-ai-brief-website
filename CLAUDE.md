@@ -3,7 +3,7 @@
 Spec supplied by owner Omar Tahir 2026-12-18. This file wins over instincts; inspect codebase before migrating, do not rewrite working systems for fashion.
 
 ## 1. Product
-Free daily email briefing + YouTube Shorts giving claim-by-claim verdicts on sensational AI stories (lawsuits, bans/regulation, jobs, cheating) for busy professionals and founders. Promise: "AI news without the hype. Verified before it's published." Taglines: "Not first. Verified." / "The verdict, before the noise." Cadence: two verified stories a day.
+Free daily email briefing + YouTube Shorts giving claim-by-claim verdicts on sensational AI stories (lawsuits, bans/regulation, jobs, cheating) for busy professionals and founders. Promise: "AI news without the hype. Verified before it's published." Taglines: "Not first. Verified." / "The verdict, before the noise." Cadence: three verified stories a day.
 Verdicts (never invent labels): Confirmed (primary source proves it); Reported/Developing (credible reporting, facts moving); Alleged (claimed, not proven); Disputed (credible sources conflict). Every story: what happened, what's proven, what isn't, linked receipts.
 One-sentence test: first-time visitor understands in 5 seconds, no scroll: what, who for, what they get, how to subscribe free.
 Faceless institutional brand: trust from process/track record — linked primary sources, public corrections log, transparent methodology, consistent cadence, verdicts that age well. NO founder photos/bios/personality sections. Byline: "The Verified AI Brief Editorial". Deliberate owner decision, do not relitigate.

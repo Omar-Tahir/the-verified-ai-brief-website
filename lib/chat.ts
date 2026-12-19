@@ -110,7 +110,7 @@ const SITE_TOPICS: SiteTopic[] = [
   {
     patterns: [/\b(newsletter|subscribe|subscription|sign ?up|unsubscribe|email briefing|daily email)\b/],
     answer: () =>
-      "Our newsletter is a free daily email briefing: two verified stories a day, each with its verdict label and linked sources. Subscribe free using the form on the homepage or in the footer — you can unsubscribe at any time from the link in every email.",
+      "Our newsletter is a free daily email briefing: three verified stories a day, each with its verdict label and linked sources. Subscribe free using the form on the homepage or in the footer — you can unsubscribe at any time from the link in every email.",
     article: { title: "Subscribe free on the homepage", url: "/#subscribe" },
   },
   {
@@ -134,7 +134,7 @@ const SITE_TOPICS: SiteTopic[] = [
   {
     patterns: [/\b(categories|sections|topics (do you|you) cover|what (do you|topics) cover)\b/],
     answer: () =>
-      `We publish verdicts in ${categories.length} categories: ${categories.map((c) => c.label).join(", ")} — two verified stories a day for busy professionals and founders.`,
+      `We publish verdicts in ${categories.length} categories: ${categories.map((c) => c.label).join(", ")} — three verified stories a day for busy professionals and founders.`,
   },
   {
     patterns: [/\b(latest|newest|recent|today'?s) (stories|verdicts|articles|news)\b/, /\bwhat (stories|verdicts) (have you|did you) publish/],
@@ -156,7 +156,7 @@ const SITE_TOPICS: SiteTopic[] = [
   {
     patterns: [/\b(shorts|youtube|videos?|watch)\b[^.]*\b(daily|channel|where)\b/, /\bwhere can i watch\b/],
     answer: () =>
-      "We publish two verified Shorts a day on YouTube alongside the written verdicts here. Each article links to its Short where one exists.",
+      "We publish three verified Shorts a day on YouTube alongside the written verdicts here. Each article links to its Short where one exists.",
     article: { title: "YouTube — @TheVerifiedAIBrief", url: site.social.youtube },
   },
   {

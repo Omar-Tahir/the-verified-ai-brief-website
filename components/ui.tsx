@@ -57,7 +57,7 @@ export function SubscribeBlock({ id }: { id?: string }) {
     <section id={id} className="scroll-mt-40 rounded-[24px] border border-slate-200 bg-white p-7 shadow-[0_16px_45px_rgba(6,13,36,0.07)] md:p-9" aria-label="Free newsletter">
       <p className="text-xs font-black tracking-[0.2em] text-gold-500 uppercase">Free newsletter</p>
       <h2 className="font-display mt-2 text-[clamp(24px,3vw,32px)] font-black text-navy-900">The verdict, before the noise.</h2>
-      <p className="mt-2 mb-6 leading-relaxed text-slate-600">Two verified AI stories a day for busy professionals and founders — what happened, what&apos;s proven, what isn&apos;t. <Link href="/sample" className="font-black text-navy-800 underline decoration-gold-400 decoration-2 underline-offset-4">Read a sample issue</Link></p>
+      <p className="mt-2 mb-6 leading-relaxed text-slate-600">Three verified AI stories a day for busy professionals and founders — what happened, what&apos;s proven, what isn&apos;t. <Link href="/sample" className="font-black text-navy-800 underline decoration-gold-400 decoration-2 underline-offset-4">Read a sample issue</Link></p>
       <NewsletterForm />
     </section>
   );
