@@ -387,7 +387,8 @@ export const articles: Article[] = [
         "type": "reporting",
         "supports": "No settlement announced as of 16 Dec; 12th tentative agreement; bargaining continuing"
       }
-    ]
+    ],
+    "facebookUrl": "https://www.facebook.com/reel/1234451782241764"
   },
   {
     "slug": "ai-bill-of-rights-framework",
