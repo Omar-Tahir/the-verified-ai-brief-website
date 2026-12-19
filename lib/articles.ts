@@ -571,7 +571,8 @@ export const articles: Article[] = [
         "type": "reporting",
         "supports": "Jobs and worker-protection angle"
       }
-    ]
+    ],
+    "facebookUrl": "https://www.facebook.com/reel/1157946593680277"
   },
   {
     "slug": "nvidia-chips-china-smuggling-lutnick",
