@@ -20,6 +20,190 @@ export const categories = [
 ];
 export const articles: Article[] = [
   {
+    "slug": "ai-bill-of-rights-framework",
+    "title": "AI Bill of Rights: 10 demands, not law yet",
+    "headline": "House Democrats Unveil a 10-Point AI Bill of Rights — Government Review Before Frontier Models Launch",
+    "description": "House Democrats released a 10-point AI Bill of Rights framework on 16 Dec 2026: pre-launch government review, data-center vetoes, token fees. It is not law.",
+    "verdict": "CONFIRMED",
+    "verdictLabel": "CONFIRMED framework released — NOT law",
+    "date": "2026-12-19",
+    "updated": "2026-12-19",
+    "category": "regulation",
+    "categoryLabel": "AI Regulation",
+    "image": "/assets/landscape/ai-bill-of-rights.jpg",
+    "cover": "/assets/ai-bill-of-rights-cover.jpg",
+    "imageAlt": "Cover art: AI Bill of Rights, 10 demands, framework not law",
+    "lede": "House Democrats released a 10-point \"AI Bill of Rights\" framework on 16 December 2026, demanding mandatory government review before frontier AI models are deployed and an end to private-sector self-policing. It is a statement of principles, not bill text and not law. A House vote is promised as a nonbinding resolution early in the 120th Congress, which starts 3 January 2027.",
+    "keyFacts": [
+      "Released 16 December 2026 by Speaker-designate Hakeem Jeffries and the House Democratic Commission on AI and the Innovation Economy.",
+      "Commission co-chairs: Ted Lieu, Josh Gottheimer and Valerie Foushee; ex officio members Zoe Lofgren and Frank Pallone.",
+      "10 rights covering safety and shutdown powers, civil rights, data centers, jobs, children, privacy and deepfakes, education, sharing AI wealth, medical breakthroughs and smarter government.",
+      "Mandatory time-bound government review before frontier models are deployed; no private-sector self-policing. No agency, timeline or threshold is named.",
+      "Local communities would get an absolute right to reject or condition data centers; operators would cover energy and water costs, get no tax breaks, and non-disclosure agreements would be banned.",
+      "Token fees on AI systems would fund lower payroll taxes, shore up Social Security and university compute. No rate is specified.",
+      "Legal status: framework only. A nonbinding House resolution vote is promised early in the 120th Congress; legislation is to follow from 3 January 2027."
+    ],
+    "bodySections": [
+      {
+        "heading": "What happened?",
+        "paragraphs": [
+          "On 16 December 2026, Speaker-designate Hakeem Jeffries and the House Democratic Commission on AI and the Innovation Economy released an \"AI Bill of Rights\" — a 10-point framework setting out what House Democrats say Americans should be guaranteed as AI spreads. The framework document itself, published by the House Democratic Leader's office, and Jeffries' release are the primary sources; Nextgov/FCW, IAPP, Gizmodo, Forbes Middle East and the Times of India reported the release on 16–17 December 2026.",
+          "The commission behind it is co-chaired by Ted Lieu, Josh Gottheimer and Valerie Foushee, with Zoe Lofgren and Frank Pallone as ex officio members. The 10 rights span safety and model shutdown powers, civil rights with a human final word, data-center protection for local communities, jobs and worker protections, child safety, privacy and deepfakes, education, sharing AI wealth, medical breakthroughs, and smarter government."
+        ]
+      },
+      {
+        "heading": "The hardest-edged demands",
+        "paragraphs": [
+          "Three proposals would change how AI companies operate if they ever became law. First, frontier models would face mandatory, time-bound government review before deployment — the framework explicitly rejects private-sector self-policing. It does not name the reviewing agency, the length of the review, or the threshold that makes a model \"frontier.\" Developers would also have to keep the ability to control, slow, pause or shut down dangerous models.",
+          "Second, people would get notice when AI is used in decisions about jobs, housing, credit, education or healthcare, plus the right to request a human decision-maker. Third, local communities would hold an absolute right to reject or condition data centers, operators would cover energy and water costs, tax breaks would end, and non-disclosure agreements around projects would be banned.",
+          "The framework also proposes banning character AI companions for minors, and charging token fees on AI systems to fund lower payroll taxes, shore up Social Security and pay for university compute. No fee rate is specified anywhere in the text we checked."
+        ]
+      },
+      {
+        "heading": "What it is not: law",
+        "paragraphs": [
+          "This is the line that matters most. The AI Bill of Rights is a framework — a statement of principles. It is not bill text, no bills accompanied the outline, and nothing in it binds any AI company today. Jeffries has promised a House vote as a nonbinding resolution early in the 120th Congress, which begins 3 January 2027, with legislation to follow from 3 January. A resolution states a position; it does not create enforceable rights.",
+          "House Democrats characterise Republicans as having \"abdicated\" on AI. That is a party claim, attributed here as such, not a verified fact — and the primary sources we read contain no Republican response. Reporting that the commission held more than 100 meetings, including with Dario Amodei, Sam Altman and Mark Zuckerberg, rests on CNBC reporting via an anonymous lawmaker; we label it reported, not confirmed."
+        ]
+      }
+    ],
+    "checked": [
+      {
+        "claim": "10-point AI Bill of Rights framework released 16 Dec 2026 by Jeffries / House Democratic Commission on AI and the Innovation Economy",
+        "finding": "CONFIRMED — Framework PDF and Jeffries release, 16 Dec 2026 (primary)."
+      },
+      {
+        "claim": "Co-chairs Lieu, Gottheimer, Foushee; ex officio Lofgren, Pallone",
+        "finding": "CONFIRMED — Primary sources."
+      },
+      {
+        "claim": "Mandatory time-bound government review before frontier models deploy; no self-policing",
+        "finding": "CONFIRMED as proposal in the framework text. No agency, timeline or threshold named."
+      },
+      {
+        "claim": "Developers must keep ability to control, slow, pause or shut down dangerous models",
+        "finding": "CONFIRMED as proposal — Framework text."
+      },
+      {
+        "claim": "Notice plus right to request a human decision-maker for jobs, housing, credit, education, healthcare",
+        "finding": "CONFIRMED as proposal — Framework text."
+      },
+      {
+        "claim": "Communities can reject/condition data centers; operators cover energy/water; no tax breaks; ban NDAs",
+        "finding": "CONFIRMED as proposal — Framework text."
+      },
+      {
+        "claim": "Ban character AI companions for minors",
+        "finding": "CONFIRMED as proposal — Framework text."
+      },
+      {
+        "claim": "Token fees to fund lower payroll taxes, Social Security, university compute",
+        "finding": "CONFIRMED as proposal — Framework text. No rate specified."
+      },
+      {
+        "claim": "House vote as nonbinding resolution early in 120th Congress; legislation from 3 Jan 2027",
+        "finding": "CONFIRMED as stated intent — Jeffries release."
+      },
+      {
+        "claim": "It is law / bill text",
+        "finding": "NOT TRUE — Framework of principles only; no bills accompanied the outline; resolution is nonbinding."
+      }
+    ],
+    "notConfirmed": "Nothing here is law. The framework names no reviewing agency, review timeline or frontier-model threshold, and no token-fee rate. The claim that Republicans \"abdicated\" is a Democratic characterisation, and the 100+ meetings claim rests on anonymous-lawmaker reporting. No Republican response appears in the primary sources read.",
+    "analysis": [
+      "House Democrats released a 10-point AI Bill of Rights framework on 16 December 2026: mandatory government review before frontier models launch, a community veto over data centers, a human-overrule right on AI decisions, a ban on character AI companions for minors, and token fees funding Social Security. The release is confirmed by the framework document itself. Its legal force is zero today: it is principles, not bill text, with a nonbinding resolution vote promised early in the 120th Congress and legislation to follow from 3 January 2027."
+    ],
+    "whyItMatters": "This framework spells out what House Democrats want AI law to look like: pre-deployment government review instead of self-policing, local vetoes over the data centers AI runs on, and a tax-like token fee tying AI usage to Social Security. None of it binds anyone today. But frameworks like this set the terms of the legislative fight that starts when the 120th Congress convenes — and every AI company planning a frontier launch or a data-center build now knows the opening demand.",
+    "whatChangesVerdict": "Watch January 2027. First, whether the promised nonbinding resolution actually reaches a House vote early in the 120th Congress. Second, whether bill text follows from 3 January — and whether it names the reviewing agency, the review clock, the frontier threshold and a token-fee rate, the four specifics this framework omits. Until bill text exists, describe this correctly: a confirmed framework, not law.",
+    "faqs": [
+      {
+        "q": "Is the AI Bill of Rights law?",
+        "a": "No. Released 16 December 2026, it is a 10-point framework of principles from House Democrats — not bill text, and no bills accompanied it. A nonbinding House resolution vote is promised early in the 120th Congress, with legislation to follow from 3 January 2027."
+      },
+      {
+        "q": "What are the 10 rights?",
+        "a": "Safety and shutdown powers, civil rights with a human final word, data-center protection, jobs and worker protections, child safety, privacy and deepfake protection, education, sharing AI wealth, medical breakthroughs, and smarter government."
+      },
+      {
+        "q": "Would the government review AI models before launch?",
+        "a": "That is the proposal: mandatory time-bound government review before frontier models are deployed, with no private-sector self-policing. The framework does not name the agency, the timeline, or what counts as a frontier model."
+      },
+      {
+        "q": "Could towns really veto data centers?",
+        "a": "Under the proposal, local communities would have an absolute right to reject or condition data centers, operators would cover energy and water costs, tax breaks would end, and NDAs would be banned. It is a proposal, not current law."
+      },
+      {
+        "q": "What is the token fee?",
+        "a": "A proposed fee on AI systems whose revenue would fund lower payroll taxes, shore up Social Security and pay for university compute. The framework specifies no rate."
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "House Democratic Leader",
+        "title": "AI Bill of Rights: A Framework for the Future (framework PDF)",
+        "url": "https://democraticleader.house.gov/sites/evo-subsites/democraticleader.house.gov/files/evo-media-document/ai-bill-of-rights-a-framework-for-the-future.pdf",
+        "publishedAt": "2026-12-16",
+        "accessedAt": "2026-12-19",
+        "type": "primary",
+        "supports": "The 10 rights; pre-deployment review; data-center, human-overrule, minors and token-fee proposals"
+      },
+      {
+        "publisher": "Hakeem Jeffries (House)",
+        "title": "Speaker-designate Jeffries, House Democratic Commission on AI and the Innovation Economy release AI Bill of Rights",
+        "url": "https://jeffries.house.gov/2026/12/16/speaker-designate-jeffries-house-democratic-commission-on-ai-and-the-innovation-economy-release-ai-bill-of-rights/",
+        "publishedAt": "2026-12-16",
+        "accessedAt": "2026-12-19",
+        "type": "primary",
+        "supports": "Release; commission co-chairs; resolution vote and legislation from 3 Jan 2027"
+      },
+      {
+        "publisher": "Nextgov/FCW",
+        "title": "House Democrats release AI Bill of Rights ahead of next Congress",
+        "url": "https://www.nextgov.com/artificial-intelligence/2026/12/house-democrats-release-ai-bill-rights-ahead-next-congress/417841/",
+        "publishedAt": "2026-12-16",
+        "accessedAt": "2026-12-19",
+        "type": "reporting",
+        "supports": "Release timing and framework contents"
+      },
+      {
+        "publisher": "IAPP",
+        "title": "US House Democrats unveil AI Bill of Rights for 120th Congress",
+        "url": "https://iapp.org/news/a/us-house-democrats-unveil-ai-bill-of-rights-for-120th-congress",
+        "publishedAt": "2026-12-17",
+        "accessedAt": "2026-12-19",
+        "type": "reporting",
+        "supports": "Framework aimed at 120th Congress; privacy provisions"
+      },
+      {
+        "publisher": "Gizmodo",
+        "title": "House Democrats' AI Bill of Rights (Jeffries)",
+        "url": "https://gizmodo.com/house-democrats-ai-bill-of-rights-jeffries-2000853786",
+        "publishedAt": "2026-12-17",
+        "accessedAt": "2026-12-19",
+        "type": "reporting",
+        "supports": "Independent report of the release and proposals"
+      },
+      {
+        "publisher": "Forbes Middle East",
+        "title": "Democrats release AI Bill of Rights opposing Trump's acceleration agenda",
+        "url": "https://www.forbesmiddleeast.com/innovation/artificial-intelligence-machine-learning/democrats-release-ai-bill-of-rights-opposing-trumps-acceleration-agenda",
+        "publishedAt": "2026-12-17",
+        "accessedAt": "2026-12-19",
+        "type": "reporting",
+        "supports": "Political framing of the framework"
+      },
+      {
+        "publisher": "Times of India",
+        "title": "'People over machines': US Democrats propose 10-point AI Bill of Rights to secure jobs",
+        "url": "https://timesofindia.indiatimes.com/world/us/people-over-machines-us-democrats-propose-10-point-ai-bill-of-rights-to-secure-jobs/articleshow/136806675.cms",
+        "publishedAt": "2026-12-17",
+        "accessedAt": "2026-12-19",
+        "type": "reporting",
+        "supports": "Jobs and worker-protection angle"
+      }
+    ]
+  },
+  {
     "slug": "nvidia-chips-china-smuggling-lutnick",
     "title": "$1.2B Banned Nvidia Chips to China? Lutnick Grilled",
     "headline": "$1.2 Billion in Banned Nvidia Chips Allegedly Reached China — and Senators Want to Know Who Let It Happen",
@@ -992,6 +1176,7 @@ export const articles: Article[] = [
 ];
 // Real credited photos (Wikimedia Commons / White House) + reel covers, Omar-approved 2026-12-19.
 const photoMap: Record<string, { cover: string; photos: ArticlePhoto[] }> = {
+  "ai-bill-of-rights-framework": { cover: "/assets/ai-bill-of-rights-cover.jpg", photos: [{ src: "/assets/photos/ai-bill-of-rights.jpg", alt: "The United States Capitol illuminated at dusk", caption: "The United States Capitol in Washington, seat of the House of Representatives.", credit: "Photo: Architect of the Capitol, public domain, via Wikimedia Commons" }] },
   "nvidia-chips-china-smuggling-lutnick": { cover: "/assets/nvidia-chips-china-cover.jpg", photos: [{ src: "/assets/photos/nvidia-chips.jpg", alt: "Commerce Secretary Howard Lutnick official portrait", caption: "Commerce Secretary Howard Lutnick, who disputed the chip-diversion reporting under oath.", credit: "Photo: Daniel Torok / The White House, public domain, via Wikimedia Commons" }] },
   "google-1b-ftc-settlement-gemini-children": { cover: "/assets/google-1b-kids-cover.jpg", photos: [{ src: "/assets/photos/google-1b.jpg", alt: "Googleplex sign at Google headquarters", caption: "The Googleplex in Mountain View, California.", credit: "Photo: Erik Möller, public domain, via Wikimedia Commons" }] },
   "states-sue-ai-giants": { cover: "/assets/states-sue.jpg", photos: [{ src: "/assets/photos/states-sue.jpg", alt: "Rhode Island Attorney General Peter Neronha", caption: "Rhode Island Attorney General Peter Neronha, a lead plaintiff in the states' suit.", credit: "Photo: Kenneth C. Zirkel, CC BY-SA 4.0, via Wikimedia Commons" }] },
