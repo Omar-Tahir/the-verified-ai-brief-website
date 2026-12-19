@@ -24,7 +24,7 @@ ${blocks.map(({ a, label, url }) => `
 <p><a href="${url}">Read the full verdict and sources →</a></p>
 </section>`).join("")}
 <p style="font-size:14px;color:#555">Not first. Verified. <a href="https://theverifiedaibrief.com">theverifiedaibrief.com</a></p>
-<p style="font-size:13px;color:#777"><a href="{{{RESEND_UNSUBSCRIBE_URL}}}">Unsubscribe</a> · Replies go to theverifiedaibrief@gmail.com</p>
+<p style="font-size:13px;color:#777"><a href="{{{RESEND_UNSUBSCRIBE_URL}}}">Unsubscribe</a> · Replies go to editor@theverifiedaibrief.com</p>
 </div></body></html>`;
   const text = [
     `THE VERIFIED AI BRIEF — ${date}`, "",

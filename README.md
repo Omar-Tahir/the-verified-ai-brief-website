@@ -19,7 +19,7 @@ not change without re-verification.
 ## Backend (current, honest state)
 - `POST /api/newsletter` — free newsletter via Resend Global Contacts (segment
   "The Verified AI Brief"): validation, honeypot, rate limit, welcome email from
-  editor@theverifiedaibrief.com with Gmail reply-to. Requires
+  editor@theverifiedaibrief.com with editor@ reply-to (Zoho Mail mailbox). Requires
   `NEWSLETTER_PROVIDER_API_KEY` in Vercel env; without it returns honest 503.
   Paid newsletter deliberately NOT enabled until ~1,000 subscribers.
 - `POST /api/chat` — "Ask the verdicts": strict scope gate, answers only from published

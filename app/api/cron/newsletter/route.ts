@@ -37,7 +37,7 @@ async function handler(req: Request) {
     body: JSON.stringify({
       segment_id: SEGMENT_ID,
       from: "The Verified AI Brief <editor@theverifiedaibrief.com>",
-      reply_to: "theverifiedaibrief@gmail.com",
+      reply_to: "editor@theverifiedaibrief.com",
       subject,
       name: subject,
       html,

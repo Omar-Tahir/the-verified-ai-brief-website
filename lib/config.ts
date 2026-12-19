@@ -1,9 +1,8 @@
 export const site = {
   name: "The Verified AI Brief",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://theverifiedaibrief.com",
-  // Public contact inbox (receives mail). The domain sending address is
-  // Resend-verified for sending only, so it stays out of public display.
-  email: "theverifiedaibrief@gmail.com",
+  // Public contact inbox (Zoho Mail mailbox; also newsletter From/reply-to).
+  email: "editor@theverifiedaibrief.com",
   emailLive: true,
   social: {
     youtube: "https://www.youtube.com/@TheVerifiedAIBrief",
@@ -19,7 +18,7 @@ export const site = {
   legal: {
     entity: "Operated by founder Omar" as string | null, // Registered entity to be named if/when formed
     jurisdiction: null as string | null, // Not stated; do not invent
-    emailProcessor: "Resend",
+    emailProcessor: "Zoho Mail (mailbox) and Resend (newsletter sending)",
     hostingProcessor: "Vercel",
     effectiveDate: "18 December 2026",
   },
