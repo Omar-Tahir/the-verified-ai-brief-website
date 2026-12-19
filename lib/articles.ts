@@ -449,7 +449,7 @@ export const articles: Article[] = [
     "supports": "Defendants, evaluators, company response"
   }
 ],
-    shortUrl: "https://youtube.com/shorts/bXu02NvLAMo", facebookUrl: "https://www.facebook.com/reel/1939118127463918/",
+    shortUrl: "https://youtube.com/shorts/IlwpeOPvOHg", facebookUrl: "https://www.facebook.com/reel/1939118127463918/",
   },
   {
     slug: "ai-agent-degree", title: "An AI agent earned a degree?",
@@ -753,7 +753,7 @@ export const articles: Article[] = [
     "supports": "Judge approved sale; under-18 excluded"
   }
 ],
-    shortUrl: "https://youtube.com/shorts/9mp7_opuPDA", facebookUrl: "https://www.facebook.com/reel/1955827252531075/",
+    shortUrl: "https://youtube.com/shorts/ATGrScl8nBw", facebookUrl: "https://www.facebook.com/reel/1955827252531075/",
   },
   {
     slug: "eu-algorithm-firing-draft", title: "EU proposes: your boss's algorithm cannot fire you",
