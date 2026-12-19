@@ -205,7 +205,9 @@ export const articles: Article[] = [
         "type": "reporting",
         "supports": "Independent wire report of order; Meta contacted by AFP: no reason to intervene; up to 5% of global revenue"
       }
-    ]
+    ],
+    "shortUrl": "https://www.youtube.com/shorts/ne30BMf8ECw",
+    "facebookUrl": "https://www.facebook.com/reel/1046510641839831"
   },
   {
     "slug": "kaiser-nurses-strike-ai-december-21",
