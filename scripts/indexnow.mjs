@@ -9,7 +9,7 @@ const KEY = "ed04d1b2f99596b148b0fecca127bad7";
 const BASE = `https://${HOST}`;
 
 async function urlsFromSitemap() {
-  const res = await fetch(`${BASE}/sitemap.xml`);
+  const res = await fetch(`${BASE}/sitemap.xml`, { signal: AbortSignal.timeout(30000) });
   if (!res.ok) throw new Error(`sitemap fetch failed: ${res.status}`);
   const xml = await res.text();
   return [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].trim());
@@ -24,6 +24,7 @@ if (!urlList.length) throw new Error("no URLs to submit");
 const res = await fetch("https://api.indexnow.org/indexnow", {
   method: "POST",
   headers: { "Content-Type": "application/json; charset=utf-8" },
+  signal: AbortSignal.timeout(30000),
   body: JSON.stringify({ host: HOST, key: KEY, keyLocation: `${BASE}/${KEY}.txt`, urlList }),
 });
 console.log(`IndexNow: submitted ${urlList.length} URLs -> HTTP ${res.status} ${res.statusText}`);
