@@ -119,7 +119,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
             </section>}
             <section aria-labelledby="sources" className="mt-12">
               <h2 id="sources" className="font-display text-4xl font-black">Sources</h2>
-              <p className="tabular mt-3 text-slate-600">{a.sources.length} linked references checked for this story{a.sources.some((s) => ["primary","court","regulator","company"].includes(s.type)) ? ", primary source first" : " — the underlying cable is not public, so every entry is reporting on it"}. Every entry links to the document or report itself.</p>
+              <p className="tabular mt-3 text-slate-600">{a.sources.length} linked references checked for this story{a.sources.some((s) => ["primary","court","regulator","company"].includes(s.type)) ? ", primary source first" : " — primary statements and documents as reported in the linked coverage"}. Every entry links to the document or report itself.</p>
               <ol className="mt-6 space-y-4">
                 {a.sources.map((s, i) => (
                   <li key={s.url} id={`source-${i + 1}`} className="flex gap-4 rounded-2xl bg-white p-6 shadow">
