@@ -28,7 +28,7 @@ export const metadata: Metadata = {
 const nav = [["Latest", "/"], ["Lawsuits", "/category/lawsuits"], ["Regulation", "/category/regulation"], ["Jobs", "/category/jobs"], ["Cheating", "/category/cheating"], ["How we verify", "/how-we-verify"], ["About", "/about"], ["Search", "/search"]] as const;
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
-  const org = { "@context": "https://schema.org", "@type": "NewsMediaOrganization", name: "The Verified AI Brief", url: siteUrl, logo: `${siteUrl}/assets/logo.png`, slogan: "AI news, verified before it's published.", description: "AI news verified against primary sources, with a published verdict and claim-by-claim checks for every story.", sameAs: [site.social.youtube, site.social.facebook, site.social.x, site.social.instagram] };
+  const org = { "@context": "https://schema.org", "@type": "NewsMediaOrganization", name: "The Verified AI Brief", url: siteUrl, logo: `${siteUrl}/assets/logo.png`, slogan: "AI news, verified before it's published.", description: "AI news verified against primary sources, with a published verdict and claim-by-claim checks for every story.", sameAs: [site.social.youtube, site.social.facebook, site.social.x, site.social.instagram, site.social.tiktok] };
   return (
     <html lang="en" className={`${archivo.variable} ${inter.variable} ${serif.variable}`}>
       <body>
@@ -68,7 +68,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <li><a href={site.social.youtube}>{site.social.youtubeLabel}</a></li>
               <li><a href={site.social.facebook}>{site.social.facebookLabel}</a></li>
               <li><a href={site.social.x}>{site.social.xLabel}</a></li>
-              <li><a href={site.social.instagram}>{site.social.instagramLabel}</a></li><li><a href="/rss.xml">RSS feed</a></li></ul></nav>
+              <li><a href={site.social.instagram}>{site.social.instagramLabel}</a></li>
+              <li><a href={site.social.tiktok}>{site.social.tiktokLabel}</a></li><li><a href="/rss.xml">RSS feed</a></li></ul></nav>
             <div><p className="font-black tracking-widest text-white uppercase">Legal</p><ul className="mt-4 space-y-3">
               <li><Link href="/privacy">Privacy policy</Link></li><li><Link href="/terms">Terms of use</Link></li>
               <li><Link href="/corrections">Corrections</Link></li></ul>

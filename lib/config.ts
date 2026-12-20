@@ -14,6 +14,8 @@ export const site = {
     xLabel: "X — @TheVABriefAI",
     instagram: "https://www.instagram.com/thevabriefai",
     instagramLabel: "Instagram — @thevabriefai",
+    tiktok: "https://www.tiktok.com/@thevabriefai",
+    tiktokLabel: "TikTok — @thevabriefai",
   },
   legal: {
     entity: "Operated by founder Omar" as string | null, // Registered entity to be named if/when formed

@@ -160,9 +160,9 @@ const SITE_TOPICS: SiteTopic[] = [
     article: { title: "YouTube — @TheVerifiedAIBrief", url: site.social.youtube },
   },
   {
-    patterns: [/\b(instagram|facebook|social( media)?|follow (you|the verified ai brief))\b/],
+    patterns: [/\b(instagram|facebook|tiktok|social( media)?|follow (you|the verified ai brief))\b/],
     answer: () =>
-      "Follow The Verified AI Brief on Instagram as @thevabriefai, on YouTube as @TheVerifiedAIBrief, on Facebook, and on X as @TheVABriefAI. The full verdict and linked sources for every story live here on the website.",
+      "Follow The Verified AI Brief on Instagram as @thevabriefai, on YouTube as @TheVerifiedAIBrief, on Facebook, on TikTok as @thevabriefai, and on X as @TheVABriefAI. The full verdict and linked sources for every story live here on the website.",
     article: { title: "Instagram — @thevabriefai", url: site.social.instagram },
   },
 ];
