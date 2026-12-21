@@ -16,9 +16,455 @@ export interface Article {
 }
 export const categories = [
   { slug: "lawsuits", label: "AI Lawsuits" }, { slug: "regulation", label: "AI Regulation" },
-  { slug: "jobs", label: "AI Jobs" }, { slug: "cheating", label: "AI Cheating" }, { slug: "safety", label: "AI Safety" },
+  { slug: "jobs", label: "AI Jobs" }, { slug: "cheating", label: "AI Cheating" }, { slug: "safety", label: "AI Safety" }, { slug: "money", label: "AI Money" },
 ];
 export const articles: Article[] = [
+{
+  "slug": "hsbc-bans-ai-agents-41-million-accounts",
+  "title": "HSBC bans AI agents: 41 million accounts locked out",
+  "headline": "HSBC Just Locked AI Agents Out of 41 Million Bank Accounts",
+  "description": "HSBC bars third-party AI agents like Muse and dots from 41 million customers' accounts: no payments, transfers or passcodes until identity and liability rules exist.",
+  "verdict": "CONFIRMED",
+  "verdictLabel": "CONFIRMED near-term ban — safeguard until risks can be managed, not a permanent refusal",
+  "date": "2026-12-21",
+  "updated": "2026-12-21",
+  "publishedAt": "2026-12-21T16:00:00+05:00",
+  "updatedAt": "2026-12-21T16:00:00+05:00",
+  "category": "money",
+  "categoryLabel": "AI Money",
+  "image": "/assets/landscape/hsbc-ai-agents.jpg",
+  "imageAlt": "Reel cover: HSBC locked AI agents out, 41 million accounts, gold VERIFIED badge",
+  "lede": "HSBC has barred third-party AI agents from accessing customers' accounts or transacting on its digital banking platforms. The bank serves about 41 million customers worldwide. Its chief AI officer, David Rice, frames the block as a near-term safeguard: no authority without identity, and no action without accountability.",
+  "keyFacts": [
+    "The ban: no third-party AI agent access to customer accounts, no transactions on HSBC digital platforms — HSBC notice, 16 December 2026.",
+    "Scope: payments, deposits, fund transfers, custody and contract execution, security-control changes, personal information, and delegated authority itself.",
+    "Never share banking passwords, one-time passcodes or Secure Key codes with an agent or its developer.",
+    "Scale: about 41 million customers worldwide.",
+    "Status: near-term safeguard, not permanent. HSBC wants common cross-border standards first."
+  ],
+  "checked": [
+    {
+      "claim": "HSBC bars third-party AI agents from accounts/transactions",
+      "finding": "CONFIRMED — HSBC customer notice, 16 Dec 2026."
+    },
+    {
+      "claim": "About 41 million customers",
+      "finding": "CONFIRMED — HSBC scale in FStech and Times reporting."
+    },
+    {
+      "claim": "Muse and dots are the agents in frame",
+      "finding": "CONFIRMED as examples named in reporting — The Times and Guardian, 17 Dec 2026."
+    },
+    {
+      "claim": "The ban is permanent",
+      "finding": "REJECTED — Rice calls it a near-term safeguard; standards could open a route."
+    },
+    {
+      "claim": "HSBC rejects AI entirely",
+      "finding": "REJECTED — it is building its own agentic capabilities."
+    },
+    {
+      "claim": "Users may lose usual compensation rights",
+      "finding": "CONFIRMED as an FCA warning in its personal AI agents guidance."
+    }
+  ],
+  "notConfirmed": "Whether rival banks will copy HSBC's wording or open a limited, auditable route first is not yet known. No major UK bank has yet allowed agents such as Muse or dots to connect to customer accounts, per reporting.",
+  "bodySections": [
+    {
+      "heading": "What happened?",
+      "paragraphs": [
+        "AI agents are sold as helpers that act for you: shopping, email, travel, bills. HSBC drew its line at the bank account. Its 16 December notice, a safety warning against sharing login details with third-party agents, states plainly that the bank does not permit third-party AI agents to access customers' accounts or transact within its digital banking platforms.",
+        "The list of barred actions covers nearly everything that matters in banking. An outside agent may not make payments or deposits, transfer funds, execute custody arrangements or contracts, change security controls, access personal information, or exercise delegated authority at all. That last item is the deepest cut: a customer cannot formally hand an outside agent the power to act for them inside HSBC in the first place. Customers were also told never to share banking details or passwords with third-party agents or their developers, and never to hand over one-time passcodes or Secure Key codes."
+      ]
+    },
+    {
+      "heading": "Why HSBC says no — for now",
+      "paragraphs": [
+        "David Rice, HSBC's first chief AI officer, set out the reasoning in an HSBC commentary and a Times opinion piece. His distinction is between advice and action. Comparing savings rates is low-stakes information work; moving money or signing a contract is an irreversible act with a victim if it goes wrong. An agent could misunderstand an instruction, be manipulated by fraudsters, or exceed its owner's intended authority — and then, Rice asks, how do customers recover their money?",
+        "He also warned that customers' financial information must not become raw material for unauthorised model training, and that even a read-only agent can distort a decision by misstating a mortgage fee or omitting a product condition. His proposed principles: no authority without identity, and no action without accountability. Banks must be able to identify the agent, who operates it, whose interests it represents, and confirm the customer authorised it — with permissions specifying activities, accounts, limits and expiry."
+      ]
+    },
+    {
+      "heading": "Both sides",
+      "paragraphs": [
+        "Protection case. The UK Financial Conduct Authority warned in November guidance that personal AI agents may not always do what users expect, that users may not have the usual rights to complain or claim compensation, and that fraudsters can target agents through hidden instructions in webpages, emails or messages. Until liability is settled, a bank that lets agents in may be importing losses it cannot reverse.",
+        "Choice case. Customers may reasonably ask why a bank can veto software they chose, especially while building its own competing agents. Permission prompts, spending limits and revocable consent are how agent products answer the risk — and a blanket ban protects the bank's walled garden as well as the customer. HSBC's answer is that permission prompts are not enough when the action moves money: identity must be machine-verifiable and someone identifiable must pay when the agent errs. Both can be true at once."
+      ]
+    }
+  ],
+  "analysis": [
+    "This is the first hard boundary between the agent economy and regulated money at global scale. If identity and accountability standards arrive, agents could pay bills and manage accounts with bounded authority. If they do not, every bank becomes a gatekeeper deciding which AI gets near your money — and your agent works everywhere except where your money actually is."
+  ],
+  "whyItMatters": "For anyone using an AI agent, the practical rule today is simple: do not hand it banking passwords, passcodes or Secure Key codes, and check your bank's terms before connecting any agent. The FCA warns compensation rights may not apply if an agent goes wrong.",
+  "whatChangesVerdict": "Common agent-identity standards, FCA follow-up on liability and compensation rights, or HSBC reopening a bounded route would update this verdict. Watch whether rival banks copy the ban or differentiate.",
+  "faqs": [
+    {
+      "q": "Can Muse or dots access my HSBC account?",
+      "a": "No. HSBC does not permit third-party AI agents to access accounts or transact on its digital platforms."
+    },
+    {
+      "q": "Can I give an agent my password or passcode?",
+      "a": "HSBC says never share banking passwords, one-time passcodes or Secure Key codes with agents or their developers."
+    },
+    {
+      "q": "Is the ban forever?",
+      "a": "No. HSBC calls it a near-term safeguard until identity, consent, accountability and liability standards are agreed."
+    },
+    {
+      "q": "Does HSBC use AI agents itself?",
+      "a": "Yes, it says it is building its own agentic capabilities."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "HSBC",
+      "title": "Keep your online banking safe: do not share login details with third-party agents (media releases)",
+      "url": "https://www.hsbc.com/news-and-views/news/media-releases",
+      "type": "primary",
+      "supports": "The ban notice, 16 Dec 2026",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-21"
+    },
+    {
+      "publisher": "HSBC Views / David Rice",
+      "title": "AI agents are coming. Safety must come first",
+      "url": "https://www.hsbc.com/news-and-views/views/hsbc-views/ai-agents-are-coming-safety-must-come-first",
+      "type": "company",
+      "supports": "Rice principles: no authority without identity, no action without accountability",
+      "accessedAt": "2026-12-21"
+    },
+    {
+      "publisher": "The Times",
+      "title": "HSBC blocks customers from linking AI tools to accounts",
+      "url": "https://www.thetimes.com/business/technology/article/hsbc-blocks-customers-from-linking-ai-tools-to-accounts-shvp989cf",
+      "type": "reporting",
+      "supports": "Muse and dots named; 41 million customers",
+      "publishedAt": "2026-12-17",
+      "accessedAt": "2026-12-21"
+    },
+    {
+      "publisher": "FStech",
+      "title": "HSBC blocks AI agents from accessing customer bank accounts",
+      "url": "https://www.fstech.co.uk/fst/HSBC_Blocks_AI_Agents_From_Accessing_Customer_Bank_Accounts.php",
+      "type": "reporting",
+      "supports": "Scope of the block; no major UK bank allows agent connection",
+      "publishedAt": "2026-12-18",
+      "accessedAt": "2026-12-21"
+    },
+    {
+      "publisher": "Financial Conduct Authority",
+      "title": "Using personal AI agents",
+      "url": "https://www.fca.org.uk/consumers/using-personal-ai-agents",
+      "type": "regulator",
+      "supports": "Compensation-rights warning; never share login details",
+      "accessedAt": "2026-12-21"
+    },
+    {
+      "publisher": "Financial Conduct Authority",
+      "title": "Personal AI agents: good practice and areas for improvement",
+      "url": "https://www.fca.org.uk/publications/good-and-poor-practice/personal-ai-agents",
+      "type": "regulator",
+      "supports": "Consent, limits, revocable authority expectations",
+      "accessedAt": "2026-12-21"
+    }
+  ],
+  "facebookUrl": "https://www.facebook.com/reel/1149109737753623",
+  "shortUrl": "https://youtube.com/shorts/gVdIQd30Jqg"
+},
+{
+  "slug": "eu-quality-jobs-act-ai-firing-ban-48-million",
+  "title": "EU Quality Jobs Act: ban AI firing you? 48 million workers",
+  "headline": "Europe Wants to Ban AI From Firing You — 48 Million Workers Are Already Managed by Algorithms",
+  "description": "The European Commission proposes banning AI from deciding dismissals for 48 million algorithm-managed workers. A proposal, not law: Parliament and Council must agree.",
+  "verdict": "CONFIRMED",
+  "verdictLabel": "CONFIRMED proposal — not law yet; never describe as an EU ban in force",
+  "date": "2026-12-21",
+  "updated": "2026-12-21",
+  "publishedAt": "2026-12-21T16:00:00+05:00",
+  "updatedAt": "2026-12-21T16:00:00+05:00",
+  "category": "jobs",
+  "categoryLabel": "AI Jobs",
+  "image": "/assets/landscape/eu-quality-jobs.jpg",
+  "imageAlt": "Reel cover: 'HUMANS MUST DECIDE' headline, human hand facing an AI hand, gold VERIFIED badge",
+  "lede": "The European Commission's proposed Quality Jobs Act would stop an algorithm from deciding your dismissal or major punishment: a human would have to decide. The Commission estimates about 48 million EU workers — 22% — already work under intensive algorithmic management. Unions say the proposal is too weak; employers say it is too much. It is a proposal, not law.",
+  "keyFacts": [
+    "Scale: about 48 million EU workers (22%) under intensive algorithmic management — European Commission estimate.",
+    "Core rule (proposed): an algorithm may not decide dismissal or significant discipline; a human must — draft directive COM(2026) 1190, Article 4(1).",
+    "Banned processing (proposed): brain data, inferring sensitive information, predicting behaviour or exercise of union rights.",
+    "Worker rights (proposed): explanation and human review of major algorithmic decisions such as suspension, fines or transfer; warnings excluded, per EU officials.",
+    "Presented by Roxana Mînzatu in Strasbourg on 15 December 2026.",
+    "Status: proposal only. Parliament and Council must agree; then two years for member states to transpose."
+  ],
+  "checked": [
+    {
+      "claim": "~48 million EU workers (22%) under intensive algorithmic management",
+      "finding": "CONFIRMED — European Commission estimate, 15 Dec 2026."
+    },
+    {
+      "claim": "Algorithm may not decide dismissal or significant discipline; a human must",
+      "finding": "CONFIRMED as proposal — draft directive COM(2026) 1190, Article 4(1)."
+    },
+    {
+      "claim": "Ban on processing brain data, inferring sensitive info, predicting behaviour/union-rights exercise",
+      "finding": "CONFIRMED in the proposal."
+    },
+    {
+      "claim": "Workers can demand explanation + human review; warnings excluded",
+      "finding": "CONFIRMED in proposal; exclusion per EU officials."
+    },
+    {
+      "claim": "Unions say too weak; employers say harmful burdens",
+      "finding": "CONFIRMED — ETUC's Esther Lynch and BusinessEurope's Maciej Witucki both object."
+    },
+    {
+      "claim": "The EU has banned AI from firing workers",
+      "finding": "FALSE AS STATED — proposal only; Parliament and Council must agree, then 2-year transposition."
+    }
+  ],
+  "notConfirmed": "The final text is not settled: Parliament and Council amendments could widen or narrow Article 4(1), the data bans and the review rights. Nothing changes in workplaces today.",
+  "bodySections": [
+    {
+      "heading": "What happened?",
+      "paragraphs": [
+        "Algorithmic management is no longer a gig-economy footnote. Scheduling software, productivity scoring, automated warnings and dismissal recommendations now sit inside ordinary workplaces, and the Commission's figure — roughly one worker in five under intensive algorithmic management — is its justification for legislating beyond platform work.",
+        "The proposal presented in Strasbourg on 15 December 2026 draws a specific line. Software may inform a decision; it may not be the decision-maker for the decisions that end or seriously damage a job. Dismissal and significant discipline would require a human decision. Around that core sit data bans: no processing of brain data, no inferring sensitive information about workers, no predicting their behaviour or whether they will exercise union rights. Workers would also gain procedural rights: an explanation of major algorithmic decisions and a human review of them. The boundary matters — suspension, fines and transfer are in; warnings are excluded, according to EU officials."
+      ]
+    },
+    {
+      "heading": "Both sides",
+      "paragraphs": [
+        "Unions say too weak. Esther Lynch of the ETUC said the proposal won't turn a single job into a quality job. The criticism is that human-in-the-loop rules can become rubber stamps: a manager presented with an algorithm's dismissal recommendation, under time pressure, may simply approve it, leaving the worker with a human signature on a machine decision.",
+        "Employers say too much. Maciej Witucki of BusinessEurope warned of harmful new burdens: every automated scheduling, monitoring and performance tool would need mapping against the bans and review duties across 27 member states once transposed, potentially chilling tools employers say make workplaces safer or fairer than biased human managers. Both objections can be partly true at once."
+      ]
+    }
+  ],
+  "analysis": [
+    "The question underneath the directive is accountability. When an algorithm fires someone, there is often no one who can explain why, no one to appeal to, and no one legally responsible for a discriminatory pattern in the data. Forcing a human decision does not guarantee a fair one — human bosses carry their own biases, which is the strongest argument for algorithmic consistency — but it creates a person who must own the decision and can be challenged."
+  ],
+  "whyItMatters": "For 48 million workers, the difference decides whether 'the system decided' is an answer an employer is allowed to give. For employers and HR-tech builders, Article 4(1) is the design constraint to plan around if the directive passes.",
+  "whatChangesVerdict": "Adoption by Parliament and Council, the final text of Article 4, and member-state transposition would move this from confirmed proposal to law. Until then, the accurate description is: Europe has proposed banning AI from firing you. It has not yet done so.",
+  "faqs": [
+    {
+      "q": "Has the EU banned AI from firing workers?",
+      "a": "No. The Commission proposed the Quality Jobs Act on 15 December 2026. It is a draft directive, not law. Parliament and Council must agree it, and member states would then have two years to put it into national law."
+    },
+    {
+      "q": "What would the Quality Jobs Act actually do?",
+      "a": "Under Article 4(1) of draft directive COM(2026) 1190, an algorithm could not decide a dismissal or significant discipline — a human would have to decide. It would also ban processing workers' brain data, inferring sensitive information, and predicting behaviour or union-rights exercise."
+    },
+    {
+      "q": "How many workers are managed by algorithms in the EU?",
+      "a": "About 48 million, or 22% of EU workers, work under intensive algorithmic management, according to the Commission's estimate."
+    },
+    {
+      "q": "When would this affect my job?",
+      "a": "Not soon, and only if adopted. Parliament and Council negotiations come first; if agreed, member states get two years to transpose it."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "European Commission",
+      "title": "Commission proposes Quality Jobs Act to strengthen workers' rights and give businesses clearer rules",
+      "url": "https://employment-social-affairs.ec.europa.eu/news/commission-proposes-quality-jobs-act-strengthen-workers-rights-and-give-businesses-clearer-rules-2026-12-15_en",
+      "type": "primary",
+      "supports": "Proposal, algorithmic-management rules, next steps and 2-year transposition",
+      "publishedAt": "2026-12-15",
+      "accessedAt": "2026-12-21"
+    },
+    {
+      "publisher": "Al Jazeera / AFP",
+      "title": "EU seeks ban on AI use to discipline, fire employees",
+      "url": "https://www.aljazeera.com/news/2026/12/15/eu-seeks-ban-on-ai-use-to-discipline-fire-employees",
+      "type": "reporting",
+      "supports": "48 million figure; brain-data and prediction bans; approval still required",
+      "publishedAt": "2026-12-15",
+      "accessedAt": "2026-12-21"
+    },
+    {
+      "publisher": "EU Insider",
+      "title": "EU Quality Jobs Act: Brussels Bans Firing by Algorithm, Angers Both Sides",
+      "url": "https://www.euinsider.eu/news/eu-quality-jobs-act-commission-proposal-unions-2026",
+      "type": "reporting",
+      "supports": "Mînzatu presentation; unions too weak, BusinessEurope harmful burdens",
+      "accessedAt": "2026-12-21"
+    },
+    {
+      "publisher": "Kurums",
+      "title": "EU Quality Jobs Act: Algorithmic Firing Ban and HR Impact",
+      "url": "https://kurums.com/eu-quality-jobs-act-algorithmic-management-right-to-disconnect-hr-employment-counsel/",
+      "type": "reporting",
+      "supports": "COM(2026) 1190 Article 4 wording; 48 million / 22% Q&A figure",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-21"
+    },
+    {
+      "publisher": "DigiConAsia",
+      "title": "EU proposes law to limit AI firing and brain-data use",
+      "url": "https://digiconasia.net/news/eu-proposes-law-to-limit-ai-firing-and-brain-data-use",
+      "type": "reporting",
+      "supports": "Proposal scope; Parliament/member-state approval path",
+      "accessedAt": "2026-12-21"
+    },
+    {
+      "publisher": "Tokenta Signal",
+      "title": "EU Proposes Quality Jobs Act: Algorithms May Not Fire Workers, but May Still Warn Them",
+      "url": "https://signal.tokenta.space/articles/eu-quality-jobs-act-algorithms-cannot-fire-workers/",
+      "type": "reporting",
+      "supports": "Explanation/human-review rights; warnings boundary",
+      "publishedAt": "2026-12-15",
+      "accessedAt": "2026-12-21"
+    }
+  ]
+},
+{
+  "slug": "wise-music-anthropic-414-million-lyrics-lawsuit",
+  "title": "Wise Music sues Anthropic: $414.6M over 2,764 song lyrics",
+  "headline": "Anthropic Faces a $414.6 Million Music Lawsuit Over 2,764 Songs — Allegations, Not a Court Finding",
+  "description": "Wise Music sued Anthropic on 18 Dec 2026 seeking up to $414.6M over 2,764 compositions allegedly used to train Claude. Allegations untested; Anthropic has not answered.",
+  "verdict": "DEVELOPING",
+  "verdictLabel": "REPORTED-DEVELOPING — filing confirmed; allegations untested, no liability finding",
+  "date": "2026-12-21",
+  "updated": "2026-12-21",
+  "publishedAt": "2026-12-21T16:00:00+05:00",
+  "updatedAt": "2026-12-21T16:00:00+05:00",
+  "category": "lawsuits",
+  "categoryLabel": "AI Lawsuits",
+  "image": "/assets/landscape/wise-music.jpg",
+  "imageAlt": "Reel cover: 'MUSIC'S $414M AI FIGHT' headline with gavel and AI brain, red REPORTED-DEVELOPING tag",
+  "lede": "Wise Music and five related publishers sued Anthropic on 18 December 2026, alleging Claude was trained on lyrics from 2,764 registered compositions without a licence, including Tainted Love. They seek up to $150,000 per work — a $414.6 million ceiling — plus about $77.6 million in DMCA claims. Anthropic has not answered this case, and no court has found liability. Rihanna, whose SOS sampled Tainted Love, is not suing.",
+  "keyFacts": [
+    "Case: Music Sales Corp. d/b/a Wise Music et al. v. Anthropic PBC, No. 5:26-cv-16471, N.D. Cal., filed 18 December 2026, jury demanded.",
+    "Works: 2,764 registered compositions in the copyright claim, plus 57 more in DMCA claims — 2,821 total.",
+    "Amount sought: up to $150,000 per work if willful = $414.6 million ceiling; plus ~$77.6 million DMCA claims. Sought, not awarded.",
+    "Named example: Tainted Love (Ed Cobb; Soft Cell; sampled in Rihanna's SOS). Rihanna is not a party and is not suing.",
+    "Status: Anthropic had not answered as of 20 December 2026. No liability finding."
+  ],
+  "checked": [
+    {
+      "claim": "Filed 18 Dec 2026, N.D. Cal., Wise Music + 5 publishers v. Anthropic, No. 5:26-cv-16471",
+      "finding": "CONFIRMED — complaint Dkt. 1 (primary), via Copyright Now analysis."
+    },
+    {
+      "claim": "2,764 registered compositions; +57 in DMCA claims = 2,821",
+      "finding": "CONFIRMED as pleaded in the complaint."
+    },
+    {
+      "claim": "Up to $150,000/work if willful = $414.6M ceiling; +~$77.6M DMCA",
+      "finding": "CONFIRMED as amounts sought, NOT awarded."
+    },
+    {
+      "claim": "Rihanna is suing Anthropic",
+      "finding": "FALSE — she is not a party; named only via the Tainted Love sample example."
+    },
+    {
+      "claim": "Lyrics reached Claude training via scraping/Common Crawl/Books3/The Pile, credits stripped",
+      "finding": "ALLEGED — pleaded on information and belief; untested."
+    },
+    {
+      "claim": "Anthropic has answered or been found liable",
+      "finding": "NO — no answer/public response found as of 20 Dec 2026; no liability finding."
+    }
+  ],
+  "notConfirmed": "Everything about how lyrics allegedly reached Claude's training data, credits allegedly stripped, and Claude allegedly reproducing lyrics is pleaded allegation, much of it on information and belief. Discovery has not tested any of it.",
+  "bodySections": [
+    {
+      "heading": "What was filed, and what it alleges",
+      "paragraphs": [
+        "The publishers allege Anthropic built Claude in part on unlicensed copies of song lyrics — gathered, they say, through web scraping and large datasets such as Common Crawl, Books3 and The Pile — and that copyright management information, the credits identifying writers and owners, was removed along the way. They further allege Claude can reproduce or rewrite protected lyrics in its outputs. Every verb in that paragraph is alleged.",
+        "The arithmetic needs the same care. US copyright law allows statutory damages up to $150,000 per work for willful infringement. Multiply by 2,764 works and you get the $414.6 million headline. That is a statutory ceiling the plaintiffs ask the court to apply if they prove willful infringement of every work — not a valuation of the lyrics, not a settlement figure, and not money Anthropic has been ordered to pay. The additional ~$77.6 million combines two DMCA theories: circumventing technological controls (~$7.1 million) and removing copyright credit information (~$70.5 million)."
+      ]
+    },
+    {
+      "heading": "Both sides",
+      "paragraphs": [
+        "The publishers' case is that lyrics are not free raw material. Songwriters and publishers license lyrics for print, karaoke, sync and streaming display; an AI company that trains on them at scale without a licence, strips credits and then generates lyric-like output is, on their account, taking the commercial value of the catalogue while erasing its owners.",
+        "Anthropic's side in this case does not exist yet on the record. As of 20 December 2026 it had filed no answer and made no public response to this lawsuit that reporting found. The general defence in AI training cases — fair use, patterns not copies, transformative outputs — is the argument AI companies have made elsewhere, but it has not been made by Anthropic in this case, and we do not put it in the company's mouth."
+      ]
+    }
+  ],
+  "analysis": [
+    "Music is a hard test for AI training law because lyrics are short, registered, owned by identifiable publishers and already licensed in mature markets — the opposite of an anonymous web scrape. If training on lyrics without a licence is infringement, the licensing market extends to every AI developer; if it is fair use, publishers lose control of a catalogue they currently rent out line by line."
+  ],
+  "whyItMatters": "With 2,821 works and statutory damages, the case is sized to force a settlement conversation long before a jury prices a single song. The DMCA credit-removal claim adds a second front: even where training might be defended, stripping ownership information is a separate alleged wrong.",
+  "whatChangesVerdict": "Anthropic's first move after service — most likely a motion to dismiss or an answer — and discovery into Claude's actual training data will test the allegations. A settlement is also possible; none has been reported.",
+  "faqs": [
+    {
+      "q": "Why is Anthropic being sued for $414.6 million?",
+      "a": "Wise Music and five related publishers allege Claude was trained on lyrics from 2,764 registered compositions without a licence. They seek statutory damages of up to $150,000 per work if infringement is proven willful — 2,764 × $150,000 = $414.6 million — plus about $77.6 million in DMCA claims. That is a ceiling sought, not an amount awarded."
+    },
+    {
+      "q": "Is Rihanna suing Anthropic?",
+      "a": "No. Rihanna is not a party. The complaint names Tainted Love — written by Ed Cobb, made famous by Soft Cell and sampled in Rihanna's SOS — as an example composition."
+    },
+    {
+      "q": "Has Anthropic responded, or been found liable?",
+      "a": "No. As of 20 December 2026, Anthropic had not answered the complaint or publicly responded in reporting, and no court has found liability."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Copyright Now",
+      "title": "Wise Music v. Anthropic: Claude lyrics training copyright complaint over 2,764 works (N.D. Cal.)",
+      "url": "https://copyrightnow.com/news/wise-music-v-anthropic-claude-lyrics-training-outputs-1201-cmi-copyright-complaint-ndcal/",
+      "type": "court",
+      "supports": "Complaint Dkt. 1, 18 Dec 2026; exhibits, counts and $414.6M arithmetic",
+      "publishedAt": "2026-12-19",
+      "accessedAt": "2026-12-21"
+    },
+    {
+      "publisher": "PayAuthors",
+      "title": "Music publisher Wise Music sues Anthropic over 2,821 songs",
+      "url": "https://payauthors.com/news/2026-12-18-music-sales-wise-music-v-anthropic",
+      "type": "reporting",
+      "supports": "Alleged training route; DMCA claims; no Anthropic response seen",
+      "publishedAt": "2026-12-18",
+      "accessedAt": "2026-12-21"
+    },
+    {
+      "publisher": "AllHipHop",
+      "title": "Wise Music Sues Anthropic Over Lyrics, Cites Rihanna Sample",
+      "url": "https://allhiphop.com/news/wise-music-anthropic-lawsuit-rihanna-sos-tainted-love/",
+      "type": "reporting",
+      "supports": "$414.6M claim; Tainted Love/SOS example",
+      "publishedAt": "2026-12-20",
+      "accessedAt": "2026-12-21"
+    },
+    {
+      "publisher": "TML News",
+      "title": "Wise Music Seeks $414.6 Million From Anthropic Over Lyrics",
+      "url": "https://tml.news/stories/wise-music-seeks-414-million-anthropic-lyrics/",
+      "type": "reporting",
+      "supports": "Ceiling not award; $7.1M/$70.5M DMCA split; unanswered",
+      "publishedAt": "2026-12-20",
+      "accessedAt": "2026-12-21"
+    },
+    {
+      "publisher": "Digital Music News",
+      "title": "Wise Music Group Sues Suno & Anthropic for Over $1B",
+      "url": "https://www.digitalmusicnews.com/2026/12/20/wise-music-group-suno-anthropic-lawsuit/",
+      "type": "reporting",
+      "supports": "Filings shared with DMN; $492.2M Anthropic total across claims",
+      "publishedAt": "2026-12-21",
+      "accessedAt": "2026-12-21"
+    },
+    {
+      "publisher": "Mubert",
+      "title": "Wise Music Anthropic Lawsuit: What We Know (Dec 2026)",
+      "url": "https://mubert.com/blog/wise-music-anthropic-lawsuit-414-million-tainted-love",
+      "type": "reporting",
+      "supports": "Statutory-damages ceiling explained; answer not on docket",
+      "accessedAt": "2026-12-21"
+    },
+    {
+      "publisher": "FourWeekMBA",
+      "title": "Wise Music Seeks Up to $1.04 Billion From Anthropic and Suno",
+      "url": "https://fourweekmba.com/ai-wise-music-seeks-up-to-1-04-billion-from-anthropic-and-suno/",
+      "type": "reporting",
+      "supports": "Case numbers and per-claim amounts; allegations, no ruling",
+      "accessedAt": "2026-12-21"
+    }
+  ]
+},
 {
   "analysis": [
     "This is two disputes wearing one headline. The first is about data: photographs taken for immigration control were repurposed to test a commercial algorithm, and the department has not explained its legal power to do that. The second is about accuracy: a tool with a known multi-year error at exactly 16 to 18, and documented demographic skew, is being prepared for decisions that determine whether a child gets child protection. Either dispute alone would justify scrutiny; together they explain why campaigners chose a legal letter over a press release.",
@@ -2101,6 +2547,9 @@ export const articles: Article[] = [
 ];
 // Real credited photos (Wikimedia Commons / White House) + reel covers, Omar-approved 2026-12-19.
 const photoMap: Record<string, { cover: string; photos: ArticlePhoto[] }> = {
+  "hsbc-bans-ai-agents-41-million-accounts": { cover: "/assets/hsbc-ai-agents-cover.jpg", photos: [{ src: "/assets/photos/hsbc-ai-agents.jpg", alt: "HSBC Tower and One Canada Square at Canary Wharf, London", caption: "The HSBC Tower at Canary Wharf, London. HSBC has barred third-party AI agents from customer accounts.", credit: "Photo: Acabashi, CC BY-SA 4.0, via Wikimedia Commons" }] },
+  "eu-quality-jobs-act-ai-firing-ban-48-million": { cover: "/assets/eu-quality-jobs-cover.jpg", photos: [{ src: "/assets/photos/eu-quality-jobs.jpg", alt: "European Parliament building in Brussels", caption: "The European Parliament in Brussels, which must approve the Quality Jobs Act proposal before it can become law.", credit: "Photo: Steven Lek, CC BY-SA 4.0, via Wikimedia Commons" }] },
+  "wise-music-anthropic-414-million-lyrics-lawsuit": { cover: "/assets/wise-music-cover.jpg", photos: [{ src: "/assets/photos/wise-music.jpg", alt: "A judge's gavel in a courtroom", caption: "A courtroom gavel (illustrative photo). The Wise Music claims against Anthropic are allegations, not findings.", credit: "Photo: Joe Gratz, CC0, via Wikimedia Commons" }] },
   "uk-facial-age-ai-children-consent": { cover: "/assets/uk-facial-age-ai-cover.jpg", photos: [{ src: "/assets/photos/uk-facial-age-ai.jpg", alt: "The Home Office headquarters at 2 Marsham Street, London", caption: "The Home Office at 2 Marsham Street, London, whose facial age estimation tests are facing a legal challenge.", credit: "Photo: Steph Gray, CC BY-SA 2.0, via Wikimedia Commons" }] },
   "neel-nanda-quits-google-ai-chernobyl": { cover: "/assets/neel-nanda-quits-google-cover.jpg", photos: [{ src: "/assets/photos/neel-nanda-quits-google.jpg", alt: "Google sign at 6 Pancras Square, London, housing Google DeepMind", caption: "The Google building at 6 Pancras Square, London, which houses Google DeepMind, where Neel Nanda led the interpretability team.", credit: "Photo: Gciriani, CC BY-SA 4.0, via Wikimedia Commons" }] },
   "grok-wrongful-death-lawsuit-musk": { cover: "/assets/grok-wrongful-death-lawsuit-cover.jpg", photos: [{ src: "/assets/photos/grok-wrongful-death-lawsuit.jpg", alt: "Elon Musk portrait", caption: "Elon Musk, named personally as a defendant in the Grok wrongful-death complaint. The allegations are untested.", credit: "Photo: Duncan.Hull, CC BY-SA 4.0, via Wikimedia Commons" }] },
