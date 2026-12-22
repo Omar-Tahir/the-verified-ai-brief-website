@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import SearchClient from "@/components/search-client";
-export const metadata: Metadata = { title: "Search verdicts", description: "Search every Verified AI Brief verdict by person, company, claim or category.", alternates: { canonical: "/search" } };
+export const metadata: Metadata = { title: "Search verdicts", description: "Search every Verified AI Brief verdict by person, company, claim or category.", alternates: { canonical: "/search" }, robots: { index: false, follow: true } };
 export default function Search() {
   return <main id="main"><header className="bg-navy-900 text-white"><div className="mx-auto max-w-7xl px-5 py-16 lg:px-8">
     <p className="text-xs font-black tracking-[0.2em] text-gold-400 uppercase">Instant search</p>

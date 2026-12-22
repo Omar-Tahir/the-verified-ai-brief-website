@@ -14,6 +14,7 @@ const definitions: Record<string, string> = {
   regulation: "Laws, proposals and government decisions that set the rules for AI. A proposal is never reported as a law, and a speech is never reported as a statute.",
   jobs: "What AI is doing to work: pay, hiring, firing and workplace rules — checked against filings, proposals and employer documents, not vibes.",
   safety: "AI systems and the people they can harm — children, patients, workers and users — checked against regulator filings and company statements, with allegations labelled until a court or regulator settles them.",
+  money: "AI and money: banks, payments, salaries and markets — checked against regulator notices, filings and company statements, with allegations labelled.",
   cheating: "AI in exams, credentials and professional documents. We separate proven misconduct from suspicion, and totals from subsets.",
 };
 export default async function Category({ params }: { params: Promise<{ slug: string }> }) {
@@ -41,7 +42,7 @@ export default async function Category({ params }: { params: Promise<{ slug: str
           <li>✓ What is not confirmed, stated on every verdict</li>
           <li>✓ Corrections in public</li>
         </ul>
-        {list.length < 3 && <p className="mt-4 leading-relaxed text-slate-300">New section: the archive grows two verdicts a day. The methodology and subscribe block carry this page until it fills — no lone card in empty space.</p>}
+        {list.length < 3 && <p className="mt-4 leading-relaxed text-slate-300">New section: the archive grows three verdicts a day. The methodology and subscribe block carry this page until it fills — no lone card in empty space.</p>}
         {lead && <p className="mt-4 flex items-center gap-3"><Badge verdict={lead.verdict} /><Link href={`/articles/${lead.slug}`} className="font-bold text-white underline decoration-gold-400 decoration-2 underline-offset-4">Latest: {lead.title}</Link></p>}
       </aside>
     </div></header>

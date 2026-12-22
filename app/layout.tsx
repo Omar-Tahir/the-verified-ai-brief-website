@@ -28,12 +28,14 @@ export const metadata: Metadata = {
 const nav = [["Latest", "/"], ["Lawsuits", "/category/lawsuits"], ["Regulation", "/category/regulation"], ["Jobs", "/category/jobs"], ["Cheating", "/category/cheating"], ["How we verify", "/how-we-verify"], ["About", "/about"], ["Search", "/search"]] as const;
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
-  const org = { "@context": "https://schema.org", "@type": "NewsMediaOrganization", name: "The Verified AI Brief", url: siteUrl, logo: `${siteUrl}/assets/logo.png`, slogan: "AI news, verified before it's published.", description: "AI news verified against primary sources, with a published verdict and claim-by-claim checks for every story.", sameAs: [site.social.youtube, site.social.facebook, site.social.x, site.social.instagram, site.social.tiktok] };
+  const org = { "@context": "https://schema.org", "@type": "NewsMediaOrganization", "@id": `${siteUrl}/#organization`, name: "The Verified AI Brief", url: siteUrl, logo: { "@type": "ImageObject", url: `${siteUrl}/assets/logo.png`, width: 256, height: 256 }, slogan: "AI news, verified before it's published.", description: "AI news verified against primary sources, with a published verdict and claim-by-claim checks for every story.", email: "editor@theverifiedaibrief.com", contactPoint: { "@type": "ContactPoint", email: "editor@theverifiedaibrief.com", contactType: "editorial" }, sameAs: [site.social.youtube, site.social.facebook, site.social.x, site.social.instagram, site.social.tiktok] };
+  const website = { "@context": "https://schema.org", "@type": "WebSite", "@id": `${siteUrl}/#website`, name: "The Verified AI Brief", url: siteUrl, publisher: { "@id": `${siteUrl}/#organization` }, inLanguage: "en" };
   return (
     <html lang="en" className={`${archivo.variable} ${inter.variable} ${serif.variable}`}>
       <body>
         <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:bg-gold-400 focus:px-5 focus:py-3 focus:font-black focus:text-black">Skip to content</a>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(org) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(website) }} />
         <Ticker articles={articles.map((a) => ({ slug: a.slug, title: a.title, verdict: a.verdict }))} />
         <header className="sticky top-0 z-40 bg-navy-900 text-white shadow-[0_18px_50px_rgba(4,9,31,0.35)] backdrop-blur">
           <div className="mx-auto flex max-w-7xl items-center gap-2.5 px-4 py-3 sm:gap-4 sm:px-5 sm:py-4 lg:px-8">

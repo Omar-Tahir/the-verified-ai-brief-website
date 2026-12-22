@@ -12,6 +12,7 @@ const nextConfig: NextConfig = {
     {key:"Cross-Origin-Opener-Policy",value:"same-origin"}
   ]}]},
   async redirects(){return [
+    {source:"/articles/eu-algorithm-firing-draft",destination:"/articles/eu-quality-jobs-act-ai-firing-ban-48-million",permanent:true},
     {source:"/category/bans",destination:"/category/regulation",permanent:true},
     {source:"/about.html",destination:"/about",permanent:true},
     {source:"/contact.html",destination:"/contact",permanent:true},

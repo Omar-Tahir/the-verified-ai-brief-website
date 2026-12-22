@@ -1,13 +1,22 @@
-import { articles, publishedISO } from "@/lib/articles";
+import { articles, publishedISO, updatedISO } from "@/lib/articles";
 export const dynamic = "force-static";
 const base = "https://theverifiedaibrief.com";
+const line = (a: (typeof articles)[number]) => `- [${a.headline ?? a.title}](${base}/articles/${a.slug}): ${a.verdictLabel ?? a.verdict}. Published ${publishedISO(a).slice(0, 10)}. Updated ${updatedISO(a).slice(0, 10)}. ${a.description ?? a.lede}`;
 export function GET() {
   const lines = [
     "# The Verified AI Brief",
     "> AI news, verified before it's published. Every story carries a verdict — CONFIRMED or REPORTED-DEVELOPING — with claim-by-claim checks and primary sources first. Three verified stories daily.",
     "",
     "## Latest verdicts",
-    ...articles.map((a) => `- [${a.headline ?? a.title}](${base}/articles/${a.slug}): ${a.verdictLabel ?? a.verdict}. Published ${publishedISO(a).slice(0, 10)}. ${a.description ?? a.lede}`),
+    ...articles.slice(0, 10).map(line),
+    "",
+    "## Archive",
+    ...articles.slice(10).map(line),
+    "",
+    "## Feeds and sitemaps",
+    `- [RSS](${base}/rss.xml)`,
+    `- [Sitemap](${base}/sitemap.xml)`,
+    `- [News sitemap](${base}/news-sitemap.xml)`,
     "",
     "## About and standard",
     `- [About](${base}/about): Who we are and why verdicts.`,

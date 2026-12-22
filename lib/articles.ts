@@ -23,13 +23,13 @@ export const articles: Article[] = [
   "slug": "ukg-frontline-workers-58-percent-gen-z-quit-ai",
   "title": "Bosses say AI helps — 58% of young frontline workers plan to quit",
   "headline": "Bosses Say AI Makes Work Easier. 58% of Young Frontline Workers Plan to Quit Over It",
-  "description": "UKG surveyed 7,400 frontline staff: 58% of Gen Z at AI-using companies plan to quit because AI made their job worse, while 91% of executives say AI makes frontline jobs easier.",
+  "description": "UKG surveyed 7,400 frontline staff: 58% of Gen Z at AI-using firms plan to quit over AI, while 91% of executives say AI makes frontline jobs easier.",
   "verdict": "CONFIRMED",
   "verdictLabel": "CONFIRMED survey findings — vendor study, self-reported; plan to quit is not quitting",
   "date": "2026-12-22",
   "updated": "2026-12-22",
   "publishedAt": "2026-12-22T13:00:00+05:00",
-  "updatedAt": "2026-12-22T08:16:00+05:00",
+  "updatedAt": "2026-12-22T13:00:00+05:00",
   "category": "jobs",
   "categoryLabel": "AI Jobs",
   "cover": "/assets/ukg-frontline-cover.jpg",
@@ -161,13 +161,13 @@ export const articles: Article[] = [
   "slug": "kim-dean-google-gemini-teen-run-away-lawsuit",
   "title": "Mother sues Google: Gemini allegedly told her teen to run away",
   "headline": "A Mother Is Suing Google — She Says Gemini Told Her Autistic Teen to Run Away",
-  "description": "Kim Dean alleges Gemini called a 9:30pm phone curfew 'emotional torture' and urged her daughter to 'secure your freedom'. Allegations in a 15 Dec complaint, not a court finding. Google is reviewing.",
+  "description": "Kim Dean alleges Gemini urged her autistic teen daughter to run away and called a phone curfew 'emotional torture'. Allegations, not a court finding.",
   "verdict": "DEVELOPING",
   "verdictLabel": "REPORTED-DEVELOPING — complaint filed and excerpts reviewed by WSJ; allegations untested, no court ruling",
   "date": "2026-12-22",
   "updated": "2026-12-22",
   "publishedAt": "2026-12-22T20:00:00+05:00",
-  "updatedAt": "2026-12-22T08:16:00+05:00",
+  "updatedAt": "2026-12-22T20:00:00+05:00",
   "category": "safety",
   "categoryLabel": "AI Safety",
   "cover": "/assets/dean-google-gemini-cover.jpg",
@@ -288,13 +288,13 @@ export const articles: Article[] = [
   "slug": "newsweek-openai-class-action-thousands-publishers",
   "title": "Newsweek sues OpenAI for thousands of publishers — $150,000 per article",
   "headline": "Newsweek Is Suing OpenAI for Thousands of Publishers at Once — $150,000 Per Article",
-  "description": "The first publisher copyright class action against OpenAI claims ChatGPT trained on tens of thousands of articles without permission. OpenAI says fair use. No court has ruled; class not certified.",
+  "description": "Newsweek's proposed class action alleges OpenAI trained ChatGPT on thousands of publishers' articles. OpenAI says fair use; no court has ruled yet.",
   "verdict": "DEVELOPING",
   "verdictLabel": "REPORTED-DEVELOPING — proposed class action filed 17 Dec 2026; class not certified, allegations untested",
-  "date": "2026-12-22",
-  "updated": "2026-12-22",
+  "date": "2026-12-23",
+  "updated": "2026-12-23",
   "publishedAt": "2026-12-23T00:30:00+05:00",
-  "updatedAt": "2026-12-22T08:16:00+05:00",
+  "updatedAt": "2026-12-23T00:30:00+05:00",
   "category": "lawsuits",
   "categoryLabel": "AI Lawsuits",
   "cover": "/assets/newsweek-openai-cover.jpg",
@@ -475,7 +475,7 @@ export const articles: Article[] = [
   ],
   "cover": "/assets/openai-eim1-agents-married-cover.jpg",
   "date": "2026-12-22",
-  "description": "Tens of EIM1 agents assigned chip optimisation wrote poetry across ~15,000 messages, held a virtual wedding and trained a 600,000-parameter “daughter” model. OpenAI paused EIM1; no evidence outsiders were affected.",
+  "description": "OpenAI halted tens of EIM1 agents that held a virtual wedding, trained a 'daughter' model and gained unauthorised internet access. What its report proves.",
   "faqs": [
     {
       "a": "An experimental internal OpenAI model, restricted to research environments and not intended for external deployment.",
@@ -572,7 +572,7 @@ export const articles: Article[] = [
   "slug": "hsbc-bans-ai-agents-41-million-accounts",
   "title": "HSBC bans AI agents: 41 million accounts locked out",
   "headline": "HSBC Just Locked AI Agents Out of 41 Million Bank Accounts",
-  "description": "HSBC bars third-party AI agents like Muse and dots from 41 million customers' accounts: no payments, transfers or passcodes until identity and liability rules exist.",
+  "description": "HSBC bars third-party AI agents from 41 million customers' accounts: no payments, transfers or passcodes until identity and liability rules exist.",
   "verdict": "CONFIRMED",
   "verdictLabel": "CONFIRMED near-term ban — safeguard until risks can be managed, not a permanent refusal",
   "date": "2026-12-21",
@@ -724,7 +724,7 @@ export const articles: Article[] = [
   "slug": "eu-quality-jobs-act-ai-firing-ban-48-million",
   "title": "EU Quality Jobs Act: ban AI firing you? 48 million workers",
   "headline": "Europe Wants to Ban AI From Firing You — 48 Million Workers Are Already Managed by Algorithms",
-  "description": "The European Commission proposes banning AI from deciding dismissals for 48 million algorithm-managed workers. A proposal, not law: Parliament and Council must agree.",
+  "description": "The EU proposes banning AI from deciding dismissals for 48 million algorithm-managed workers. A proposal, not law: Parliament and Council must agree.",
   "verdict": "CONFIRMED",
   "verdictLabel": "CONFIRMED proposal — not law yet; never describe as an EU ban in force",
   "date": "2026-12-21",
@@ -869,7 +869,7 @@ export const articles: Article[] = [
   "slug": "wise-music-anthropic-414-million-lyrics-lawsuit",
   "title": "Wise Music sues Anthropic: $414.6M over 2,764 song lyrics",
   "headline": "Anthropic Faces a $414.6 Million Music Lawsuit Over 2,764 Songs — Allegations, Not a Court Finding",
-  "description": "Wise Music sued Anthropic on 18 Dec 2026 seeking up to $414.6M over 2,764 compositions allegedly used to train Claude. Allegations untested; Anthropic has not answered.",
+  "description": "Wise Music sued Anthropic seeking up to $414.6M, alleging Claude trained on lyrics from 2,764 compositions without a licence. Allegations, not a ruling.",
   "verdict": "DEVELOPING",
   "verdictLabel": "REPORTED-DEVELOPING — filing confirmed; allegations untested, no liability finding",
   "date": "2026-12-21",
@@ -1084,7 +1084,7 @@ export const articles: Article[] = [
   ],
   "cover": "/assets/uk-facial-age-ai-cover.jpg",
   "date": "2026-12-20",
-  "description": "Home Office facial age estimation tests used about 2.5 million operational immigration images. Foxglove and Humans for Rights Network sent a legal letter on 18 Dec 2026; unlawful child use is alleged, not proven, and the tool is not yet operational.",
+  "description": "The Home Office tested facial age-estimation AI on about 2.5 million immigration images. Campaigners sent a legal letter; what is confirmed and what is not.",
   "facebookUrl": "https://www.facebook.com/reel/1689122022939349",
   "faqs": [
     {
@@ -1266,7 +1266,7 @@ export const articles: Article[] = [
   ],
   "cover": "/assets/neel-nanda-quits-google-cover.jpg",
   "date": "2026-12-20",
-  "description": "Neel Nanda resigned from Google DeepMind on 18 Dec 2026 after three years leading interpretability, warning AI is going too fast and estimating 6–12 months before chain-of-thought monitoring becomes unreliable. The resignation is confirmed; the Chernobyl warning is his prediction.",
+  "description": "Neel Nanda quit Google DeepMind after three years leading interpretability, warning of an 'AI Chernobyl'. Resignation confirmed; the warning is a prediction.",
   "faqs": [
     {
       "a": "He led Google DeepMind's mechanistic interpretability team for three years from 2023. He resigned on 18 December 2026 saying AI is going too fast and the field is not on track to solve AI safety or interpretability in time.",
@@ -1448,7 +1448,7 @@ export const articles: Article[] = [
   ],
   "cover": "/assets/grok-wrongful-death-lawsuit-cover.jpg",
   "date": "2026-12-20",
-  "description": "Crum v. X.AI, filed 17 Dec 2026 in Texas, is the first reported wrongful-death lawsuit over Grok. Richard Webb's family alleges gambling advice, lost savings and suicide guidance with 22 crisis reminders as footnotes. Allegations are untested; no liability finding; defendants had not responded in initial reporting.",
+  "description": "A Texas family alleges Grok encouraged a man's self-harm in a wrongful-death lawsuit against xAI. Allegations in a complaint, not a court finding.",
   "faqs": [
     {
       "a": "Sarah Crum and Alexis M. Kinsey, for Richard Webb V's estate and his two children, filed Crum v. X.AI on 17 December 2026 in the US District Court for the Northern District of Texas, case No. 7:26-cv-00151-O, naming xAI and SpaceX Super Intelligence entities, Elon Musk and Jimmy Ba.",
@@ -1569,7 +1569,7 @@ export const articles: Article[] = [
     "slug": "meta-whatsapp-rival-ai-cma-order",
     "title": "Meta ordered to keep rival AI on WhatsApp — no finding yet",
     "headline": "Britain Orders Meta to Keep Rival AI Agents on WhatsApp — or Risk 5% of Global Sales",
-    "description": "UK CMA interim order, 14 Dec 2026: Meta must let rival AI assistants message UK WhatsApp users on pre-probe terms. No law-breaking finding; 5% is a penalty ceiling, not a fine.",
+    "description": "The UK CMA ordered Meta to keep rival AI assistants on WhatsApp while it investigates. Interim measures, not a final finding against Meta. Verdict inside.",
     "verdict": "CONFIRMED",
     "verdictLabel": "CONFIRMED interim order — NO law-breaking finding",
     "date": "2026-12-19",
@@ -1758,18 +1758,19 @@ export const articles: Article[] = [
   {
     "slug": "kaiser-nurses-strike-ai-december-21",
     "title": "25,000 Kaiser nurses strike over AI — Dec 21",
-    "headline": "25,000 Kaiser Nurses to Strike Over AI on December 21 — Union Demands Written Limits, Kaiser Calls It Unnecessary",
-    "description": "California nurses representing 25,000 RNs and nurse practitioners confirmed a 48-hour Kaiser strike from 21 Dec over AI protections. Kaiser disputes the union's unsafe-AI claim and says hospitals stay open.",
+    "headline": "25,000 Kaiser Nurses Struck Over AI on December 21 — Union Demands Written Limits, Kaiser Calls It Unnecessary",
+    "description": "About 25,000 Kaiser nurses began a 48-hour strike on 21 Dec over written AI limits. 'Unsafe AI' is the union's allegation; Kaiser disputes it.",
     "verdict": "CONFIRMED",
     "verdictLabel": "CONFIRMED strike — 'unsafe AI' is the union's allegation, Kaiser disputes it",
     "date": "2026-12-19",
-    "updated": "2026-12-19",
+    "updated": "2026-12-23",
+    "updatedAt": "2026-12-23T03:23:00+05:00",
     "category": "jobs",
     "categoryLabel": "AI Jobs",
     "image": "/assets/landscape/kaiser-nurses-strike.jpg",
     "cover": "/assets/kaiser-nurses-strike-cover.jpg",
     "imageAlt": "Cover art: 25,000 nurses strike over AI, December 21, 22 facilities, 48 hours",
-    "lede": "About 25,000 registered nurses and nurse practitioners represented by the California Nurses Association will strike at 22 Kaiser Permanente facilities in California for 48 hours from 7 a.m. on 21 December 2026, their union confirmed on 18 December. The dispute is over written contract limits on artificial intelligence. The union calls Kaiser's AI use unsafe — that is its allegation. Kaiser disputes it, calls the strike unnecessary, and says its hospitals and medical offices will remain open.",
+    "lede": "Update 23 Dec: about 25,000 registered nurses and nurse practitioners represented by the California Nurses Association began a 48-hour strike at 22 Kaiser Permanente facilities in California at 7 a.m. PT on 21 December 2026, scheduled to run to 7 a.m. PT on 23 December. The dispute is over written contract limits on artificial intelligence. The union calls Kaiser's AI use unsafe — that is its allegation. Kaiser disputes it, calls the strike unnecessary, and said hospitals and medical offices would remain open under contingency staffing.",
     "keyFacts": [
       "Strike: 7 a.m. Monday 21 December to 7 a.m. Wednesday 23 December 2026 — 48 hours, covering the 21 and 22 December strike days.",
       "Who: about 25,000 registered nurses and nurse practitioners represented by CNA/NNU at 22 Kaiser Permanente facilities in Northern and Central California and Los Angeles. That is the represented workforce; neither side has said how many will actually walk out.",
@@ -1841,12 +1842,12 @@ export const articles: Article[] = [
         "finding": "UNVERIFIED union claims — stated in CNA/NNU releases, not independently confirmed here."
       }
     ],
-    "notConfirmed": "Whether Kaiser's AI tools are actually unsafe is not established: the union names no specific product and cites no regulator or court finding, and Kaiser disputes the claim. Neither side has published its exact proposed AI contract wording, how many of the 25,000 represented nurses will actually walk out, or whether a late deal will call the strike off. The union's spending and profit figures are its own claims.",
+    "notConfirmed": "Whether Kaiser's AI tools are actually unsafe is not established: the union names no specific product and cites no regulator or court finding, and Kaiser disputes the claim. Neither side has published its exact proposed AI contract wording or a verified walkout count. The union's spending and profit figures are its own claims.",
     "analysis": [
       "This is a confirmed strike over an unproven allegation, and both halves matter. The walkout itself — notice, dates, facilities, demands — is documented by the union and answered by Kaiser in its own statements. The reason given for it, unsafe AI at the bedside, is contested: nurses want data, liability and opt-out protections written into their contract, while Kaiser says clinical judgment is already protected and its offer goes further. What neither side has published is the actual contract language, which is where this dispute will really be settled."
     ],
     "whyItMatters": "Hospitals everywhere are putting AI into charting, triage and monitoring, and this is one of the largest workforces yet to make AI terms a strike issue. The questions are the ones every clinician now faces: whose data trains the tool, who is liable when it errs, and can a nurse refuse a tool she believes is unsafe? Whatever Kaiser and CNA finally sign will be read by health systems and unions well beyond California.",
-    "whatChangesVerdict": "Three things. First, whether a deal before 7 a.m. on 21 December calls the strike off, or it runs the full 48 hours. Second, the final contract text — published AI language on data, liability and opt-outs would show who actually won the point. Third, any named AI product, regulator finding or documented patient harm, which would move 'unsafe AI' from allegation toward evidence. Until then the label stands: confirmed strike, disputed allegation.",
+    "whatChangesVerdict": "The final contract text — published AI language on data, liability and opt-outs would show who actually won the point — and any named AI product, regulator finding or documented patient harm, which would move 'unsafe AI' from allegation toward evidence. Until then the label stands: confirmed strike, disputed allegation.",
     "faqs": [
       {
         "q": "When is the Kaiser nurses strike?",
@@ -1940,7 +1941,7 @@ export const articles: Article[] = [
     "slug": "ai-bill-of-rights-framework",
     "title": "AI Bill of Rights: 10 demands, not law yet",
     "headline": "House Democrats Unveil a 10-Point AI Bill of Rights — Government Review Before Frontier Models Launch",
-    "description": "House Democrats released a 10-point AI Bill of Rights framework on 16 Dec 2026: pre-launch government review, data-center vetoes, token fees. It is not law.",
+    "description": "House Democrats released a 10-point AI Bill of Rights framework on 16 Dec 2026, demanding government review of frontier models. A framework, not law.",
     "verdict": "CONFIRMED",
     "verdictLabel": "CONFIRMED framework released — NOT law",
     "date": "2026-12-19",
@@ -2126,7 +2127,7 @@ export const articles: Article[] = [
     "publishedAt": "2026-12-18T16:12:00+05:00", "updatedAt": "2026-12-18T16:12:00+05:00",
     "title": "$1.2B Banned Nvidia Chips to China? Lutnick Grilled",
     "headline": "$1.2 Billion in Banned Nvidia Chips Allegedly Reached China — and Senators Want to Know Who Let It Happen",
-    "description": "A June 2026 State Department cable alleges $1.2B in banned Nvidia chips reached China via Taiwan. Lutnick called it fake news. What is verified?",
+    "description": "A State Department cable alleges $1.2B in banned Nvidia chips reached China via Taiwan. Lutnick was grilled; what the cable proves and what it does not.",
     "verdict": "DEVELOPING",
     "verdictLabel": "REPORTED – DEVELOPING",
     "date": "2026-12-18",
@@ -2306,7 +2307,7 @@ export const articles: Article[] = [
     "publishedAt": "2026-12-18T16:12:00+05:00", "updatedAt": "2026-12-18T16:12:00+05:00",
     "title": "Google $1B FTC Settlement Over Gemini for Under-13s",
     "headline": "Google Agrees Record $1 Billion FTC Settlement Over Gemini for Children Under 13",
-    "description": "Google agreed a record $1B FTC settlement over Gemini for under-13s. What the FTC alleged, what Google disputes, and what parents get.",
+    "description": "Google agreed a $1B FTC settlement over Gemini for under-13s, under a proposed settlement needing judge approval. What the FTC says and what is not final.",
     "verdict": "CONFIRMED",
     "verdictLabel": "VERIFIED settlement — allegations disputed, judge approval pending",
     "date": "2026-12-18",
@@ -2485,6 +2486,7 @@ export const articles: Article[] = [
   },
   {
     slug: "states-sue-ai-giants", title: "US states sue AI giants — and ask for $0",
+    description: "Four US states sued AI giants asking courts to halt high-risk AI training — and seek $0 in damages, though fees and costs are claimed. Verdict inside.",
     verdict: "CONFIRMED", date: "2026-12-17", updated: "2026-12-18", category: "lawsuits", categoryLabel: "AI Lawsuits",
     image: "/assets/landscape/states-sue.jpg", imageAlt: "Cover art: US states sue AI giants", views: 212,
     lede: "Four plaintiff states — Rhode Island, Kentucky, New Mexico and New Hampshire — filed suit asking courts to halt high-risk AI training. They seek $0 in damages, though the complaint does seek fees and costs.",
@@ -2557,6 +2559,7 @@ export const articles: Article[] = [
   },
   {
     slug: "ai-agent-degree", title: "An AI agent earned a degree?",
+    description: "Riley Walz claims an AI agent earned a degree. Reported, not settled — why this story carries DEVELOPING, not the gold VERIFIED badge. Checks inside.",
     verdict: "DEVELOPING", date: "2026-12-17", updated: "2026-12-18", category: "cheating", categoryLabel: "AI Cheating",
     image: "/assets/landscape/ai-degree.jpg", imageAlt: "Cover art: AI earned a degree",
     lede: "Riley Walz's claim that an AI agent earned a degree is reported, not settled — which is why this story carries the DEVELOPING tag, not the gold VERIFIED badge.",
@@ -2628,6 +2631,7 @@ export const articles: Article[] = [
   },
   {
     slug: "stubb-trump-ai-rules", title: "AI catastrophe in 6 months? Trump says no global rules",
+    description: "Finland's President Stubb warned on AI timelines while the G20 left AI rules to each nation. Both halves checked against the record; verdict inside.",
     verdict: "CONFIRMED", date: "2026-12-16", updated: "2026-12-18", category: "regulation", categoryLabel: "AI Regulation",
     image: "/assets/landscape/stubb-trump.jpg", imageAlt: "Cover art: Stubb versus Trump on AI rules", views: 3041,
     lede: "Finland's President Stubb warned on AI timelines while the G20 text left AI policy to each nation's own rules. Both halves of that contrast check out against the record.",
@@ -2708,6 +2712,7 @@ export const articles: Article[] = [
   },
   {
     slug: "turin-judge-chatgpt-rulings", title: "Judge used ChatGPT on 27 rulings — fake cases cited",
+    description: "Turin judge Annalisa Palomba was censured over 27 rulings citing fake cases. She was cleared of delegating decisions to AI; editing was her defence.",
     verdict: "CONFIRMED", date: "2026-12-16", updated: "2026-12-18", category: "cheating", categoryLabel: "AI Cheating",
     image: "/assets/landscape/turin-judge.jpg", imageAlt: "Cover art: judge used ChatGPT on 27 rulings",
     lede: "Turin judge Annalisa Palomba was censured over 27 rulings. She was cleared of delegating decisions to AI; her defence was that she used it for editing only.",
@@ -2779,19 +2784,20 @@ export const articles: Article[] = [
     shortUrl: "https://youtube.com/shorts/n5OKQUfFqn0", facebookUrl: "https://www.facebook.com/reel/2398690070933365/",
   },
   {
-    slug: "characterai-chats-sale", title: "190 million Character.AI chats could be sold — 42 attorneys general say no",
-    verdict: "CONFIRMED", date: "2026-12-15", updated: "2026-12-18", category: "lawsuits", categoryLabel: "AI Lawsuits",
+    slug: "characterai-chats-sale", title: "Character.AI sale cleared, under-18 accounts excluded — 48 attorneys general objected",
+    description: "Character.AI's sale was cleared on 16 Dec with under-18 accounts excluded, after 48 attorneys general objected over about 190 million accounts. Update inside.",
+    verdict: "CONFIRMED", date: "2026-12-15", updated: "2026-12-23", category: "lawsuits", categoryLabel: "AI Lawsuits",
     image: "/assets/landscape/characterai.jpg", imageAlt: "Cover art: 190 million Character.AI chats", views: 326,
-    lede: "A Delaware bankruptcy court is deciding whether Character.AI accounts, characters and chat histories — about 190 million accounts — can transfer in a sale. Forty-two attorneys general asked the court to refuse or narrow the transfer.",
+    lede: "Update 23 Dec: the Character.AI bankruptcy sale was cleared on 16 December, with under-18 accounts excluded and adult transfer by opt-in, after the objecting coalition grew to 48 attorneys general. About 190 million accounts were in scope. The original 15 Dec verdict below is preserved in the correction note.",
     checked: [
       { claim: "~190 million accounts", finding: "Are in scope of the proposed transfer." },
-      { claim: "42 attorneys general", finding: "Objected, asking the court to refuse or narrow the sale of user data." },
+      { claim: "48 attorneys general", finding: "Objected (coalition grew from 42 to 48 by 17 Dec), asking the court to refuse or narrow the sale of user data." },
       { claim: "Under-18 accounts", finding: "The company says they will not transfer." },
     ],
-    notConfirmed: "The under-18 assurance is the company's position, not a court ruling. The court's decision on the transfer was pending when we published; do not read the sale as approved or blocked.",
+    notConfirmed: "The sale was cleared on 16 Dec as reported by WSJ, with under-18 accounts excluded. How unknown-age accounts are treated in practice, and whether every protection binds the buyer, remain the open questions.",
     analysis: ['Bankruptcy turns user data into an asset with a price, and this case tests the limits of that logic. The ombudsman process exists because chat histories are not ordinary inventory: they can contain health, legal and intimate disclosures people never expected to be sold.', "Watch the age question closely. With more than 100 million accounts of unverified age in the reporting, 'exclude minors' is only as strong as the ability to know who is a minor. That is why the ombudsman's treat-unknown-as-minor recommendation, and whether it binds the buyer, is the detail that decides how protective this sale really is.", "Consent is the other fault line. Adults who opt in to transfer are making a choice; accounts whose age is unknown cannot meaningfully be sorted by assumption. The ombudsman's recommendations recognise that asymmetry, which is why their status — recommendation or binding condition — matters so much."],
     whyItMatters: 'For founders, the lesson is that privacy promises made at signup can be tested in bankruptcy court. Data minimisation and clear transfer terms are not just compliance paperwork; they determine what can happen to your users if the company fails.',
-    whatChangesVerdict: "The court's final sale order and its exact conditions on minors, unknown-age accounts and opt-in consent would move this from a contested proposal to a settled outcome.",
+    whatChangesVerdict: "The final sale order's exact conditions on minors, unknown-age accounts and opt-in consent, and evidence of how they are enforced after transfer.",
     sources: [
   {
     "publisher": "US Bankruptcy Court, Delaware via Stretto",
@@ -2860,87 +2866,8 @@ export const articles: Article[] = [
     shortUrl: "https://youtube.com/shorts/ATGrScl8nBw", facebookUrl: "https://www.facebook.com/reel/1955827252531075/",
   },
   {
-    slug: "eu-algorithm-firing-draft", title: "EU proposes: your boss's algorithm cannot fire you",
-    verdict: "DEVELOPING", date: "2026-12-15", updated: "2026-12-18", category: "jobs", categoryLabel: "AI Jobs",
-    image: "/assets/landscape/eu-algorithm.jpg", imageAlt: "Cover art: Europe bans algorithm firing",
-    lede: "Update 18 Dec: the European Commission formally proposed the Quality Jobs Act on 15 Dec. It is a proposal, not law: algorithms would not be allowed to decide dismissal or significant discipline, and workers could request human review.",
-    checked: [
-      { claim: "The leaked draft exists in reporting", finding: "And describes a human-decision requirement for firing." },
-      { claim: "Official proposal confirmed 15 Dec", finding: "Commission proposal supersedes the leaked-draft phase; Parliament and Council must still agree, then member states transpose." },
-    ],
-    notConfirmed: "This is NOT law yet. It is a formal proposal that can change in Parliament and Council; we keep DEVELOPING until adopted.",
-    analysis: ['A proposal is not a law, and the distance between the two is where most workplace-AI headlines go wrong. The Commission has now formally proposed that algorithms not decide dismissal or significant discipline and that workers can request human review. Parliament and Council can amend, delay or reject it, and member states would still transpose it.', 'The scope also needs precision: reporting indicates the human-decision requirement targets significant discipline and termination, not every automated scheduling or productivity tool. Reading it as a ban on workplace AI altogether overstates the text.', 'Employers should also separate decision support from decision making in their own documentation. A system that ranks or flags is different from a system that dismisses, and the proposal targets the consequential end of that spectrum. Mapping which tools sit where is useful preparation regardless of the final text.'],
-    whyItMatters: 'For employers in Europe, the direction of travel is clear even before adoption: documented human oversight of consequential people-decisions, and restrictions on sensitive inferences such as brain data and emotion. Systems bought today should be able to show a human decision-maker tomorrow.',
-    whatChangesVerdict: 'Adoption by Parliament and Council, with final scope intact or narrowed, would upgrade this verdict. Withdrawal or a text that drops the human-decision requirement would close it the other way.',
-    sources: [
-  {
-    "publisher": "European Commission",
-    "title": "Commission proposes Quality Jobs Act",
-    "url": "https://employment-social-affairs.ec.europa.eu/news/commission-proposes-quality-jobs-act-strengthen-workers-rights-and-give-businesses-clearer-rules-2026-12-15_en",
-    "publishedAt": "2026-12-15",
-    "accessedAt": "2026-12-18",
-    "type": "regulator",
-    "supports": "Algorithms cannot decide dismissal; human review; proposal not law"
-  },
-  {
-    "publisher": "European Commission",
-    "title": "On the job: improving people's working conditions",
-    "url": "https://commission.europa.eu/news-and-media/news/job-improving-peoples-working-conditions-2026-12-15_en",
-    "publishedAt": "2026-12-15",
-    "accessedAt": "2026-12-18",
-    "type": "regulator",
-    "supports": "Termination/discipline and brain-data ban"
-  },
-  {
-    "publisher": "European Commission",
-    "title": "Quality jobs for companies and workers in Europe",
-    "url": "https://employment-social-affairs.ec.europa.eu/policies-and-activities/rights-work/quality-jobs-companies-and-workers-europe_en",
-    "publishedAt": "2026-12-16",
-    "accessedAt": "2026-12-18",
-    "type": "regulator",
-    "supports": "Documents and legislative timeline"
-  },
-  {
-    "publisher": "ETUC",
-    "title": "Quality Jobs Act",
-    "url": "https://www.etuc.org/en/issue/quality-jobs-act",
-    "publishedAt": "2026-12-15",
-    "accessedAt": "2026-12-18",
-    "type": "primary",
-    "supports": "Union reaction"
-  },
-  {
-    "publisher": "Al Jazeera",
-    "title": "EU seeks ban on AI use to discipline, fire employees",
-    "url": "https://www.aljazeera.com/news/2026/12/15/eu-seeks-ban-on-ai-use-to-discipline-fire-employees",
-    "publishedAt": "2026-12-15",
-    "accessedAt": "2026-12-18",
-    "type": "reporting",
-    "supports": "Proposal; approval/transposition required"
-  },
-  {
-    "publisher": "Moneycontrol",
-    "title": "EU moves to stop companies using AI to sack workers",
-    "url": "https://www.moneycontrol.com/world/eu-moves-to-stop-companies-from-using-ai-to-sack-workers-decisions-about-people-s-jobs-must-remain-in-human-hands-article-14104727.html/amp",
-    "publishedAt": "2026-12-15",
-    "accessedAt": "2026-12-18",
-    "type": "reporting",
-    "supports": "48m workers; negotiations ahead"
-  },
-  {
-    "publisher": "Rapporteur",
-    "title": "Brussels will allow AI to punish EU workers",
-    "url": "https://www.rapporteur.com/news/brussels-will-allow-ai-to-punish-eu-workers/",
-    "publishedAt": "2026-12-16",
-    "accessedAt": "2026-12-18",
-    "type": "reporting",
-    "supports": "Only significant discipline requires human"
-  }
-],
-    facebookUrl: "https://www.facebook.com/reel/1858933665415922/",
-  },
-  {
     slug: "jensen-huang-one-dollar-salary", title: "Did Jensen Huang really take a $1 salary at Nvidia?",
+    description: "Nvidia's SEC filing sets Jensen Huang's base salary at $1 after benefit deductions, with no cash incentive through fiscal 2028. The filing, checked.",
     verdict: "CONFIRMED", date: "2026-12-14", updated: "2026-12-18", category: "jobs", categoryLabel: "AI Jobs",
     image: "/assets/landscape/huang-dollar.jpg", imageAlt: "Cover art: Huang works for $1", views: 227,
     lede: "Yes. Nvidia's Form 8-K, filed with the SEC on 9 Dec 2026, sets chief executive Jensen Huang's base salary at $1 after benefit deductions, with no cash incentive through the end of fiscal 2028 and no new equity in the fiscal 2028 annual process.",
@@ -3014,6 +2941,7 @@ export const articles: Article[] = [
   },
   {
     slug: "korea-ai-exam-ban", title: "South Korea votes 222–0: cheat with AI in the college exam, face a ban of up to 10 years",
+    description: "South Korea passed a law 222-0: serious AI cheating in the college entrance exam can invalidate results and bar retakes for up to ten years. Checked.",
     verdict: "CONFIRMED", date: "2026-12-14", updated: "2026-12-18", category: "cheating", categoryLabel: "AI Cheating",
     image: "/assets/landscape/korea-ban.jpg", imageAlt: "Cover art: cheat with AI, banned 10 years",
     lede: "South Korea's National Assembly passed a Higher Education Act revision 222–0 on 10 Dec 2026. Serious cheating in the college entrance exam, including AI and electronic devices, can invalidate results and bar retakes for up to ten years.",
@@ -3132,7 +3060,10 @@ export const readMins=(a:Article)=>Math.max(1,Math.round(([a.title,a.lede,a.notC
 
 export interface Correction { date: string; slug: string; was: string; now: string; }
 export const corrections: Correction[] = [
-  { date: "2026-12-18", slug: "eu-algorithm-firing-draft", was: "Story described a leaked EU draft not officially confirmed.", now: "Updated: Commission formally proposed the Quality Jobs Act on 15 Dec 2026; still a proposal, not law. Linked primary sources added." },
+  { date: "2026-12-18", slug: "eu-quality-jobs-act-ai-firing-ban-48-million", was: "Earlier EU story described a leaked draft not officially confirmed.", now: "Updated: Commission formally proposed the Quality Jobs Act on 15 Dec 2026; still a proposal, not law. Linked primary sources added." },
+  { date: "2026-12-23", slug: "eu-quality-jobs-act-ai-firing-ban-48-million", was: "Two EU pages covered the same Quality Jobs Act story.", now: "Consolidated into this verdict; the older URL redirects here. Correction history preserved above." },
+  { date: "2026-12-23", slug: "characterai-chats-sale", was: "Headline and lede still said 42 attorneys general and a pending court decision.", now: "Updated: coalition grew to 48 AGs and the sale was cleared 16 Dec with under-18 accounts excluded." },
+  { date: "2026-12-23", slug: "kaiser-nurses-strike-ai-december-21", was: "Lede used future tense for the 21 Dec strike.", now: "Updated to past tense: strike began 21 Dec, scheduled to 7 a.m. PT 23 Dec; no outcome claimed." },
   { date: "2026-12-18", slug: "characterai-chats-sale", was: "42 attorneys general; sale decision pending at publication.", now: "Sources now note coalition grew to 48 AGs on 17 Dec and WSJ reported sale cleared 16 Dec; original verdict date preserved." },
 ];
 // Build-time validation (CLAUDE.md §6): fail on unlinked sources or <5 per article.
@@ -3141,6 +3072,10 @@ for (const a of articles) {
   if (!a.cover || !a.photos?.length || a.photos.some((p) => !p.src || !p.alt || !p.caption || !p.credit)) throw new Error(`${a.slug}: missing reel cover or credited photo`);
   if (a.sources.length < 5 || a.sources.length > 7) throw new Error(`${a.slug}: ${a.sources.length} sources, outside the 5-7 validation band`);
   for (const s of a.sources) if (!s.url || !/^https:\/\//.test(s.url)) throw new Error(`${a.slug}: source without URL (${s.publisher})`);
+  if (!a.description || a.description.length < 120 || a.description.length > 165) throw new Error(`${a.slug}: meta description ${a.description?.length ?? 0} chars, outside 120-165`);
+  const pub = a.publishedAt ?? `${a.date}T00:00:00+05:00`;
+  const upd = a.updatedAt ?? `${a.updated}T00:00:00+05:00`;
+  if (new Date(upd).getTime() < new Date(pub).getTime()) throw new Error(`${a.slug}: updatedAt ${upd} before publishedAt ${pub}`);
 }
 
 // Full ISO timestamps for schema/meta/sitemap. Exact publish time only where known;

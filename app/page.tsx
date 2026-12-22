@@ -4,8 +4,8 @@ import { articles, categories } from "@/lib/articles";
 import { ArticleCard, Badge, MostWatched, NewsletterForm, SubscribeBlock } from "@/components/ui";
 
 export default function Home() {
-  const top = articles.find((a) => a.slug === "stubb-trump-ai-rules")!;
-  const rest = articles.filter((a) => a.slug !== top.slug);
+  const top = articles[0];
+  const rest = articles.slice(1, 12);
   return (
     <main id="main">
       <section className="border-b border-slate-200 bg-[linear-gradient(180deg,#ffffff,#f2f4fa)]">
@@ -49,7 +49,7 @@ export default function Home() {
           <Link href="/search" className="min-h-11 content-center rounded-full bg-navy-900 px-5 py-2.5 font-black text-white">⌕ Search verdicts</Link>
         </nav>
         <div className="mt-10 grid gap-7 md:grid-cols-2 xl:grid-cols-3">
-          {rest.map((a, i) => <ArticleCard key={a.slug} article={a} priority={i < 3} />)}
+          {rest.map((a) => <ArticleCard key={a.slug} article={a} />)}
           <section className="flex flex-col justify-center rounded-3xl bg-navy-900 p-8 text-white shadow-2xl">
             <p className="text-xs font-black tracking-[0.2em] text-gold-400 uppercase">Corrections promise</p>
             <h2 className="font-display mt-3 text-3xl font-black">Spot an error? We fix it in public.</h2>
@@ -64,6 +64,7 @@ export default function Home() {
             <Link href="/sample" className="mt-6 font-black text-navy-800 hover:text-gold-500">Read the sample →</Link>
           </section>
         </div>
+        <p className="mt-10 text-center"><Link href="/search" className="font-black text-navy-800 underline decoration-gold-400 decoration-2 underline-offset-4">Browse the full archive of {articles.length} verdicts →</Link></p>
       </section>
 
       <section className="mx-auto max-w-7xl px-5 pb-16 lg:px-8"><MostWatched /></section>

@@ -24,9 +24,10 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
   const schema = { "@context": "https://schema.org", "@type": "NewsArticle", headline: a.headline ?? a.title, description: a.description ?? a.lede,
     datePublished: publishedISO(a), dateModified: updatedISO(a), image: [`https://theverifiedaibrief.com${a.image}`],
     articleSection: a.categoryLabel, isAccessibleForFree: true,
-    author: [{ "@type": "Person", name: "Omar", jobTitle: "Founder", url: "https://theverifiedaibrief.com/masthead" },
-             { "@type": "Person", name: "Elias Grant (Nexus)", jobTitle: "AI Verification Editor", url: "https://theverifiedaibrief.com/masthead" }],
-    publisher: { "@type": "NewsMediaOrganization", name: "The Verified AI Brief", logo: { "@type": "ImageObject", url: "https://theverifiedaibrief.com/assets/logo.png" } },
+    author: [{ "@type": "Person", "@id": "https://theverifiedaibrief.com/masthead#omar", name: "Omar", jobTitle: "Founder", url: "https://theverifiedaibrief.com/masthead" },
+             { "@type": "Person", "@id": "https://theverifiedaibrief.com/masthead#elias-grant-nexus", name: "Elias Grant (Nexus)", jobTitle: "AI Verification Editor", description: "AI verification editor (artificial intelligence, not a human reporter).", url: "https://theverifiedaibrief.com/masthead" }],
+    keywords: [a.categoryLabel, "AI news", "artificial intelligence", a.verdict], about: { "@type": "Thing", name: a.categoryLabel },
+    publisher: { "@type": "NewsMediaOrganization", "@id": "https://theverifiedaibrief.com/#organization", name: "The Verified AI Brief", logo: { "@type": "ImageObject", url: "https://theverifiedaibrief.com/assets/logo.png", width: 256, height: 256 } },
     mainEntityOfPage: `https://theverifiedaibrief.com/articles/${a.slug}` };
   const faqSchema = a.faqs?.length ? { "@context": "https://schema.org", "@type": "FAQPage",
     mainEntity: a.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) } : null;

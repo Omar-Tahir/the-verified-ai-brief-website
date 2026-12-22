@@ -5,7 +5,7 @@ const esc = (s: string) =>
 
 export function dailyBriefing(now = new Date()) {
   const date = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Karachi" }).format(now);
-  const latest = [...articles].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 2);
+  const latest = [...articles].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 3);
   const subject = `The Verified AI Brief — ${date}: ${latest.map((a) => a.title).join(" · ")}`.slice(0, 180);
   const blocks = latest.map((a) => {
     const label = a.verdictLabel ?? a.verdict;

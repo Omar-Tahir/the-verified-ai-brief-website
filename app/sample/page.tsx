@@ -3,12 +3,12 @@ import Image from "next/image";
 import Link from "next/link";
 import { getArticle, formatDate, readMins, type Article } from "@/lib/articles";
 import { Badge, SubscribeBlock } from "@/components/ui";
-export const metadata: Metadata = { title: "Sample issue", description: "A complete sample issue of the free daily briefing: two verdicts with direct answers, claim-by-claim checks, what is not confirmed, and linked sources.", alternates: { canonical: "/sample" } };
+export const metadata: Metadata = { title: "Sample issue", description: "A complete sample issue of the free daily briefing: three verdicts with direct answers, claim-by-claim checks, what is not confirmed, and linked sources.", alternates: { canonical: "/sample" } };
 
 function IssueVerdict({ a, n }: { a: Article; n: number }) {
   return (
     <article className="mt-10 rounded-[24px] border border-slate-200 bg-white p-7 shadow-xl md:p-10">
-      <p className="text-xs font-black tracking-[0.2em] text-gold-500 uppercase">Verdict {n} of 2 · {a.categoryLabel}</p>
+      <p className="text-xs font-black tracking-[0.2em] text-gold-500 uppercase">Verdict {n} of 3 · {a.categoryLabel}</p>
       <div className="mt-4 flex flex-wrap items-center gap-3"><Badge verdict={a.verdict} /><span className="tabular text-sm font-bold text-slate-500">{formatDate(a.date)} · {readMins(a)} min read · {a.sources.length} linked references</span></div>
       <figure className="relative mt-6 aspect-[16/9] overflow-hidden rounded-2xl"><Image src={a.image} alt={a.imageAlt} fill sizes="(max-width: 768px) 90vw, 720px" className="object-cover" /></figure>
       <h2 className="font-display mt-5 text-3xl leading-tight font-extrabold">{a.title}</h2>
@@ -33,14 +33,14 @@ function IssueVerdict({ a, n }: { a: Article; n: number }) {
 }
 
 export default function Sample() {
-  const issue = [getArticle("states-sue-ai-giants")!, getArticle("ai-agent-degree")!];
+  const issue = [getArticle("states-sue-ai-giants")!, getArticle("ai-agent-degree")!, getArticle("korea-ai-exam-ban")!];
   return <main id="main" className="mx-auto max-w-3xl px-5 py-14 lg:px-8">
     <p className="text-xs font-black tracking-[0.2em] text-gold-500 uppercase">Sample issue · Free daily briefing · {formatDate(issue[0].date)}</p>
     <h1 className="font-display mt-4 text-[clamp(32px,4.5vw,48px)] leading-[1.02] font-black text-navy-900">This is what lands in your inbox.</h1>
-    <p className="mt-5 text-lg leading-relaxed text-slate-600">A complete issue, exactly as subscribers receive it: <strong>two verdicts</strong> — one confirmed, one still developing — each with a direct answer first, then the checks, then what is <em>not</em> confirmed, with every source linked. No hype, no allegation dressed as fact.</p>
+    <p className="mt-5 text-lg leading-relaxed text-slate-600">A complete issue, exactly as subscribers receive it: <strong>three verdicts</strong> — confirmed and still developing — each with a direct answer first, then the checks, then what is <em>not</em> confirmed, with every source linked. No hype, no allegation dressed as fact.</p>
     <div className="mt-8"><SubscribeBlock /></div>
     {issue.map((a, i) => <IssueVerdict key={a.slug} a={a} n={i + 1} />)}
-    <p className="mt-10 text-center text-sm font-bold tracking-wide text-slate-500 uppercase">— End of issue · Two more verdicts tomorrow —</p>
+    <p className="mt-10 text-center text-sm font-bold tracking-wide text-slate-500 uppercase">— End of issue · Three more verdicts tomorrow —</p>
     <div className="mt-8"><SubscribeBlock /></div>
   </main>;
 }
