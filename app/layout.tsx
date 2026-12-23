@@ -17,7 +17,7 @@ export const siteUrl = site.url;
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: { default: "The Verified AI Brief — AI News, Verified Before It's Published", template: "%s — The Verified AI Brief" },
-  description: "AI news verified against primary sources first. Every story carries a verdict — CONFIRMED or DEVELOPING — with claim-by-claim checks and source links.",
+  description: "Three AI stories a day, verified against primary sources first. Every story carries a verdict — CONFIRMED or DEVELOPING — with claim-by-claim checks, linked sources and what is not confirmed.",
   alternates: { canonical: "/", types: { "application/rss+xml": "/rss.xml" } },
   openGraph: { type: "website", siteName: "The Verified AI Brief", title: "The Verified AI Brief", description: "AI news, verified before it's published.", url: siteUrl, images: [{ url: "/assets/stubb-trump.jpg", width: 1080, height: 1920, alt: "The Verified AI Brief top story cover" }] },
   twitter: { card: "summary_large_image", title: "The Verified AI Brief", description: "AI news, verified before it's published.", images: ["/assets/stubb-trump.jpg"] },

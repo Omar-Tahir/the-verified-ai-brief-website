@@ -3202,7 +3202,7 @@ export const articles: Article[] = [
     shortUrl: "https://youtube.com/shorts/n5OKQUfFqn0", facebookUrl: "https://www.facebook.com/reel/2398690070933365/",
   },
   {
-    slug: "characterai-chats-sale", title: "Character.AI sale cleared, under-18 accounts excluded — 48 attorneys general objected",
+    slug: "characterai-chats-sale", title: "Character.AI sale cleared — under-18 accounts excluded",
     description: "Character.AI's sale was cleared on 16 Dec with under-18 accounts excluded, after 48 attorneys general objected over about 190 million accounts. Update inside.",
     verdict: "CONFIRMED", date: "2026-12-15", updated: "2026-12-23", category: "lawsuits", categoryLabel: "AI Lawsuits",
     image: "/assets/landscape/characterai.jpg", imageAlt: "Cover art: 190 million Character.AI chats", views: 326,
@@ -3358,7 +3358,7 @@ export const articles: Article[] = [
     facebookUrl: "https://www.facebook.com/reel/1226372776980827/",
   },
   {
-    slug: "korea-ai-exam-ban", title: "South Korea votes 222–0: cheat with AI in the college exam, face a ban of up to 10 years",
+    slug: "korea-ai-exam-ban", title: "South Korea 222–0: AI exam cheating, up to 10-year ban",
     description: "South Korea passed a law 222-0: serious AI cheating in the college entrance exam can invalidate results and bar retakes for up to ten years. Checked.",
     verdict: "CONFIRMED", date: "2026-12-14", updated: "2026-12-18", category: "cheating", categoryLabel: "AI Cheating",
     image: "/assets/landscape/korea-ban.jpg", imageAlt: "Cover art: cheat with AI, banned 10 years",

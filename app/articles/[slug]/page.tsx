@@ -10,7 +10,8 @@ export const dynamic = "force-static";
 export function generateStaticParams() { return articles.map((a) => ({ slug: a.slug })); }
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params; const a = getArticle(slug); if (!a) return {};
-  const description = a.description ?? a.lede;
+  const rawDescription = a.description ?? a.lede;
+  const description = rawDescription.startsWith("Verdict:") ? rawDescription : `Verdict: ${a.verdict === "CONFIRMED" ? "CONFIRMED" : "REPORTED — DEVELOPING"}. ${rawDescription}`;
   return { title: a.title, description, alternates: { canonical: `/articles/${a.slug}` },
     authors: [{ name: "Omar — Founder", url: "/masthead" }, { name: "Elias Grant (Nexus) — AI Verification Editor", url: "/masthead" }],
     openGraph: { type: "article", url: `/articles/${a.slug}`, title: a.title, description, publishedTime: publishedISO(a), modifiedTime: updatedISO(a), authors: ["https://theverifiedaibrief.com/masthead"], section: a.categoryLabel, images: [{ url: a.image, alt: a.imageAlt }] },
@@ -19,7 +20,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
 export default async function ArticlePage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params; const a = getArticle(slug); if (!a) notFound();
-  const related = [...articles.filter((x) => x.slug !== a.slug && x.category === a.category), ...articles.filter((x) => x.slug !== a.slug && x.category !== a.category)].slice(0, 3);
+  const related = [...articles.filter((x) => x.slug !== a.slug && x.category === a.category), ...articles.filter((x) => x.slug !== a.slug && x.category !== a.category)].slice(0, 6);
   const articleCorrections = corrections.filter((c) => c.slug === a.slug);
   const schema = { "@context": "https://schema.org", "@type": "NewsArticle", headline: a.headline ?? a.title, description: a.description ?? a.lede,
     datePublished: publishedISO(a), dateModified: updatedISO(a), image: [`https://theverifiedaibrief.com${a.image}`],
@@ -151,6 +152,10 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
               <p className="text-xs font-black tracking-[0.2em] text-gold-400 uppercase">Free newsletter</p>
               <h2 className="font-display mt-3 text-3xl font-black">Get the next verdict first.</h2>
               <div className="mt-6"><NewsletterForm dark /></div>
+            </section>
+            <section className="rounded-3xl bg-white p-8 shadow-xl" aria-label="Latest verdicts">
+              <h2 className="font-display text-2xl font-black">Latest verdicts</h2>
+              <ul className="mt-4 space-y-3">{articles.filter((x) => x.slug !== a.slug).slice(0, 5).map((x) => <li key={x.slug}><Link href={`/articles/${x.slug}`} className="font-bold text-navy-800 underline decoration-gold-400 decoration-2 underline-offset-4 hover:text-gold-500">{x.title}</Link> <span className="text-sm text-slate-500">· {x.verdict === "CONFIRMED" ? "CONFIRMED" : "REPORTED — DEVELOPING"}</span></li>)}</ul>
             </section>
             <section className="rounded-3xl bg-white p-8 shadow-xl">
               <h2 className="font-display text-2xl font-black">Our standard</h2>

@@ -6,6 +6,7 @@ import { ArticleCard, Badge, MostWatched, NewsletterForm, SubscribeBlock } from 
 export default function Home() {
   const top = articles[0];
   const rest = articles.slice(1, 12);
+  const archive = articles.slice(12);
   return (
     <main id="main">
       <section className="border-b border-slate-200 bg-[linear-gradient(180deg,#ffffff,#f2f4fa)]">
@@ -64,6 +65,14 @@ export default function Home() {
             <Link href="/sample" className="mt-6 font-black text-navy-800 hover:text-gold-500">Read the sample →</Link>
           </section>
         </div>
+        {archive.length > 0 && (
+          <nav aria-label="More verdicts" className="mt-12 rounded-3xl border border-slate-200 bg-white p-8 shadow-xl">
+            <h3 className="font-display text-2xl font-black">More verdicts from the archive</h3>
+            <ul className="mt-5 grid gap-x-8 gap-y-3 md:grid-cols-2">
+              {archive.map((a) => <li key={a.slug}><Link href={`/articles/${a.slug}`} className="font-bold text-navy-800 underline decoration-gold-400 decoration-2 underline-offset-4 hover:text-gold-500">{a.title}</Link> <span className="text-sm text-slate-500">· {a.verdict === "CONFIRMED" ? "CONFIRMED" : "REPORTED — DEVELOPING"} · {a.date}</span></li>)}
+            </ul>
+          </nav>
+        )}
         <p className="mt-10 text-center"><Link href="/search" className="font-black text-navy-800 underline decoration-gold-400 decoration-2 underline-offset-4">Browse the full archive of {articles.length} verdicts →</Link></p>
       </section>
 
