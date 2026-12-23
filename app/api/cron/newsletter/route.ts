@@ -20,13 +20,18 @@ async function handler(req: Request) {
     return Response.json({ error: "Newsletter provider not configured" }, { status: 503 });
   const headers = { Authorization: `Bearer ${key}`, "Content-Type": "application/json" };
 
-  // Idempotency without a DB: skip if a broadcast with today's subject exists.
+  // Resend caps broadcast name at 70 chars; subject stays full.
+  const broadcastName = `Daily Brief ${date}`.slice(0, 70);
+
+  // Idempotency without a DB: skip if a broadcast with today's subject/name exists.
   const list = await fetch("https://api.resend.com/broadcasts?limit=100", { headers }).catch(() => null);
   if (list?.ok) {
     const body = (await list.json().catch(() => null)) as
       | { data?: { id: string; subject?: string; name?: string }[] }
       | null;
-    const existing = body?.data?.find((b) => b.subject === subject || b.name === subject);
+    const existing = body?.data?.find(
+      (b) => b.subject === subject || b.name === subject || b.name === broadcastName,
+    );
     if (existing)
       return Response.json({ skipped: true, reason: "already sent today", broadcastId: existing.id, subject });
   }
@@ -39,7 +44,7 @@ async function handler(req: Request) {
       from: "The Verified AI Brief <editor@theverifiedaibrief.com>",
       reply_to: "editor@theverifiedaibrief.com",
       subject,
-      name: subject,
+      name: broadcastName,
       html,
       text,
       send: true,
