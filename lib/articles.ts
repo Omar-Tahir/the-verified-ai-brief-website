@@ -20,6 +20,424 @@ export const categories = [
 ];
 export const articles: Article[] = [
 {
+  "slug": "korea-university-professor-trap-120-students-ai-cheating",
+  "title": "Professor's trap catches 120 students cheating with AI",
+  "headline": "A Professor Set a Trap Question. 120 Korea University Students Admitted Cheating With AI",
+  "description": "A Korea University professor planted an untaught question in an online final: 164 of 956 students were flagged, and about 120 admitted using AI.",
+  "verdict": "CONFIRMED",
+  "verdictLabel": "CONFIRMED — university statement via multiple outlets; flagged is not proven, 44 cases still being explained",
+  "date": "2026-12-23",
+  "updated": "2026-12-23",
+  "publishedAt": "2026-12-23T13:00:00+05:00",
+  "updatedAt": "2026-12-23T13:00:00+05:00",
+  "category": "cheating",
+  "categoryLabel": "AI Cheating",
+  "cover": "/assets/korea-university-trap-cover.jpg",
+  "image": "/assets/landscape/korea-university-trap.jpg",
+  "imageAlt": "Reel cover: 120 caught cheating, gold VERIFIED badge",
+  "lede": "One professor set a trap, and about 120 students walked into it. Korea University says 164 of the 956 students who took an online final on 17 December were flagged after answering a question on material never taught in class — and about 120 of them admitted in follow-up interviews that they had used AI. The remaining 44 are still explaining themselves. Flagged is not the same as proven: the professor apologised to anyone wrongly suspected, and cleared students keep their original score.",
+  "keyFacts": [
+    "Online final on 17 Dec 2026 for 'Human Relationship and Mental Health': 956 students sat it.",
+    "164 students (about 17%) answered a planted question on material outside the course and were flagged as suspected AI users.",
+    "About 120 admitted using AI in interviews with the professor; 44 are still giving explanations.",
+    "Admitted students face discipline under university regulations, with oral exams in the process.",
+    "The professor apologised for possible wrongful suspicion and confusion; cleared students keep their original score.",
+    "The trap was the professor's own initiative, not a university-wide detection programme."
+  ],
+  "checked": [
+    {
+      "claim": "164 of 956 students were flagged on the online final",
+      "finding": "CONFIRMED — Korea University statement reported 21–22 Dec."
+    },
+    {
+      "claim": "About 120 students admitted using AI",
+      "finding": "CONFIRMED — admissions came in follow-up interviews, per the university."
+    },
+    {
+      "claim": "All 164 flagged students cheated",
+      "finding": "REJECTED — 44 are still explaining; the professor said screening alone cannot prove cheating."
+    },
+    {
+      "claim": "This was a university-wide anti-cheating system",
+      "finding": "REJECTED — the university says it was the professor's own initiative within the course."
+    },
+    {
+      "claim": "Admitted students face consequences",
+      "finding": "CONFIRMED — discipline under university regulations, plus oral-exam steps."
+    }
+  ],
+  "notConfirmed": "The exact trap question has not been disclosed, and the outcome for the 44 students still explaining — or the final disciplinary measures — is not yet established.",
+  "bodySections": [
+    {
+      "heading": "How the trap worked",
+      "paragraphs": [
+        "The final for the general-education course 'Human Relationship and Mental Health' was held online on 17 December, with 956 students taking it. The professor included one question covering material that had not been addressed in class and was outside the exam scope — a question students would find very difficult to answer without outside help. Students who submitted an answer to it were flagged for review: 164 of them, about 17% of the class.",
+        "In follow-up interviews, about 120 admitted they had used AI. The remaining 44, who deny cheating or whose cases need verification, are going through an explanation process, with oral exams used where explanations are not sufficient. Students who admitted AI use also face oral exams and disciplinary action under the university's regulations."
+      ]
+    },
+    {
+      "heading": "Both sides",
+      "paragraphs": [
+        "The case for the trap: it worked where proctoring software often does not. Instead of trying to detect AI text after the fact, the professor designed a question whose very answer was evidence — and most flagged students then admitted it. The professor said the aim was educational guidance toward responsible conduct, not simply punishment.",
+        "The case against: a question outside the syllabus reverses the burden of proof. A student with deep prior knowledge could answer legitimately, as the professor acknowledged, and student community posts criticised the opaque criteria and tight oral-exam schedule. That is why the professor apologised, revised the procedure so interviews come first, and promised that cleared students keep their original scores."
+      ]
+    }
+  ],
+  "analysis": [
+    "The trap question is a design answer to a detection problem. AI-text detectors are unreliable and easily contested; a question that cannot reasonably be answered from the taught material turns the exam itself into the test. But the fairness cost is real: every honest student who attempted the question had to prove a negative. The 120 admissions show the method catches cheating; the 44 unresolved cases show why it cannot be the whole verdict."
+  ],
+  "whyItMatters": "For students, the lesson is that 'the AI answered it' is now itself detectable by exam design, not just software. For universities, this is a low-tech template — and a warning that due process for the wrongly flagged has to be built in from the start, not apologised for afterwards.",
+  "whatChangesVerdict": "The outcome of the 44 explanation cases, the final disciplinary measures, or disclosure of the trap question itself.",
+  "faqs": [
+    {
+      "q": "Did 164 students cheat?",
+      "a": "No — 164 were flagged. About 120 admitted using AI; 44 are still explaining, and cleared students keep their original score."
+    },
+    {
+      "q": "What was the trap question?",
+      "a": "It has not been disclosed. It covered material not taught in class and outside the exam scope."
+    },
+    {
+      "q": "Was this university policy?",
+      "a": "No. Korea University says the professor acted on his own initiative within the course."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Korea University via Korea JoongAng Daily",
+      "title": "Korea University says 120 students admitted using AI to cheat on final exam",
+      "url": "https://www.koreajoongangdaily.com/korea/gotcha-trick-question-catches-120-korea-university-students-cheating-with-ai/13034856",
+      "type": "primary",
+      "supports": "University statement: 164 flagged, ~120 admitted, 44 explaining, apology, professor's own initiative",
+      "accessedAt": "2026-12-23",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "publisher": "Korea Herald",
+      "title": "Korea University professor sets AI trap, catches 120 students cheating",
+      "url": "https://m.koreaherald.com/article/10977370",
+      "type": "reporting",
+      "supports": "956 takers, 17% flagged, discipline under regulations",
+      "accessedAt": "2026-12-23",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "publisher": "Seoul Economic Daily",
+      "title": "Korea University Catches 120 Students Cheating With AI on Final Exam",
+      "url": "https://en.sedaily.com/society/2026/12/22/korea-university-catches-120-students-cheating-with-ai-on",
+      "type": "reporting",
+      "supports": "Course name, 17 Dec exam, interview-first procedure",
+      "accessedAt": "2026-12-23",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "publisher": "SBS News",
+      "title": "120 Students Confess to Using AI After Falling Into Professor's Trap",
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008904808",
+      "type": "reporting",
+      "supports": "Lowest-score and oral-exam steps for admitted students",
+      "accessedAt": "2026-12-23",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "publisher": "ChosunBiz",
+      "title": "Korean universities use trap questions to detect AI cheating, raising concerns",
+      "url": "https://biz.chosun.com/en/en-society/2026/12/22/RMV67V6NFJEFZNMBE3CPXCP5VQ/",
+      "type": "reporting",
+      "supports": "Fairness criticism; professor's acknowledgement a knowledgeable student could answer",
+      "accessedAt": "2026-12-23",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "publisher": "Asia Business Daily (Yonhap)",
+      "title": "120 Korea University Students Caught by Professor's Trap on Final Exam",
+      "url": "https://view.asiae.co.kr/en/article/2026122208150101669",
+      "type": "reporting",
+      "supports": "Yonhap timeline: 19 Dec notice, 21 Dec oral exams",
+      "accessedAt": "2026-12-23",
+      "publishedAt": "2026-12-22"
+    }
+  ]
+},
+{
+  "slug": "grammarly-superhuman-279000-names-3-5-million-settlement",
+  "title": "Grammarly used 279,000 names — now up to $3.5M to settle",
+  "headline": "Grammarly Put Stephen King's Name on AI Advice He Never Gave. Now Up to $3.5 Million to Settle",
+  "description": "Court filings say Grammarly's Expert Review showed about 279,000 real names. Superhuman would pay $3M–$3.5M to settle, if a judge approves.",
+  "verdict": "DEVELOPING",
+  "verdictLabel": "REPORTED-DEVELOPING — proposed settlement filed 22 Dec, judge approval pending, wrongdoing denied",
+  "date": "2026-12-23",
+  "updated": "2026-12-23",
+  "publishedAt": "2026-12-23T20:00:00+05:00",
+  "updatedAt": "2026-12-23T20:00:00+05:00",
+  "category": "lawsuits",
+  "categoryLabel": "AI Lawsuits",
+  "cover": "/assets/grammarly-superhuman-names-cover.jpg",
+  "image": "/assets/landscape/grammarly-superhuman-names.jpg",
+  "imageAlt": "Reel cover: 279,000 names used, red REPORTED-DEVELOPING tag",
+  "lede": "Grammarly put Stephen King's name on AI advice he never gave — and he was one of about 279,000 real people whose names its Expert Review feature displayed, according to court filings. Now Grammarly's owner, Superhuman, has agreed to pay between $3 million and $3.5 million to settle the class action, under a proposed settlement filed on 22 December 2026. Nobody has been paid: a federal judge must approve the deal first, and Superhuman denies wrongdoing.",
+  "keyFacts": [
+    "Expert Review (Aug 2025–Mar 2026) showed AI writing feedback beside real experts' names, including Stephen King and Neil deGrasse Tyson; consent is disputed.",
+    "Court filings put the scale at about 279,000 names across roughly 802,000 sessions; about 170,000 names appeared only once.",
+    "Journalist Julia Angwin sued on 11 Mar 2026; the feature was disabled the same day. Tyson and editor Benjamin Dreyer joined on 22 Dec.",
+    "Proposed terms: $3M base fund, plus up to $500,000 more if valid claims pass 30,000; $25 starting payment, capped at $20,000 per person; fees come out of the fund.",
+    "The feature reportedly earned at most about $660,000 — the settlement is several times that.",
+    "Superhuman denies wrongdoing; Judge John G. Koeltl must grant preliminary and final approval. The class is narrower than 279,000: living people in the US and its territories."
+  ],
+  "checked": [
+    {
+      "claim": "Expert Review displayed about 279,000 real names in 802,000 sessions",
+      "finding": "CONFIRMED as stated in the settlement motion filed 22 Dec."
+    },
+    {
+      "claim": "Superhuman will pay $3M–$3.5M",
+      "finding": "PROPOSED — agreed and filed, but not approved by the court and not paid."
+    },
+    {
+      "claim": "Every one of the 279,000 people can claim",
+      "finding": "REJECTED — the proposed class covers living people in the US and its territories only."
+    },
+    {
+      "claim": "Superhuman admitted wrongdoing",
+      "finding": "REJECTED — it denies wrongdoing and liability in the settlement."
+    },
+    {
+      "claim": "The feature earned about $660,000 at most",
+      "finding": "CONFIRMED as the company's figure reported from the filings."
+    }
+  ],
+  "notConfirmed": "Whether Judge Koeltl will approve the settlement, how many valid claims will be filed, and what any individual will actually receive are not established. The list of 279,000 names remains confidential.",
+  "bodySections": [
+    {
+      "heading": "What Expert Review did",
+      "paragraphs": [
+        "Grammarly launched Expert Review in August 2025. The feature generated AI comments on a user's writing and presented them beside the names of real writers, journalists, editors and academics — names including Stephen King and Neil deGrasse Tyson — as if those experts had reviewed the text. The plaintiffs allege the named people never agreed to serve as experts and were never paid.",
+        "Journalist Julia Angwin found her own name in the feature and filed a class action on 11 March 2026 (Angwin v. Superhuman Platform Inc., No. 1:26-cv-02005-JGK, S.D.N.Y.); Superhuman disabled Expert Review the same day. On 22 December, an amended complaint added Tyson and editor Benjamin Dreyer, alongside the unopposed motion for preliminary approval of the settlement."
+      ]
+    },
+    {
+      "heading": "Both sides",
+      "paragraphs": [
+        "The plaintiffs' case: a person's name and reputation were used to sell AI feedback they never gave — misappropriation and false endorsement. Their lawyer notes the settlement is more than four times what the feature earned, and for at least three years any revived feature presenting people as experts would need consent, agreed pay and disclosure.",
+        "Superhuman's case: it denies wrongdoing and liability, and says it took the feature down in March to rethink its approach. CEO Shishir Mehrotra said the company is grateful to the experts who raised concerns and that experts should have a say in how they are represented. The settlement, if approved, resolves the claims without any court ruling that the feature was unlawful."
+      ]
+    }
+  ],
+  "analysis": [
+    "The money is not the precedent; the consent rule is. A $25 starting payment will not change any writer's life, but a filed settlement requiring written consent, agreed compensation and disclosure before an AI product borrows a living person's name sets a template other AI companies will be measured against — especially since the feature earned at most about $660,000 and settling costs several times more."
+  ],
+  "whyItMatters": "If you write, edit or teach, your name is now a feature an AI product can switch on without asking — this case is the first big price tag attached to doing that. If you build AI products, 'their work is public' is not consent to present them as your experts.",
+  "whatChangesVerdict": "Judge Koeltl's preliminary-approval decision, the claims count, or any objection that reshapes the class or the fund.",
+  "faqs": [
+    {
+      "q": "Has Superhuman paid the $3.5 million?",
+      "a": "No. The settlement was filed on 22 Dec 2026 and needs preliminary and final court approval before any money is paid."
+    },
+    {
+      "q": "Who can claim?",
+      "a": "Under the proposed class, living people in the US and its territories whose names Expert Review used between August 2025 and March 2026."
+    },
+    {
+      "q": "Did Superhuman admit wrongdoing?",
+      "a": "No. It denies wrongdoing and liability; its CEO says experts should have a say in how they are represented."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "U.S. District Court (S.D.N.Y.) via GroupStarMedia",
+      "title": "Grammarly's Parent Agrees to Pay $3M to $3.5M to Settle AI 'Expert Review' Lawsuit, Pending a Judge's Approval",
+      "url": "https://groupstarmedia.com/article/d20261222-grammarly1.html?lang=en",
+      "type": "court",
+      "supports": "Angwin v. Superhuman No. 1:26-cv-02005-JGK; motion terms, 279,000 names, 802,000 sessions",
+      "accessedAt": "2026-12-23",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "publisher": "Gizmodo",
+      "title": "Grammarly Settles With Authors Who Sued It for Creating AI Doppelgangers Without Permission",
+      "url": "https://gizmodo.com/grammarly-settles-with-authors-who-sued-it-for-creating-ai-doppelgangers-without-permission-2000855819",
+      "type": "reporting",
+      "supports": "NYT-reported terms; $660,000 revenue figure; Mehrotra statement",
+      "accessedAt": "2026-12-23",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "publisher": "Lyntev News",
+      "title": "Grammarly settlement: up to $3.5m over AI use of names",
+      "url": "https://news.lyntev.com/news/grammarly-settlement-expert-review-ai-author-names",
+      "type": "reporting",
+      "supports": "170,000 names appeared once; class limits; Judge Koeltl approval",
+      "accessedAt": "2026-12-23",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "publisher": "AI Seeker",
+      "title": "Superhuman to pay up to $3.5M over Grammarly AI 'experts' that used writers' names",
+      "url": "https://aiseeker.dev/en/news/grammarly-expert-review-writers-settlement/",
+      "type": "reporting",
+      "supports": "Conduct terms: consent, pay, disclosure for three years",
+      "accessedAt": "2026-12-23",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "publisher": "The Tech News",
+      "title": "Grammarly Parent Superhuman Agrees to $3M-$3.5M Expert Review Settlement",
+      "url": "https://thetechnews.com/story/grammarly-superhuman-settles-expert-review-lawsuit",
+      "type": "reporting",
+      "supports": "Plaintiffs' counsel announcement; $25 start, $20,000 cap",
+      "accessedAt": "2026-12-23",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "publisher": "SumTok",
+      "title": "Superhuman agrees to $3 million-$3.5 million settlement over Grammarly Expert Review names",
+      "url": "https://www.sumtok.com/en/news/superhuman-grammarly-expert-review-settlement-3-3-5-million-consent-compensation",
+      "type": "reporting",
+      "supports": "Signed 19 Dec; fees up to one-third of fund; no approval yet",
+      "accessedAt": "2026-12-23",
+      "publishedAt": "2026-12-22"
+    }
+  ]
+},
+{
+  "slug": "musk-xai-drops-colorado-ai-hiring-law-january-1",
+  "title": "Musk's xAI drops fight against Colorado AI hiring law",
+  "headline": "Elon Musk's xAI Just Dropped Its Fight Against Colorado's AI Hiring Law",
+  "description": "xAI dismissed its Colorado lawsuit on 18 Dec. From 1 Jan 2027, AI hiring tools must give notice and explain adverse decisions within 30 days.",
+  "verdict": "CONFIRMED",
+  "verdictLabel": "CONFIRMED dismissal and law dates — enforcement pause and US intervenor claims unresolved",
+  "date": "2026-12-24",
+  "updated": "2026-12-24",
+  "publishedAt": "2026-12-24T00:30:00+05:00",
+  "updatedAt": "2026-12-24T00:30:00+05:00",
+  "category": "regulation",
+  "categoryLabel": "AI Regulation",
+  "cover": "/assets/colorado-xai-hiring-law-cover.jpg",
+  "image": "/assets/landscape/colorado-xai-hiring-law.jpg",
+  "imageAlt": "Reel cover: Musk drops AI fight, gold VERIFIED badge",
+  "lede": "Elon Musk's xAI has dropped its fight against Colorado's AI decision law. On 18 December 2026, xAI filed a notice voluntarily dismissing its federal lawsuit against Attorney General Phil Weiser — without prejudice, with no reason given and no ruling on the merits, so it could sue again. The narrower replacement law, SB 26-189, applies from 1 January 2027: employers using AI to screen workers must give notice and explain adverse decisions within 30 days.",
+  "keyFacts": [
+    "xAI sued on 9 Apr 2026 (X.AI LLC v. Weiser, No. 1:26-cv-01515, D. Colo.) over the original SB 24-205, raising free-speech and other claims.",
+    "Colorado repealed and replaced that law with SB 26-189, signed 14 May 2026: notice, adverse-decision explanation within 30 days, records kept three years.",
+    "The replacement drops the original duty to guard against algorithmic discrimination and its impact assessments.",
+    "The law applies from 1 Jan 2027; implementing rules adopted 19 Nov and filed 9 Dec take effect 14 Jan 2027.",
+    "xAI dismissed without prejudice on 18 Dec 2026 — no merits ruling, free to refile.",
+    "The Attorney General said his office will take no enforcement action for the first three months after the rules take effect; the separate US intervenor claims and April enforcement-stay order are unresolved."
+  ],
+  "checked": [
+    {
+      "claim": "xAI dropped its Colorado lawsuit",
+      "finding": "CONFIRMED — notice of voluntary dismissal without prejudice, 18 Dec 2026."
+    },
+    {
+      "claim": "Colorado's AI hiring duties start 1 Jan 2027",
+      "finding": "CONFIRMED — SB 26-189 applies to consequential decisions from 1 Jan 2027; rules effective 14 Jan."
+    },
+    {
+      "claim": "Rejected applicants must get an explanation within 30 days",
+      "finding": "CONFIRMED in substance — adverse-outcome notice within 30 days describing the decision and the tool's role."
+    },
+    {
+      "claim": "A court ruled the law constitutional",
+      "finding": "REJECTED — no merits ruling; dismissal without prejudice leaves xAI free to sue again."
+    },
+    {
+      "claim": "Enforcement is fully settled",
+      "finding": "NOT CONFIRMED — AG pause is policy, and the US intervenor claims and April stay order remain unresolved."
+    }
+  ],
+  "notConfirmed": "Why xAI walked away, what happens to the United States' intervenor claims, and how the April enforcement-stay order interacts with the dismissal are not established on the public docket.",
+  "bodySections": [
+    {
+      "heading": "What changed",
+      "paragraphs": [
+        "xAI sued in April 2026 to block SB 24-205, Colorado's original AI Act, arguing among other things that it violated AI developers' free-speech rights. In May, Colorado repealed that framework and replaced it with SB 26-189, the Automated Decision-Making Technology Act — a narrower law built on transparency rather than discrimination duties: tell people when a covered tool materially influences a consequential decision, explain adverse outcomes within 30 days, offer human review, and keep records for three years.",
+        "The Attorney General's implementing rules were adopted on 19 November and filed on 9 December, taking effect on 14 January 2027, while the statute itself applies from 1 January. Nine days after the rules were filed, xAI dismissed its case. Bloomberg Law reported the dismissal on 21 December; the one-sentence notice gives no reason."
+      ]
+    },
+    {
+      "heading": "Both sides",
+      "paragraphs": [
+        "The case for the law: a worker rejected by software currently gets silence. Notice, a 30-day explanation of the decision and the tool's role, and a route to human review are basic due process for decisions about jobs, housing, loans and health care — and the replacement law deliberately dropped the heavier bias-audit machinery industry objected to.",
+        "The case against, as xAI originally framed it: regulating what AI systems may say and how developers must assess them burdens speech and imposes vague, costly duties. That argument was never tested — and the dismissal without prejudice means it can return. The Attorney General's three-month enforcement pause after the rules take effect also means the first real test will be compliance, not court."
+      ]
+    }
+  ],
+  "analysis": [
+    "Colorado traded a discrimination duty for a disclosure duty, and the loudest challenger left the field. That makes SB 26-189 the template to watch: not 'prove your AI is fair', but 'tell the person, explain the outcome, keep the records'. Whether xAI left because the narrower law satisfied it or because the fight moved elsewhere, the docket does not say — and the unresolved US intervenor claims mean this story is not closed."
+  ],
+  "whyItMatters": "If you apply for jobs in Colorado, from January an AI-screened rejection comes with a right to notice and an explanation within 30 days. If you hire with AI tools anywhere in the US, Colorado is now the working model other states can copy — with enforcement paused only briefly, not cancelled.",
+  "whatChangesVerdict": "A court order on the US intervenor claims or the April stay, xAI refiling, or the first enforcement actions after the three-month pause.",
+  "faqs": [
+    {
+      "q": "When does Colorado's AI hiring law start?",
+      "a": "SB 26-189 applies to consequential decisions from 1 Jan 2027; the implementing rules take effect 14 Jan 2027."
+    },
+    {
+      "q": "Did xAI lose in court?",
+      "a": "No. It voluntarily dismissed without prejudice on 18 Dec 2026, with no merits ruling, and can sue again."
+    },
+    {
+      "q": "Will the law be enforced immediately?",
+      "a": "The Attorney General said no enforcement action for the first three months after the rules take effect; the duties themselves still start 1 Jan."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Colorado General Assembly",
+      "title": "Senate Bill 26-189 — Automated Decision-Making Technology (Session Laws Ch. 131)",
+      "url": "https://leg.colorado.gov/laws/session-laws/SB26-189/131/download",
+      "type": "primary",
+      "supports": "Statute text: repeal and reenactment, duties, scope",
+      "accessedAt": "2026-12-23",
+      "publishedAt": "2026-05-14"
+    },
+    {
+      "publisher": "U.S. District Court (D. Colo.) via CourtListener",
+      "title": "X.AI LLC v. Weiser, No. 1:26-cv-01515 — docket",
+      "url": "https://www.courtlistener.com/docket/73171074/x-ai-llc-v-weiser/",
+      "type": "court",
+      "supports": "18 Dec 2026 notice of dismissal without prejudice; US intervenor; April stay order",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "publisher": "Machine.net (Bloomberg Law)",
+      "title": "xAI drops its lawsuit against Colorado's AI decision law",
+      "url": "https://www.machine.net/news/xai-drops-colorado-ai-decision-law-lawsuit-rules-start-january-14-enforcement-mid-april/",
+      "type": "reporting",
+      "supports": "Bloomberg Law 21 Dec report; Jan 1 / Jan 14 dates; enforcement pause",
+      "accessedAt": "2026-12-23",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "publisher": "JobSync",
+      "title": "Colorado AI Hiring Law: What Changes January 1, 2027",
+      "url": "https://www.jobsync.com/post/colorado-ai-hiring-law-january-1-2027/",
+      "type": "reporting",
+      "supports": "Notice, 30-day explanation, three-year records; loose ends",
+      "accessedAt": "2026-12-23",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "publisher": "JD Supra",
+      "title": "Colorado Adopts Automated Decision-Making Technology Rules",
+      "url": "https://www.jdsupra.com/legalnews/colorado-adopts-automated-decision-7822713",
+      "type": "reporting",
+      "supports": "Rules adopted 19 Nov, effective 14 Jan; AG 11 Dec pause letter",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "publisher": "Aileron Daily",
+      "title": "xAI Drops Its Lawsuit Over Colorado's AI Law",
+      "url": "https://ailerondaily.com/xai-drops-its-lawsuit-against-colorados-ai-law-two-weeks-before-the-states-scaled-back-replacement-takes-effect-on-january-1/",
+      "type": "reporting",
+      "supports": "One-sentence notice, no reason; dropped discrimination duty",
+      "accessedAt": "2026-12-23",
+      "publishedAt": "2026-12-22"
+    }
+  ]
+},
+{
   "slug": "ukg-frontline-workers-58-percent-gen-z-quit-ai",
   "title": "Bosses say AI helps — 58% of young frontline workers plan to quit",
   "headline": "Bosses Say AI Makes Work Easier. 58% of Young Frontline Workers Plan to Quit Over It",
@@ -3024,6 +3442,9 @@ export const articles: Article[] = [
 ];
 // Real credited photos (Wikimedia Commons / White House) + reel covers, Omar-approved 2026-12-19.
 const photoMap: Record<string, { cover: string; photos: ArticlePhoto[] }> = {
+  "korea-university-professor-trap-120-students-ai-cheating": { cover: "/assets/korea-university-trap-cover.jpg", photos: [{ src: "/assets/photos/korea-university-trap.jpg", alt: "Main Hall of Korea University in Seoul", caption: "The Main Hall of Korea University in Seoul (file photo). About 120 students admitted using AI after a professor's trap question.", credit: "Photo: Ksiom, CC BY-SA 3.0, via Wikimedia Commons" }] },
+  "grammarly-superhuman-279000-names-3-5-million-settlement": { cover: "/assets/grammarly-superhuman-names-cover.jpg", photos: [{ src: "/assets/photos/grammarly-superhuman-names.jpg", alt: "A vintage Smith-Corona typewriter", caption: "A vintage typewriter (illustrative photo). Grammarly's Expert Review put AI advice beside about 279,000 real names.", credit: "Photo: Ilja.nieuwland, CC0, via Wikimedia Commons" }] },
+  "musk-xai-drops-colorado-ai-hiring-law-january-1": { cover: "/assets/colorado-xai-hiring-law-cover.jpg", photos: [{ src: "/assets/photos/colorado-xai-hiring-law.jpg", alt: "Colorado State Capitol in Denver", caption: "The Colorado State Capitol in Denver (file photo). SB 26-189 applies from 1 January 2027.", credit: "Photo: Sascha Brück, CC BY-SA 3.0, via Wikimedia Commons" }] },
   "ukg-frontline-workers-58-percent-gen-z-quit-ai": { cover: "/assets/ukg-frontline-cover.jpg", photos: [{ src: "/assets/photos/ukg-frontline.jpg", alt: "A person holding a smartphone", caption: "Frontline work increasingly runs through a phone screen (illustrative photo). UKG found 59% of frontline workers were never asked how AI affects their work.", credit: "Photo: Dennis Cortés, CC0, via Wikimedia Commons" }] },
   "kim-dean-google-gemini-teen-run-away-lawsuit": { cover: "/assets/dean-google-gemini-cover.jpg", photos: [{ src: "/assets/photos/dean-google-gemini.jpg", alt: "Googleplex sign at Google headquarters", caption: "The Googleplex in Mountain View, California. Google says it takes the Dean family's concerns seriously and will review the complaint.", credit: "Photo: Erik Möller, public domain, via Wikimedia Commons" }] },
   "newsweek-openai-class-action-thousands-publishers": { cover: "/assets/newsweek-openai-cover.jpg", photos: [{ src: "/assets/photos/newsweek-openai.jpg", alt: "A judge's gavel in a courtroom", caption: "A courtroom gavel (illustrative photo). Newsweek's proposed class action has not been certified and no court has ruled.", credit: "Photo: Joe Gratz, CC0, via Wikimedia Commons" }] },
