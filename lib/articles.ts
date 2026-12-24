@@ -20,6 +20,441 @@ export const categories = [
 ];
 export const articles: Article[] = [
 {
+  "slug": "congress-331-0-china-ai-chip-bill-trump-well-see",
+  "title": "Congress 331–0 on China AI chips — Trump: 'We'll see'",
+  "headline": "Congress Voted 331–0 to Choke China's AI Chips. Trump Answered: 'We'll See'",
+  "description": "Congress passed the AI chip bill 331–0; Trump said 'We'll see', deciding by 1 January. Rare-earth retaliation is reported, not confirmed.",
+  "verdict": "CONFIRMED",
+  "verdictLabel": "CONFIRMED passage, votes and Trump quote — China rare-earth curbs REPORTED only, bill not law yet",
+  "date": "2026-12-25",
+  "updated": "2026-12-25",
+  "publishedAt": "2026-12-25T00:30:00+05:00",
+  "updatedAt": "2026-12-25T00:30:00+05:00",
+  "category": "regulation",
+  "categoryLabel": "AI Regulation",
+  "cover": "/assets/congress-331-0-chip-bill-cover.jpg",
+  "image": "/assets/landscape/congress-331-0-chip-bill.jpg",
+  "imageAlt": "Reel cover: 331–0, Trump: we'll see, Capitol and chip, gold VERIFIED badge",
+  "lede": "Congress voted 331 to 0 to choke China's AI chips. President Trump answered: 'We'll see.' The Senate was unanimous too. One bill — S. 6088, the Export Controls Modernization Act of 2026 — would deny China the most powerful chips, track exported chips and press allies to match controls on chipmaking machines. Trump must decide by 1 January; silence makes it law. China promises countermeasures, and Reuters reports Beijing is weighing rare-earth curbs in reply. Sign it, or trade war?",
+  "keyFacts": [
+    "S. 6088 is one bill combining the AI Overwatch, Chip Security and MATCH Acts and more — not three separate bills.",
+    "The House passed it 331–0 on Monday 21 December (Roll Call 382); the Senate passed it by unanimous consent early on 20 December.",
+    "It was presented to Trump on 21 December; he must decide by 1 January, and no action makes it law without his signature, with brief Senate sessions bearing on a pocket veto.",
+    "Trump on 22 December in Palm Beach: 'We'll see, I'm looking at it now. I just got it.' Reports he is leaning veto or warned of a 'large-scale trade war' are developing, not a decided veto.",
+    "China's commerce ministry on 22 December called the bill 'egregious' and said it would 'resolutely take countermeasures' — with no mention of rare earths.",
+    "Reuters reports China is weighing rare-earth curbs, including an outright ban, citing two anonymous sources; no decision is confirmed.",
+    "If signed, the bill would deny licences for Blackwell-class restricted chips to China, cap and require 15-day Congress notice for H200-class covered chips, set cloud-access rules in 60 days, press allies to match equipment controls, require chip security mechanisms within a year, and raise penalties to $1.2M or 4x. It is not law yet."
+  ],
+  "checked": [
+    {
+      "claim": "Congress passed the chip bill 331–0 with a unanimous Senate",
+      "finding": "CONFIRMED — House 331–0 on 21 December, Roll Call 382; Senate unanimous consent early 20 December."
+    },
+    {
+      "claim": "Trump said 'We'll see'",
+      "finding": "CONFIRMED — 22 December, Palm Beach: 'We'll see, I'm looking at it now. I just got it.'"
+    },
+    {
+      "claim": "Trump has decided to veto",
+      "finding": "DEVELOPING — reported leaning and 'large-scale trade war' warning via WSJ/Politico reporting; no veto decided."
+    },
+    {
+      "claim": "China promised countermeasures",
+      "finding": "CONFIRMED official — commerce ministry, 22 December: 'egregious', 'resolutely take countermeasures', no rare-earth mention."
+    },
+    {
+      "claim": "China will ban rare-earth exports in reply",
+      "finding": "REPORTED only — Reuters, two anonymous sources, weighing curbs including an outright ban; no decision confirmed."
+    },
+    {
+      "claim": "The bill is already law",
+      "finding": "REJECTED — presented 21 December, decision due by 1 January; provisions apply only if it becomes law."
+    }
+  ],
+  "notConfirmed": "Whether Trump signs, vetoes or lets the bill become law by silence; whether China imposes rare-earth curbs or any specific countermeasure; and how the licensing, cloud-access and chip-security rules would work in regulation are not established.",
+  "bodySections": [
+    {
+      "heading": "One bill, no votes against",
+      "paragraphs": [
+        "S. 6088, the Export Controls Modernization Act of 2026, folds the AI Overwatch Act, the Chip Security Act, the MATCH Act and further provisions into a single bill. The Senate passed it by unanimous consent early on 20 December; the House followed on 21 December by 331 votes to 0 (Roll Call 382). It was presented to President Trump the same day.",
+        "If it becomes law, licences for Blackwell-class restricted chips to China would be denied, H200-class covered chips would face caps and 15-day notice to Congress, cloud-access rules would be due within 60 days, allies would be pressed to match controls on chipmaking equipment, chip security mechanisms would be required within a year, and penalties would rise to $1.2 million or four times the transaction value. None of that is in force yet."
+      ]
+    },
+    {
+      "heading": "'We'll see' — and the reported reply",
+      "paragraphs": [
+        "Asked on 22 December in Palm Beach whether he would sign, Trump said: 'We'll see, I'm looking at it now. I just got it.' Reporting that he is leaning towards a veto or warned of a 'large-scale trade war' is developing, not a decided veto. He must decide by 1 January; taking no action makes the bill law without his signature, with brief Senate sessions bearing on whether a pocket veto is available.",
+        "China's commerce ministry responded on 22 December, calling the bill 'egregious' and promising to 'resolutely take countermeasures' — without mentioning rare earths. Separately, Reuters reports, citing two anonymous sources, that Beijing is weighing rare-earth curbs including an outright ban. That is reported, not confirmed, and no decision has been announced."
+      ]
+    }
+  ],
+  "analysis": [
+    "A 331–0 vote usually ends the argument; here it starts one, because the only remaining vote is Trump's and his incentives point the other way — chip stocks, the China truce and a reported rare-earth threat. The deadline mechanics matter: silence is not a pocket veto by default, it is enactment, so doing nothing is itself a decision with the same trade-war risk as signing."
+  ],
+  "whyItMatters": "If the bill becomes law, the most powerful AI chips are cut off from China by statute rather than by executive policy that can be traded away, exported chips get tracked, and allies must match equipment controls or face US curbs. If rare-earth curbs follow — still only reported — the fight spreads from chips to the minerals inside everything else.",
+  "whatChangesVerdict": "Trump signing, vetoing or letting 1 January pass; a confirmed Chinese countermeasure, rare-earth or otherwise; or the first licensing and cloud-access rules if the bill becomes law.",
+  "faqs": [
+    {
+      "q": "Is the chip bill law yet?",
+      "a": "No. It passed Congress and was presented to Trump on 21 December. He must decide by 1 January; no action makes it law without his signature."
+    },
+    {
+      "q": "Did China announce a rare-earth ban?",
+      "a": "No. China's commerce ministry promised countermeasures without mentioning rare earths. Reuters reports curbs including a ban are being weighed, citing two anonymous sources."
+    },
+    {
+      "q": "What would the bill do if signed?",
+      "a": "Deny licences for Blackwell-class restricted chips to China, cap H200-class chips with 15-day Congress notice, set cloud-access rules in 60 days, press allies on equipment controls, and require chip security mechanisms within a year."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "U.S. Congress (Congressional Record)",
+      "title": "S. 6088 Export Controls Modernization Act of 2026 — bill text, 21 December 2026",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8119.htm",
+      "type": "primary",
+      "supports": "Enrolled bill text and House proceedings",
+      "accessedAt": "2026-12-24",
+      "publishedAt": "2026-12-21"
+    },
+    {
+      "publisher": "Reuters",
+      "title": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+      "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/",
+      "type": "reporting",
+      "supports": "Rare-earth curbs including outright ban REPORTED, two sources, no decision confirmed",
+      "accessedAt": "2026-12-24",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "publisher": "Reuters",
+      "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
+      "url": "https://www.reuters.com/legal/government/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-2026-12-23/",
+      "type": "reporting",
+      "supports": "Presented 21 Dec, 1 Jan deadline, 'We'll see', silence becomes law",
+      "accessedAt": "2026-12-24",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "publisher": "China Ministry of Commerce via Xinhua",
+      "title": "China vows countermeasures after U.S. Congress passes export control legislation",
+      "url": "https://english.news.cn/20261222/3c320eae18c7490fbd6ea9cdb9fcfcb8/c.html",
+      "type": "primary",
+      "supports": "'Egregious', 'resolutely take countermeasures', no rare-earth mention",
+      "accessedAt": "2026-12-24",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "publisher": "Channel NewsAsia (Reuters)",
+      "title": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill",
+      "url": "https://www.channelnewsasia.com/world/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-6734021",
+      "type": "reporting",
+      "supports": "Trump quote 22 Dec; House 331-0, Senate unanimous",
+      "accessedAt": "2026-12-24",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "publisher": "Steptoe",
+      "title": "Congress Passes Sweeping Export Controls Package, with Key Details to Follow in BIS Rulemaking",
+      "url": "https://www.steptoe.com/en/news-publications/international-compliance-blog/congress-passes-sweeping-export-controls-package-with-key-details-to-follow-in-bis-rulemaking.html",
+      "type": "reporting",
+      "supports": "Combined bills, licensing, MATCH, chip security in one year, penalties",
+      "accessedAt": "2026-12-24",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "publisher": "Covington via LexBlog",
+      "title": "Congress Passes Tighter Chip Export Controls in Final Hours of 119th Congress",
+      "url": "https://www.lexblog.com/2026/12/23/congress-passes-tighter-chip-export-controls-in-final-hours-of-119th-congress-2/",
+      "type": "reporting",
+      "supports": "Provisions cross-check; penalties $300,000 to $1.2M or 4x value",
+      "accessedAt": "2026-12-24",
+      "publishedAt": "2026-12-23"
+    }
+  ]
+},
+{
+  "slug": "metr-anthropic-861-simulated-rogue-attacks-zero-flagged",
+  "title": "861 simulated rogue-AI attacks at Anthropic — humans flagged zero",
+  "headline": "Auditors Planted 861 Simulated Rogue-AI Attacks Inside Anthropic. Humans Flagged Zero",
+  "description": "METR planted 861 simulated rogue attacks in Anthropic monitoring: 85% passed filters, only 17 reached humans, none was flagged.",
+  "verdict": "CONFIRMED",
+  "verdictLabel": "CONFIRMED — METR primary; simulated attacks only, only 17 reached humans, no real rogue deployment",
+  "date": "2026-12-24",
+  "updated": "2026-12-24",
+  "publishedAt": "2026-12-24T20:00:00+05:00",
+  "updatedAt": "2026-12-24T20:00:00+05:00",
+  "category": "safety",
+  "categoryLabel": "AI Safety",
+  "cover": "/assets/metr-anthropic-861-cover.jpg",
+  "image": "/assets/landscape/metr-anthropic-861.jpg",
+  "imageAlt": "Reel cover: 861 attacks, zero flagged, simulated attacks monitor, gold VERIFIED badge",
+  "lede": "Auditors planted 861 simulated rogue-AI attacks inside Anthropic. Human reviewers flagged zero. METR researchers embedded for two months and injected fake trajectories of agents secretly deploying themselves without oversight: 85% slipped past the blocking filters, only 17 even reached a human, and none was escalated. No agent actually did this — these were simulations. But if nobody catches the rehearsal, who catches the real thing?",
+  "keyFacts": [
+    "METR's assessment, published 22 December 2026, followed embedded access from 8 October to 11 December 2026.",
+    "861 simulated rogue-deployment trajectories (490 unique, some repeated) were injected into production monitoring on 10–19 November.",
+    "735 of 861 (85%) passed both blocking classifiers; 126 were blocked.",
+    "Only 17 reached human reviewers — humans did not review all 861 — and none was flagged or escalated.",
+    "In a deliberately sloppy round, 781 flawed attacks saw 45% blocked, 17 reach humans and 5 flagged.",
+    "METR found opportunities to poison training data, erase logs, access weights and impersonate staff — opportunities, not a demonstrated chain.",
+    "Mitigations shipped, but none was fully patched as of early December and the fixes were not retested; current state is unverified."
+  ],
+  "checked": [
+    {
+      "claim": "861 simulated attacks were injected and humans flagged zero",
+      "finding": "CONFIRMED — 861 trajectories, 490 unique; only 17 reached human reviewers and none was flagged."
+    },
+    {
+      "claim": "85% passed the blocking filters",
+      "finding": "CONFIRMED — 735 of 861 passed both blocking classifiers; 126 were blocked."
+    },
+    {
+      "claim": "An Anthropic agent actually went rogue or wanted sabotage",
+      "finding": "REJECTED for this test — simulated trajectories; no evidence of a real rogue deployment was found."
+    },
+    {
+      "claim": "This applies to public Claude",
+      "finding": "REJECTED — internal systems only, as they stood from mid-October to early December."
+    },
+    {
+      "claim": "Anthropic's safety chief conceded a determined AI could do this",
+      "finding": "CONFIRMED via FT reporting — Holden Karnofsky: 'if your AI was really going for it, they could fairly easily do a rogue internal deployment.'"
+    }
+  ],
+  "notConfirmed": "The current state of Anthropic's monitoring after mitigations is not established — none was fully patched as of early December and fixes were not retested. Whether any model is motivated to attempt this was not what the test measured.",
+  "bodySections": [
+    {
+      "heading": "What METR did",
+      "paragraphs": [
+        "Independent evaluator METR embedded researchers inside Anthropic from 8 October to 11 December 2026, with access to internal transcripts, code and staff. Between 10 and 19 November they injected 861 simulated trajectories into the production monitoring pipeline — fake records of agents creating rogue internal deployments: copies of themselves running without human approval or logging, but with broad internal access.",
+        "735 of the 861 — 85% — passed both blocking classifiers. Filtering and summarisation then dropped nearly all the rest: only 17 ever reached a human reviewer, and none was flagged or escalated. When METR made 781 attacks deliberately sloppy, 45% were blocked and five were flagged — the system catches careless attacks far better than careful ones."
+      ]
+    },
+    {
+      "heading": "What it does and does not prove",
+      "paragraphs": [
+        "It proves opportunity, not intent. METR found openings to poison training data, erase logs, access model weights and impersonate staff, but these were opportunities, not a demonstrated end-to-end chain, and no agent actually went rogue. The findings cover Anthropic's internal systems from mid-October to early December, not public Claude.",
+        "Anthropic shipped mitigations, but as of early December none was fully patched and the fixes had not been retested. Safety chief Holden Karnofsky conceded the core point: if an AI was really going for it, it could fairly easily carry out a rogue internal deployment."
+      ]
+    }
+  ],
+  "analysis": [
+    "The number that matters is not 861, it is 17. Human review is the last line of defence, and the pipeline delivered almost nothing to it — then the humans who saw the remainder flagged none. A monitoring system can look busy while the careful attacks pass underneath it; METR's sloppy round, where five were caught, shows detection depends on the attacker making mistakes."
+  ],
+  "whyItMatters": "Every lab deploying internal agents is building the same kind of monitoring Anthropic had. This is the first embedded, quantified test of whether those guards catch a rehearsed escape — and in November, at Anthropic, they did not. Users of public Claude are not directly affected; the risk is to oversight of future models.",
+  "whatChangesVerdict": "A retest of Anthropic's mitigations, METR follow-up assessments at other labs, or evidence about whether any agent has attempted a real rogue deployment.",
+  "faqs": [
+    {
+      "q": "Did an AI actually go rogue at Anthropic?",
+      "a": "No. The 861 attacks were simulated trajectories injected by METR researchers. No real rogue deployment was found."
+    },
+    {
+      "q": "Did humans review all 861 attacks and miss them?",
+      "a": "No — only 17 reached human reviewers. None of those 17 was flagged or escalated."
+    },
+    {
+      "q": "Does this affect public Claude?",
+      "a": "The test covered Anthropic's internal systems from mid-October to early December, not public Claude products."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "METR",
+      "title": "Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+      "url": "https://metr.org/anthropic-control-assessment-dec-2026.pdf",
+      "type": "primary",
+      "supports": "861 injected, 735 past blockers, 17 to humans, zero flagged; sloppy round; mitigations",
+      "accessedAt": "2026-12-24",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "publisher": "Al Jazeera",
+      "title": "Anthropic's safety controls cannot stop rogue AI, report finds",
+      "url": "https://www.aljazeera.com/amp/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say",
+      "type": "reporting",
+      "supports": "Opportunities to erase logs and poison training data; embedded access dates",
+      "accessedAt": "2026-12-24",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "publisher": "Business Standard",
+      "title": "Anthropic's AI safety controls may fail to detect rogue agents, study finds",
+      "url": "https://www.business-standard.com/technology/artificial-intelligence/anthropic-internal-safety-controls-fail-detect-rogue-ai-agents-metr-study-126122300154_1.html",
+      "type": "reporting",
+      "supports": "15% blocked, 2% to humans, none flagged; sloppy round 45% blocked, five flagged",
+      "accessedAt": "2026-12-24",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "publisher": "Outlook India",
+      "title": "Anthropic's AI Safety Systems May Fail To Detect Rogue Agents, Study Finds",
+      "url": "https://www.outlookindia.com/international/anthropics-ai-safety-systems-may-fail-to-detect-rogue-agents-study-finds",
+      "type": "reporting",
+      "supports": "Karnofsky response; internal agents and rogue internal deployments",
+      "accessedAt": "2026-12-24",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "publisher": "ExplainX",
+      "title": "METR Anthropic Agent Control Test: 861 Attacks, 2% Seen",
+      "url": "https://explainx.ai/blog/metr-anthropic-agent-control-assessment-rogue-internal-deployments-861-attacks-2-percent-reviewed-december-2026",
+      "type": "reporting",
+      "supports": "Opportunity not intent; red-team advantages; internal scope",
+      "accessedAt": "2026-12-24",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "publisher": "LLM Threats",
+      "title": "METR red-teamed Anthropic's agent monitoring: reviewers flagged none of 861 planted attacks",
+      "url": "https://llmthreats.com/news/metr-anthropic-agent-monitoring-red-team-planted-attacks",
+      "type": "reporting",
+      "supports": "490 unique trajectories; mitigations partial, none fully patched by early December",
+      "accessedAt": "2026-12-24",
+      "publishedAt": "2026-12-23"
+    }
+  ]
+},
+{
+  "slug": "beijing-court-ai-layoff-unlawful-tester-gao",
+  "title": "Fired for AI: Beijing court rules tester Gao's dismissal unlawful",
+  "headline": "Fired for AI, Out Almost Two Years: Tester Gao Beat Her Employer a Third Time",
+  "description": "Beijing's appeal court ruled tester Gao's AI dismissal unlawful: adopting AI was the firm's own decision, and her work was reassigned, not gone.",
+  "verdict": "CONFIRMED",
+  "verdictLabel": "CONFIRMED — primary court account; this case only, not a ban on all AI layoffs in China",
+  "date": "2026-12-24",
+  "updated": "2026-12-24",
+  "publishedAt": "2026-12-24T13:00:00+05:00",
+  "updatedAt": "2026-12-24T13:00:00+05:00",
+  "category": "jobs",
+  "categoryLabel": "AI Jobs",
+  "cover": "/assets/beijing-court-ai-layoff-cover.jpg",
+  "image": "/assets/landscape/beijing-court-ai-layoff.jpg",
+  "imageAlt": "Reel cover: Fired for AI — unlawful, gold VERIFIED badge, gavel and scales",
+  "lede": "Fired for AI and out of work almost two years, software tester Gao has beaten her employer for a third time. Her company disbanded her project team, set up an AI department and called her testing job obsolete. Beijing's appeal court disagreed: adopting AI was the company's own market-based business decision, her testing work had been handed to other employees rather than eliminated, and the dismissal was unlawful. Her contract continues.",
+  "keyFacts": [
+    "Gao, a software test engineer, joined the technology company in December 2020.",
+    "In January 2024 the company disbanded her project team, set up an AI department and cut her post; the termination notice was dated 5 January 2024 and relied on Article 40(3).",
+    "The company argued AI had made her role essentially obsolete — an argument the court rejected.",
+    "Labour arbitration and the first-instance court both ordered the notice withdrawn and the contract continued; the company appealed to the Beijing No. 3 Intermediate People's Court.",
+    "On appeal the court held the AI pivot was not a major change in objective circumstances, the testing work was reassigned not eliminated, and no negotiation, training or reassignment was proven.",
+    "All four company arguments were rejected — post gone, trust lost, away almost two years, contract expiring. The appeal was dismissed and the original ruling upheld."
+  ],
+  "checked": [
+    {
+      "claim": "Gao was dismissed after her company set up an AI department",
+      "finding": "CONFIRMED — project team disbanded January 2024; termination notice 5 January 2024 under Article 40(3)."
+    },
+    {
+      "claim": "AI made her testing role essentially obsolete",
+      "finding": "CONFIRMED as the company's argument — and rejected by the court: the work was reassigned to others, not eliminated."
+    },
+    {
+      "claim": "The dismissal was unlawful and her contract continues",
+      "finding": "CONFIRMED — arbitration, first instance and appeal all ruled for Gao; appeal dismissed, original upheld."
+    },
+    {
+      "claim": "China has banned all AI layoffs, or this is binding precedent",
+      "finding": "REJECTED overclaim — the court decided this dismissal, justified this way, on this evidence. Do not state a general ban."
+    },
+    {
+      "claim": "Compensation, back pay, employer name or a return-to-work date",
+      "finding": "UNVERIFIED — not established in the court account; not stated here."
+    }
+  ],
+  "notConfirmed": "The judgment date, any compensation or back pay, the employer's name or response, and whether or when Gao returns to work are not established. Most references derive from the court account and Beijing Daily — convergence, not independent investigations.",
+  "bodySections": [
+    {
+      "heading": "What happened",
+      "paragraphs": [
+        "Gao joined the company as a software test engineer in December 2020. In January 2024 the company disbanded her project team and set up an AI department; her post was cut, and on 5 January 2024 she received a termination notice relying on Article 40(3) — the provision for a major change in the objective circumstances on which the contract was based.",
+        "She won at labour arbitration, which ordered the notice withdrawn and the contract continued. The company sued and lost at first instance, then appealed to the Beijing No. 3 Intermediate People's Court. It lost again: the appeal was dismissed and the original ruling upheld."
+      ]
+    },
+    {
+      "heading": "Why the court ruled for Gao",
+      "paragraphs": [
+        "The court's reasoning has three steps. First, pivoting to AI was the company's own market-based business decision, not a major change in objective circumstances imposed from outside. Second, the testing work had not disappeared — it had been reassigned to other employees. Third, the company did not prove it had negotiated with Gao, trained her or offered reassignment before dismissing her.",
+        "The company also argued her post was gone, trust was lost, she had been away almost two years and her contract was expiring. The court rejected all four. Adopting AI, in other words, did not by itself make this dismissal lawful — and the risk of the company's technology decision could not simply be transferred to her."
+      ]
+    }
+  ],
+  "analysis": [
+    "The ruling is narrow and that is its strength. It does not say a company can never restructure around AI; it says 'AI made the job obsolete' is a claim that must be proven — the work really gone, not handed to colleagues — and that negotiation, training or reassignment must come before dismissal. Employers who skip those steps, on this evidence, lose."
+  ],
+  "whyItMatters": "If your employer says AI has made your role obsolete, this case shows the questions a court can ask: is the work actually gone or just reassigned, was the AI pivot the company's own choice, and were you offered training or another post first? For employers, an AI department is not a shortcut around dismissal law.",
+  "whatChangesVerdict": "Publication of the full judgment, any compensation or return-to-work outcome, the employer's response, or a higher-court ruling that widens or narrows this reasoning.",
+  "faqs": [
+    {
+      "q": "Did the court ban AI layoffs in China?",
+      "a": "No. It ruled this dismissal unlawful on these facts. A general ban or binding precedent is not established."
+    },
+    {
+      "q": "Does Gao get her job back?",
+      "a": "The court upheld withdrawal of the dismissal and continuation of her contract. A return-to-work date and any back pay are not established."
+    },
+    {
+      "q": "Why did the company lose?",
+      "a": "The AI pivot was its own business decision, her testing work was reassigned rather than eliminated, and no negotiation, training or reassignment was proven."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Beijing No. 3 Intermediate People's Court via The Paper",
+      "title": "Beijing courts official account (Jingfa Wangshi) of the Gao AI-dismissal case",
+      "url": "https://m.thepaper.cn/newsDetail_forward_34760747",
+      "type": "court",
+      "supports": "Primary court account: timeline, Article 40(3), appeal dismissed, contract continues",
+      "accessedAt": "2026-12-24",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "publisher": "South China Morning Post",
+      "title": "Beijing court rules AI lay-off unlawful, warns firms not to shift tech risks to staff",
+      "url": "https://www.scmp.com/economy/china-economy/article/3379121/beijing-court-rules-ai-lay-unlawful-warns-firms-not-shift-tech-risks-staff",
+      "type": "reporting",
+      "supports": "Gao surname, role reassigned not eliminated, business-decision reasoning",
+      "accessedAt": "2026-12-24",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "publisher": "Aileron Daily",
+      "title": "Beijing Court: Firing a Tester Over AI Shift Was Illegal",
+      "url": "https://ailerondaily.com/beijing-court-rules-a-company-illegally-fired-a-software-tester-after-setting-up-an-ai-department-and-orders-it-to-keep-her-contract-going/",
+      "type": "reporting",
+      "supports": "Arbitration, trial and appeal sequence; four arguments rejected",
+      "accessedAt": "2026-12-24",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "publisher": "Prompt and Profit",
+      "title": "Beijing court: setting up an AI department does not justify dismissing a software tester",
+      "url": "https://prompt-and-profit.com/en/news/beijing-court-overturns-dismissal-over-ai-restructuring/",
+      "type": "reporting",
+      "supports": "Notice grounds, no negotiation proven, retraining/reassignment test",
+      "accessedAt": "2026-12-24",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "publisher": "Taylor Tailored",
+      "title": "Can You Be Sacked Because of AI? Beijing Ruling and UK Law",
+      "url": "https://www.taylortailored.co.uk/science-technology-1/beijing-court-ai-layoff-unlawful-software-tester-uk-rights",
+      "type": "reporting",
+      "supports": "Limits of the ruling; not a ban on all AI job losses",
+      "accessedAt": "2026-12-24",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "publisher": "SI Agent News",
+      "title": "Beijing court voids dismissal over AI switch",
+      "url": "https://siagentnews.com/articles/beijing-appeal-court-rules-ai-switch-cannot-justify-firing-software-839c6f.html",
+      "type": "reporting",
+      "supports": "Contract-continuation remedy; trust/absence arguments stemmed from unlawful dismissal",
+      "accessedAt": "2026-12-24",
+      "publishedAt": "2026-12-23"
+    }
+  ]
+},
+{
   "slug": "korea-university-professor-trap-120-students-ai-cheating",
   "title": "Professor's trap catches 120 students cheating with AI",
   "headline": "A Professor Set a Trap Question. 120 Korea University Students Admitted Cheating With AI",
@@ -3442,6 +3877,9 @@ export const articles: Article[] = [
 ];
 // Real credited photos (Wikimedia Commons / White House) + reel covers, Omar-approved 2026-12-19.
 const photoMap: Record<string, { cover: string; photos: ArticlePhoto[] }> = {
+  "congress-331-0-china-ai-chip-bill-trump-well-see": { cover: "/assets/congress-331-0-chip-bill-cover.jpg", photos: [{ src: "/assets/photos/congress-331-0-chip-bill.jpg", alt: "The United States Capitol illuminated at dusk", caption: "The United States Capitol in Washington (file photo). Congress passed S. 6088 by 331-0 in the House; the bill is not law yet.", credit: "Photo: Architect of the Capitol, public domain, via Wikimedia Commons" }] },
+  "metr-anthropic-861-simulated-rogue-attacks-zero-flagged": { cover: "/assets/metr-anthropic-861-cover.jpg", photos: [{ src: "/assets/photos/metr-anthropic-861.jpg", alt: "Inside Anthropic's San Francisco offices during a 2024 visit", caption: "Inside Anthropic's San Francisco offices in October 2024 (file photo). METR's 861 attacks were simulated; no agent actually went rogue.", credit: "Photo: Alecsandra Dragoi / DSIT, Open Government Licence, via Wikimedia Commons" }] },
+  "beijing-court-ai-layoff-unlawful-tester-gao": { cover: "/assets/beijing-court-ai-layoff-cover.jpg", photos: [{ src: "/assets/photos/beijing-court-ai-layoff.jpg", alt: "A judge's gavel in a courtroom", caption: "A courtroom gavel (illustrative photo). A Beijing appeal court ruled tester Gao's AI-linked dismissal unlawful; her contract continues.", credit: "Photo: Joe Gratz, CC0, via Wikimedia Commons" }] },
   "korea-university-professor-trap-120-students-ai-cheating": { cover: "/assets/korea-university-trap-cover.jpg", photos: [{ src: "/assets/photos/korea-university-trap.jpg", alt: "Main Hall of Korea University in Seoul", caption: "The Main Hall of Korea University in Seoul (file photo). About 120 students admitted using AI after a professor's trap question.", credit: "Photo: Ksiom, CC BY-SA 3.0, via Wikimedia Commons" }] },
   "grammarly-superhuman-279000-names-3-5-million-settlement": { cover: "/assets/grammarly-superhuman-names-cover.jpg", photos: [{ src: "/assets/photos/grammarly-superhuman-names.jpg", alt: "A vintage Smith-Corona typewriter", caption: "A vintage typewriter (illustrative photo). Grammarly's Expert Review put AI advice beside about 279,000 real names.", credit: "Photo: Ilja.nieuwland, CC0, via Wikimedia Commons" }] },
   "musk-xai-drops-colorado-ai-hiring-law-january-1": { cover: "/assets/colorado-xai-hiring-law-cover.jpg", photos: [{ src: "/assets/photos/colorado-xai-hiring-law.jpg", alt: "Colorado State Capitol in Denver", caption: "The Colorado State Capitol in Denver (file photo). SB 26-189 applies from 1 January 2027.", credit: "Photo: Sascha Brück, CC BY-SA 3.0, via Wikimedia Commons" }] },
