@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import StaticPage from "@/components/static-page";
 import { refWording } from "@/lib/articles";
-export const metadata: Metadata = { title: "The people behind the verdicts.", description: `A small, independent newsroom. Every story is checked claim by claim: ${refWording}.`, alternates: { canonical: "/masthead" } };
+export const metadata: Metadata = { title: "The people behind the verdicts.", description: `A small, independent newsroom. Every story is checked claim by claim: ${refWording}.`, openGraph: { images: [{ url: "/opengraph-image", width: 1200, height: 630 }], type: "website", url: "/masthead", title: "The people behind the verdicts.", description: `A small, independent newsroom. Every story is checked claim by claim: ${refWording}.` }, alternates: { canonical: "/masthead" } };
 export default function Page() {
   const people = { "@context": "https://schema.org", "@graph": [
     { "@type": "Person", "@id": "https://theverifiedaibrief.com/masthead#omar", name: "Omar", jobTitle: "Founder", worksFor: { "@id": "https://theverifiedaibrief.com/#organization" }, url: "https://theverifiedaibrief.com/masthead" },

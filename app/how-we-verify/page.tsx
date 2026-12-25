@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import StaticPage from "@/components/static-page";
 import { refWording } from "@/lib/articles";
-export const metadata: Metadata = { title: "How we verify", description: "Primary sources first. Allegations labelled. If a claim cannot be confirmed, we say so in the verdict — not in small print.", alternates: { canonical: "/how-we-verify" } };
+export const metadata: Metadata = { title: "How we verify", description: "Primary sources first. Allegations labelled. If a claim cannot be confirmed, we say so in the verdict — not in small print.", openGraph: { images: [{ url: "/opengraph-image", width: 1200, height: 630 }], type: "website", url: "/how-we-verify", title: "How we verify", description: "Primary sources first. Allegations labelled. If a claim cannot be confirmed, we say so in the verdict — not in small print." }, alternates: { canonical: "/how-we-verify" } };
 export default function Page() {
   return <StaticPage kicker="Editorial standard" title="How we verify" lede="Primary sources first. Allegations labelled. If a claim cannot be confirmed, we say so in the verdict — not in small print."><div><h2>1. Primary sources first</h2><p>Filings, court records, official statements and original documents before commentary. If the primary source says four states, we report four — even when early headlines said five.</p></div>
 <div><h2>2. Linked references, counted from the data</h2><p>Each verdict carries {refWording}. We cross-check against credible reporting; republishing the same wire story does not count as independent confirmation, and the count on every card is computed from the source list itself.</p></div>

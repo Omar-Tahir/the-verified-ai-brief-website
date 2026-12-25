@@ -7,7 +7,7 @@ import Image from "next/image";
 export function generateStaticParams() { return categories.map((c) => ({ slug: c.slug })); }
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params; const c = categories.find((x) => x.slug === slug); if (!c) return {};
-  return { title: c.label, description: `Verified ${c.label} stories with CONFIRMED or DEVELOPING verdicts, claim checks and primary sources.`, alternates: { canonical: `/category/${c.slug}` } };
+  return { title: c.label, description: `Verified ${c.label} stories with CONFIRMED or DEVELOPING verdicts, claim checks and primary sources.`, alternates: { canonical: `/category/${c.slug}` }, openGraph: { images: [{ url: "/opengraph-image", width: 1200, height: 630 }], type: "website", url: `/category/${c.slug}`, title: c.label, description: `Verified ${c.label} stories with CONFIRMED or DEVELOPING verdicts, claim checks and primary sources.` } };
 }
 const definitions: Record<string, string> = {
   lawsuits: "Court filings, regulator actions and legal claims about AI — read from the complaint and the docket first, with allegations labelled as allegations until a court rules.",

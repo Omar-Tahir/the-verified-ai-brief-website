@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import StaticPage from "@/components/static-page";
-export const metadata: Metadata = { title: "Contact", description: "Contact The Verified AI Brief newsroom: tips, corrections and source documents.", alternates: { canonical: "/contact" } };
+export const metadata: Metadata = { title: "Contact", description: "Contact The Verified AI Brief newsroom: tips, corrections and source documents.", openGraph: { images: [{ url: "/opengraph-image", width: 1200, height: 630 }], type: "website", url: "/contact", title: "Contact", description: "Contact The Verified AI Brief newsroom: tips, corrections and source documents." }, alternates: { canonical: "/contact" } };
 export default function Contact() {
   return (
     <StaticPage kicker="Contact" title="Talk to the newsroom" lede="Corrections first: send the story link, the claim, and the primary source. Tips with documents beat tips with screenshots.">

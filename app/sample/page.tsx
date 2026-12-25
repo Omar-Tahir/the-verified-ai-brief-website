@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { getArticle, formatDate, readMins, type Article } from "@/lib/articles";
 import { Badge, SubscribeBlock } from "@/components/ui";
-export const metadata: Metadata = { title: "Sample issue", description: "A complete sample issue of the free daily briefing: three verdicts with direct answers, claim-by-claim checks, what is not confirmed, and linked sources.", alternates: { canonical: "/sample" } };
+export const metadata: Metadata = { title: "Sample issue", description: "A complete sample issue of the free daily briefing: three verdicts with direct answers, claim-by-claim checks, what is not confirmed, and linked sources.", openGraph: { images: [{ url: "/opengraph-image", width: 1200, height: 630 }], type: "website", url: "/sample", title: "Sample issue", description: "A complete sample issue of the free daily briefing: three verdicts with direct answers, claim-by-claim checks, what is not confirmed, and linked sources." }, alternates: { canonical: "/sample" } };
 
 function IssueVerdict({ a, n }: { a: Article; n: number }) {
   return (

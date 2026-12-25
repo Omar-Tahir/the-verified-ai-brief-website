@@ -9,7 +9,7 @@ export interface Article {
   analysis: string[]; whyItMatters: string; whatChangesVerdict: string;
   sources: Source[]; shortUrl?: string; facebookUrl?: string;
   views?: number; updated: string; publishedAt?: string; updatedAt?: string;
-  headline?: string; description?: string; verdictLabel?: string; cover?: string;
+  headline?: string; description?: string; verdictLabel?: string; cover?: string; seoTitle?: string; entities?: string[];
   keyFacts?: string[]; faqs?: { q: string; a: string }[];
   bodySections?: { heading: string; paragraphs: string[]; bullets?: string[]; after?: string[] }[];
   photos?: ArticlePhoto[];
@@ -4364,6 +4364,97 @@ const photoMap: Record<string, { cover: string; photos: ArticlePhoto[] }> = {
   "korea-ai-exam-ban": { cover: "/assets/korea-ban.jpg", photos: [{ src: "/assets/photos/korea-ban.jpg", alt: "Students taking a computerized exam", caption: "Students taking a computerized exam (illustrative photo).", credit: "Photo: Michael Surran, CC BY-SA 2.0, via Wikimedia Commons" }] },
 };
 for (const a of articles) { const p = photoMap[a.slug]; if (p) { a.cover = p.cover; a.photos = p.photos; } }
+
+// --- Audit fixes 2026-12-26: primary sources, SEO titles, entity hubs ---
+const primaryFixes: Record<string, Source> = {
+  "neel-nanda-quits-google-ai-chernobyl": { publisher: "Neel Nanda in The Guardian (op-ed)", title: "I'm resigning from Google DeepMind. We must slow AI development – now", url: "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development", type: "primary", supports: "Nanda's own resignation statement, 3 years leading interpretability, 6-12 month chain-of-thought estimate, joining METR", accessedAt: "2026-12-26", publishedAt: "2026-12-18" },
+  "nvidia-chips-china-smuggling-lutnick": { publisher: "U.S. Senate Banking Committee", title: "Warren questioning of Commerce Secretary Howard Lutnick — Oversight of U.S. Export Controls hearing transcript", url: "https://www.banking.senate.gov/newsroom/minority/warren-questioning-of-commerce-secretary-howard-lutnick/", type: "primary", supports: "Official hearing record: Lutnick questioned under oath on Nvidia chip diversion to China, 17 Dec 2026", accessedAt: "2026-12-26", publishedAt: "2026-12-17" },
+  "turin-judge-chatgpt-rulings": { publisher: "Gazzetta Ufficiale (Italian Official Gazette)", title: "Law No. 132 of 23 September 2025 on artificial intelligence, Article 15 — judicial activity", url: "https://www.gazzettaufficiale.it/eli/id/2025/09/25/25G00143/sg", type: "primary", supports: "Statutory duty: every judicial decision is reserved to the magistrate (legal basis; censure itself as reported by ANSA/press)", accessedAt: "2026-12-26", publishedAt: "2025-09-25" },
+  "korea-ai-exam-ban": { publisher: "Republic of Korea Ministry of Education via Korea.kr", title: "Higher Education Act amendment passes National Assembly — 10-year restriction for serious CSAT cheating", url: "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793238", type: "primary", supports: "Official press release with bill text: 10-year ban incl. AI device use, 1-year for possession, applies from 19 Nov 2026 CSAT", accessedAt: "2026-12-26", publishedAt: "2026-12-10" },
+};
+for (const [slug, src] of Object.entries(primaryFixes)) {
+  const a = articles.find((x) => x.slug === slug); if (!a) throw new Error(`primaryFix slug missing ${slug}`);
+  if (!a.sources.some((s) => s.url === src.url)) a.sources.unshift(src);
+  while (a.sources.length > 7) a.sources.pop();
+}
+// Search-led SEO titles (entity + action + number), separate from viral H1/title.
+const seoTitles: Record<string, string> = {
+  "trump-going-to-sign-china-ai-chip-bill-lots-of-problems": "Trump to Sign China AI Chip Bill Despite Problems",
+  "dutch-court-bans-meta-camera-glasses-100000-euros-day": "Dutch Court Bans Meta Glasses: €100,000 a Day",
+  "sam-altman-government-cap-ai-smarter-than-people": "Sam Altman: Government Must Cap AI Smarter Than People",
+  "congress-331-0-china-ai-chip-bill-trump-well-see": "Congress 331-0: China AI Chip Export Bill Explained",
+  "metr-anthropic-861-simulated-rogue-attacks-zero-flagged": "METR: 861 Simulated Anthropic AI Attacks, Zero Flagged",
+  "beijing-court-ai-layoff-unlawful-tester-gao": "Beijing Court: AI Layoff of Tester Gao Unlawful",
+  "korea-university-professor-trap-120-students-ai-cheating": "Korea University: 120 Students Caught AI Cheating",
+  "grammarly-superhuman-279000-names-3-5-million-settlement": "Grammarly 279,000 Names: $3.5M Settlement Explained",
+  "musk-xai-drops-colorado-ai-hiring-law-january-1": "xAI Drops Colorado AI Hiring Law Fight, Jan 1",
+  "ukg-frontline-workers-58-percent-gen-z-quit-ai": "UKG Survey: 58% of Gen Z Frontline Workers May Quit",
+  "kim-dean-google-gemini-teen-run-away-lawsuit": "Google Gemini Lawsuit: Teen Allegedly Told to Run Away",
+  "newsweek-openai-class-action-thousands-publishers": "Newsweek Sues OpenAI: $150,000 Per Article Claim",
+  "openai-eim1-agents-married-daughter-model": "OpenAI EIM1 Agents Married, Trained Daughter Model",
+  "hsbc-bans-ai-agents-41-million-accounts": "HSBC Bans AI Agents From 41 Million Accounts",
+  "eu-quality-jobs-act-ai-firing-ban-48-million": "EU Quality Jobs Act: AI Firing Ban, 48M Workers",
+  "wise-music-anthropic-414-million-lyrics-lawsuit": "Wise Music Sues Anthropic: $414.6M, 2,764 Lyrics",
+  "uk-facial-age-ai-children-consent": "UK Facial Age AI: 2.5 Million Faces Tested",
+  "neel-nanda-quits-google-ai-chernobyl": "Neel Nanda Quits Google DeepMind After 3 Years",
+  "grok-wrongful-death-lawsuit-musk": "Grok Wrongful-Death Lawsuit Against Musk's xAI",
+  "meta-whatsapp-rival-ai-cma-order": "Meta WhatsApp CMA Order: Rival AI Agents, 5% Risk",
+  "kaiser-nurses-strike-ai-december-21": "Kaiser Nurses Strike Over AI: 25,000 Nurses",
+  "ai-bill-of-rights-framework": "AI Bill of Rights: Democrats' 10-Point Framework",
+  "nvidia-chips-china-smuggling-lutnick": "Nvidia Chips to China: $1.2B Allegation, Lutnick",
+  "google-1b-ftc-settlement-gemini-children": "Google $1B FTC Settlement: Gemini Under-13s",
+  "states-sue-ai-giants": "US States Sue AI Giants and Ask for $0",
+  "ai-agent-degree": "Riley Walz AI Agent Degree at Newlane Explained",
+  "stubb-trump-ai-rules": "Stubb vs Trump: AI Catastrophe in 6 Months?",
+  "turin-judge-chatgpt-rulings": "Turin Judge ChatGPT: 27 Rulings, Fake Cases",
+  "characterai-chats-sale": "Character.AI Chats Sale Cleared, Under-18s Excluded",
+  "jensen-huang-one-dollar-salary": "Jensen Huang $1 Salary at Nvidia Explained",
+  "korea-ai-exam-ban": "South Korea AI Exam Ban: 222-0, 10 Years",
+};
+export const entities: { slug: string; label: string; blurb: string }[] = [
+  { slug: "openai", label: "OpenAI", blurb: "Verdicts involving OpenAI, ChatGPT and Sam Altman — lawsuits, claims and policy fights checked against primary documents." },
+  { slug: "meta", label: "Meta", blurb: "Verdicts involving Meta, WhatsApp and its AI products — regulator orders and court rulings, allegations labelled." },
+  { slug: "trump", label: "Trump", blurb: "Verdicts involving Donald Trump and AI policy — chip controls, global rules and what was actually signed." },
+  { slug: "google", label: "Google", blurb: "Verdicts involving Google, Gemini and DeepMind — settlements, lawsuits and resignations checked claim by claim." },
+  { slug: "nvidia", label: "Nvidia", blurb: "Verdicts involving Nvidia and Jensen Huang — chip exports, pay filings and smuggling allegations, proven vs alleged." },
+  { slug: "anthropic", label: "Anthropic", blurb: "Verdicts involving Anthropic and Claude — safety tests and copyright lawsuits checked against filings and reports." },
+  { slug: "china", label: "China", blurb: "Verdicts involving China and AI — chip controls, court rulings and countermeasure threats, confirmed vs reported." },
+  { slug: "ai-lawsuits", label: "AI lawsuits", blurb: "AI court cases we have verified: who sued whom, what is alleged, and what a court has actually decided." },
+];
+const entityMap: Record<string, string[]> = {
+  "trump-going-to-sign-china-ai-chip-bill-lots-of-problems": ["trump","china","nvidia"],
+  "dutch-court-bans-meta-camera-glasses-100000-euros-day": ["meta"],
+  "sam-altman-government-cap-ai-smarter-than-people": ["openai"],
+  "congress-331-0-china-ai-chip-bill-trump-well-see": ["trump","china","nvidia"],
+  "metr-anthropic-861-simulated-rogue-attacks-zero-flagged": ["anthropic"],
+  "beijing-court-ai-layoff-unlawful-tester-gao": ["china"],
+  "grammarly-superhuman-279000-names-3-5-million-settlement": ["ai-lawsuits"],
+  "musk-xai-drops-colorado-ai-hiring-law-january-1": ["ai-lawsuits"],
+  "kim-dean-google-gemini-teen-run-away-lawsuit": ["google","ai-lawsuits"],
+  "newsweek-openai-class-action-thousands-publishers": ["openai","ai-lawsuits"],
+  "openai-eim1-agents-married-daughter-model": ["openai"],
+  "wise-music-anthropic-414-million-lyrics-lawsuit": ["anthropic","ai-lawsuits"],
+  "neel-nanda-quits-google-ai-chernobyl": ["google"],
+  "grok-wrongful-death-lawsuit-musk": ["ai-lawsuits"],
+  "meta-whatsapp-rival-ai-cma-order": ["meta"],
+  "nvidia-chips-china-smuggling-lutnick": ["nvidia","china","trump"],
+  "google-1b-ftc-settlement-gemini-children": ["google"],
+  "states-sue-ai-giants": ["openai","google","meta","ai-lawsuits"],
+  "stubb-trump-ai-rules": ["trump"],
+  "turin-judge-chatgpt-rulings": ["openai"],
+  "characterai-chats-sale": ["google","ai-lawsuits"],
+  "jensen-huang-one-dollar-salary": ["nvidia"],
+};
+for (const a of articles) { a.seoTitle = seoTitles[a.slug] ?? a.title; a.entities = entityMap[a.slug] ?? []; }
+// Meta description with verdict prefix, capped at 165 chars total.
+export const metaDescription = (a: Article) => {
+  const prefix = `Verdict: ${a.verdict === "CONFIRMED" ? "CONFIRMED" : "REPORTED — DEVELOPING"}. `;
+  const raw = (a.description ?? a.lede).replace(/^Verdict: [^.]+\. /, "");
+  const full = prefix + raw;
+  if (full.length <= 165) return full;
+  const cut = raw.slice(0, 165 - prefix.length - 1);
+  return prefix + cut.slice(0, cut.lastIndexOf(" ")) + "…";
+};
 export const getArticle = (slug: string) => articles.find((a) => a.slug === slug);
 export const formatDate = (iso: string) =>
   new Date(iso + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
@@ -4388,6 +4479,13 @@ for (const a of articles) {
   if (a.sources.length < 5 || a.sources.length > 7) throw new Error(`${a.slug}: ${a.sources.length} sources, outside the 5-7 validation band`);
   for (const s of a.sources) if (!s.url || !/^https:\/\//.test(s.url)) throw new Error(`${a.slug}: source without URL (${s.publisher})`);
   if (!a.description || a.description.length < 120 || a.description.length > 165) throw new Error(`${a.slug}: meta description ${a.description?.length ?? 0} chars, outside 120-165`);
+  if (!a.sources.some((s) => ["primary","court","regulator","company"].includes(s.type))) throw new Error(`${a.slug}: no primary/court/regulator/company source — 'primary included' claim would be false`);
+  const urls = a.sources.map((s) => s.url); if (new Set(urls).size !== urls.length) throw new Error(`${a.slug}: duplicate source URL`);
+  const rootPub = (s: Source) => s.publisher.toLowerCase().replace(/ via .*/, "").replace(/ \(.*\)/, "").trim();
+  const reportingRoots = a.sources.filter((s) => s.type === "reporting").map(rootPub);
+  for (const r of new Set(reportingRoots)) if (reportingRoots.filter((x) => x === r).length > 2) throw new Error(`${a.slug}: >2 reporting sources from same publisher (${r}) — syndication is not independence`);
+  if (!a.seoTitle || a.seoTitle.length > 60) throw new Error(`${a.slug}: seoTitle missing or >60 chars`);
+  const md = metaDescription(a); if (md.length > 165 || md.length < 100) throw new Error(`${a.slug}: final meta description ${md.length} chars, outside 100-165`);
   const pub = a.publishedAt ?? `${a.date}T00:00:00+05:00`;
   const upd = a.updatedAt ?? `${a.updated}T00:00:00+05:00`;
   if (new Date(upd).getTime() < new Date(pub).getTime()) throw new Error(`${a.slug}: updatedAt ${upd} before publishedAt ${pub}`);

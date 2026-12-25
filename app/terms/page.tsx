@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import StaticPage from "@/components/static-page";
-export const metadata: Metadata = { title: "Terms of use", description: "By using The Verified AI Brief you agree to these terms. Our verdicts are journalism, not legal, financial or professional advice.", alternates: { canonical: "/terms" } };
+export const metadata: Metadata = { title: "Terms of use", description: "By using The Verified AI Brief you agree to these terms. Our verdicts are journalism, not legal, financial or professional advice.", openGraph: { images: [{ url: "/opengraph-image", width: 1200, height: 630 }], type: "website", url: "/terms", title: "Terms of use", description: "By using The Verified AI Brief you agree to these terms. Our verdicts are journalism, not legal, financial or professional advice." }, alternates: { canonical: "/terms" } };
 export default function Page() {
   return <StaticPage kicker="Terms" title="Terms of use" lede="By using The Verified AI Brief you agree to these terms. Our verdicts are journalism, not legal, financial or professional advice."><div><h2>Content</h2><p>Verdicts, articles and graphics are published for information. Quotations and source material remain the property of their owners and are credited where used.</p></div>
 <div><h2>Accuracy</h2><p>We verify before publishing and correct material errors transparently, but developing stories can change. Check the verdict tag and date before relying on a story.</p></div>

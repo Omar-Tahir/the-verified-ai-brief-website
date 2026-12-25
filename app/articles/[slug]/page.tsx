@@ -3,21 +3,37 @@ import { corrections } from "@/lib/articles";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { articles, formatDate, getArticle, publishedISO, readMins, refWording, updatedISO } from "@/lib/articles";
+import { articles, entities, formatDate, getArticle, metaDescription, publishedISO, readMins, refWording, updatedISO } from "@/lib/articles";
 import { ArticleCard, Badge, NewsletterForm } from "@/components/ui";
 
 export const dynamic = "force-static";
 export function generateStaticParams() { return articles.map((a) => ({ slug: a.slug })); }
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params; const a = getArticle(slug); if (!a) return {};
-  const rawDescription = a.description ?? a.lede;
-  const description = rawDescription.startsWith("Verdict:") ? rawDescription : `Verdict: ${a.verdict === "CONFIRMED" ? "CONFIRMED" : "REPORTED — DEVELOPING"}. ${rawDescription}`;
-  return { title: a.title, description, alternates: { canonical: `/articles/${a.slug}` },
+  const description = metaDescription(a);
+  const seoTitle = a.seoTitle ?? a.title;
+  // No openGraph.images override: app/articles/[slug]/opengraph-image.tsx generates the 1200x630 card per article.
+  return { title: { absolute: `${seoTitle} | The Verified AI Brief` }, description, alternates: { canonical: `/articles/${a.slug}` },
     authors: [{ name: "Omar — Founder", url: "/masthead" }, { name: "Elias Grant (Nexus) — AI Verification Editor", url: "/masthead" }],
-    openGraph: { type: "article", url: `/articles/${a.slug}`, title: a.title, description, publishedTime: publishedISO(a), modifiedTime: updatedISO(a), authors: ["https://theverifiedaibrief.com/masthead"], section: a.categoryLabel, images: [{ url: a.image, alt: a.imageAlt }] },
-    twitter: { card: "summary_large_image", title: a.title, description, images: [a.image] } };
+    openGraph: { type: "article", url: `/articles/${a.slug}`, title: seoTitle, description, publishedTime: publishedISO(a), modifiedTime: updatedISO(a), authors: ["https://theverifiedaibrief.com/masthead"], section: a.categoryLabel },
+    twitter: { card: "summary_large_image", title: seoTitle, description, images: [`/articles/${a.slug}/opengraph-image`] } };
 }
 
+
+// Link first mentions of hub entities inside body copy to /topics/<slug>.
+const entityLinks: [RegExp, string][] = [
+  [/\bOpenAI\b/, "/topics/openai"], [/\bMeta\b/, "/topics/meta"], [/\bTrump\b/, "/topics/trump"],
+  [/\bGoogle\b/, "/topics/google"], [/\bNvidia\b/, "/topics/nvidia"], [/\bAnthropic\b/, "/topics/anthropic"],
+];
+function linkify(text: string, keyPrefix: string) {
+  for (const [re, href] of entityLinks) {
+    const m = text.match(re);
+    if (m && m.index !== undefined) {
+      return <>{text.slice(0, m.index)}<Link key={keyPrefix} href={href} className="font-bold text-navy-800 underline decoration-gold-400 decoration-2 underline-offset-4 hover:text-gold-500">{m[0]}</Link>{text.slice(m.index + m[0].length)}</>;
+    }
+  }
+  return text;
+}
 export default async function ArticlePage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params; const a = getArticle(slug); if (!a) notFound();
   const related = [...articles.filter((x) => x.slug !== a.slug && x.category === a.category), ...articles.filter((x) => x.slug !== a.slug && x.category !== a.category)].slice(0, 6);
@@ -29,7 +45,19 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
              { "@type": "Person", "@id": "https://theverifiedaibrief.com/masthead#elias-grant-nexus", name: "Elias Grant (Nexus)", jobTitle: "AI Verification Editor", description: "AI verification editor (artificial intelligence, not a human reporter).", url: "https://theverifiedaibrief.com/masthead" }],
     keywords: [a.categoryLabel, "AI news", "artificial intelligence", a.verdict], about: { "@type": "Thing", name: a.categoryLabel },
     publisher: { "@type": "NewsMediaOrganization", "@id": "https://theverifiedaibrief.com/#organization", name: "The Verified AI Brief", logo: { "@type": "ImageObject", url: "https://theverifiedaibrief.com/assets/logo.png", width: 256, height: 256 } },
-    mainEntityOfPage: `https://theverifiedaibrief.com/articles/${a.slug}` };
+    mainEntityOfPage: `https://theverifiedaibrief.com/articles/${a.slug}`,
+    citation: a.sources.map((s) => ({ "@type": "CreativeWork", name: s.title, url: s.url, publisher: { "@type": "Organization", name: s.publisher } })),
+    isBasedOn: a.sources.map((s) => s.url) };
+  const claimSchema = a.checked.map((c) => ({ "@context": "https://schema.org", "@type": "ClaimReview",
+    url: `https://theverifiedaibrief.com/articles/${a.slug}`, datePublished: publishedISO(a),
+    author: { "@type": "NewsMediaOrganization", "@id": "https://theverifiedaibrief.com/#organization", name: "The Verified AI Brief" },
+    claimReviewed: c.claim,
+    reviewRating: { "@type": "Rating", ratingValue: a.verdict === "CONFIRMED" ? 5 : 3, bestRating: 5, worstRating: 1, alternateName: a.verdictLabel ?? (a.verdict === "CONFIRMED" ? "CONFIRMED" : "REPORTED — DEVELOPING") },
+    itemReviewed: { "@type": "Claim", appearance: a.sources.slice(0, 3).map((s) => ({ "@type": "CreativeWork", name: s.title, url: s.url })) } }));
+  const ytId = a.shortUrl?.match(/shorts\/([\w-]+)/)?.[1];
+  const videoSchema = ytId ? { "@context": "https://schema.org", "@type": "VideoObject", name: a.title, description: metaDescription(a),
+    thumbnailUrl: [`https://theverifiedaibrief.com${a.cover ?? a.image}`], uploadDate: publishedISO(a),
+    contentUrl: a.shortUrl, embedUrl: `https://www.youtube.com/embed/${ytId}` } : null;
   const faqSchema = a.faqs?.length ? { "@context": "https://schema.org", "@type": "FAQPage",
     mainEntity: a.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) } : null;
   const crumbs = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
@@ -41,6 +69,8 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(crumbs) }} />
       {faqSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />}
+      {claimSchema.map((c, i) => <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(c) }} />)}
+      {videoSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(videoSchema) }} />}
       <article>
         <header className="bg-navy-900 text-white">
           <div className="mx-auto grid max-w-7xl gap-10 px-5 py-14 lg:grid-cols-[1.3fr_0.7fr] lg:px-8 lg:py-20">
@@ -52,6 +82,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
               <h1 className="font-display mt-5 text-[clamp(32px,4.5vw,52px)] leading-[0.98] font-black">{a.headline ?? a.title}</h1>
               <p className="mt-6 max-w-3xl text-xl leading-relaxed text-slate-300">{a.lede}</p>
               <p className="mt-7 text-sm font-bold tracking-wide text-slate-400 uppercase">By The Verified AI Brief Editorial · <time dateTime={publishedISO(a)}>{formatDate(a.date)}</time> · Updated <time dateTime={updatedISO(a)}>{formatDate(a.updated)}</time> · {readMins(a)} min read</p>
+              {(a.entities?.length ?? 0) > 0 && <p className="mt-5 flex flex-wrap gap-2">{a.entities!.map((e) => { const ent = entities.find((x) => x.slug === e); return ent ? <Link key={e} href={`/topics/${e}`} className="rounded-full border border-gold-400/60 px-3.5 py-1.5 text-sm font-bold text-gold-400 hover:bg-gold-400 hover:text-[#171200]">{ent.label} verdicts</Link> : null; })}</p>}
               <div className="mt-8 flex flex-wrap gap-3">
                 {a.shortUrl && <a href={a.shortUrl} target="_blank" rel="noreferrer" className="rounded-full bg-gold-400 px-6 py-3 font-black text-[#171200] hover:bg-white">▶ Watch the Short</a>}
                 {a.facebookUrl && <a href={a.facebookUrl} target="_blank" rel="noreferrer" className="rounded-full border border-white/30 px-6 py-3 font-black hover:border-gold-400 hover:text-gold-400">Watch on Facebook</a>}
@@ -83,14 +114,14 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
             {a.bodySections?.map((s) => (
               <section key={s.heading} className="mt-12">
                 <h2 className="font-display text-4xl font-black">{s.heading}</h2>
-                {s.paragraphs.map((para) => <p key={para.slice(0,24)} className="mt-5 text-lg leading-[1.75] text-slate-700">{para}</p>)}
+                {s.paragraphs.map((para, pi) => <p key={para.slice(0,24)} className="mt-5 text-lg leading-[1.75] text-slate-700">{linkify(para, `${s.heading}-${pi}`)}</p>)}
                 {s.bullets && <ul className="mt-5 list-disc space-y-2.5 pl-5 text-lg leading-relaxed text-slate-700">{s.bullets.map((b) => <li key={b.slice(0,32)}>{b}</li>)}</ul>}
                 {s.after?.map((para) => <p key={para.slice(0,24)} className="mt-5 text-lg leading-[1.75] text-slate-700">{para}</p>)}
               </section>
             ))}
             <section aria-labelledby="checked" className="mt-14">
               <h2 id="checked" className="font-display text-4xl font-black">{a.bodySections ? "Claim check" : "What we checked"}</h2>
-              {!a.bodySections && a.analysis.map((para) => <p key={para.slice(0,24)} className="mt-5 text-lg leading-[1.75] text-slate-700">{para}</p>)}
+              {!a.bodySections && a.analysis.map((para, pi) => <p key={para.slice(0,24)} className="mt-5 text-lg leading-[1.75] text-slate-700">{linkify(para, `analysis-${pi}`)}</p>)}
               <div className="mt-7 overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-lg">
                 {a.checked.map((c, i) => (
                   <div key={c.claim} className={`grid gap-2 p-7 md:grid-cols-[1fr_1.4fr] md:gap-8 ${i ? "border-t border-slate-100" : ""}`}>
