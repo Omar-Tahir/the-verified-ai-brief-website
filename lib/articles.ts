@@ -20,6 +20,459 @@ export const categories = [
 ];
 export const articles: Article[] = [
 {
+  "slug": "trump-going-to-sign-china-ai-chip-bill-lots-of-problems",
+  "title": "Trump on chip bill: 'can cause lots of problems, but I'm going to sign it'",
+  "headline": "Trump Warned the China Chip Bill 'Can Cause Lots of Problems' — Then Said: 'I'm Going to Sign It'",
+  "description": "Trump said the China AI chip bill 'can cause lots of problems' but 'I'm going to sign it'. Not signed yet; Beijing threatens countermeasures.",
+  "verdict": "CONFIRMED",
+  "verdictLabel": "CONFIRMED stated intent to sign, 24 Dec — bill NOT signed yet at reporting, rare-earth curbs REPORTED only",
+  "date": "2026-12-26",
+  "updated": "2026-12-26",
+  "publishedAt": "2026-12-26T00:30:00+05:00",
+  "updatedAt": "2026-12-26T00:30:00+05:00",
+  "category": "regulation",
+  "categoryLabel": "AI Regulation",
+  "cover": "/assets/trump-signing-chip-bill-cover.jpg",
+  "image": "/assets/landscape/trump-signing-chip-bill.jpg",
+  "imageAlt": "The United States Capitol illuminated at dusk (file photo)",
+  "lede": "Trump warned the China chip bill 'can cause lots of problems' — then said: 'I'm going to sign it.' Congress passed the bill unanimously to choke China's access to advanced AI chips, track exported chips and force allies to match equipment controls. Beijing threatens countermeasures, even as the US-China trade truce was extended six months. At reporting he had not signed yet, and no signing time was given. Guard the elite chips, or risk a trade war?",
+  "keyFacts": [
+    "On 24 December Trump told NBC News by phone: 'I think it's a bill that can cause lots of problems, but I'm going to sign it' — and that he would not veto it.",
+    "Later at Mar-a-Lago he told reporters he would read it shortly before Christmas and sign it, adding that many details are up to the president: 'We want to guard our elite chips, but other chips we want to sell.'",
+    "That reverses his earlier hesitation: on 22 December he answered 'We'll see' and warned the bill could hurt US chip stocks and the economy.",
+    "Congress passed S. 6088 unanimously — House 331–0 on 21 December, Senate by unanimous consent. It was presented to Trump on 21 December; his decision deadline is 1 January.",
+    "If enacted, Congress gets more power over advanced chip exports, exported chips must be tracked against smuggling, and allies including the Netherlands and Japan must match equipment controls — affecting Nvidia, AMD, Broadcom and ASML.",
+    "China's foreign ministry called the bill detrimental and warned of countermeasures if enacted. Rare-earth curbs are reported by Reuters, not confirmed.",
+    "The announcement came as the US-China trade truce was extended by six months, confirmed by China's commerce ministry on 24 December. The bill was not signed yet at reporting."
+  ],
+  "checked": [
+    {
+      "claim": "Trump said he is going to sign the chip bill",
+      "finding": "CONFIRMED — NBC News phone interview, 24 December: 'can cause lots of problems, but I'm going to sign it'; repeated at Mar-a-Lago: 'I'll sign it.'"
+    },
+    {
+      "claim": "Trump reversed his earlier position",
+      "finding": "CONFIRMED — 'We'll see' and stock/trade-war warnings on 22 December gave way to a stated intent to sign on 24 December."
+    },
+    {
+      "claim": "Congress passed the bill unanimously",
+      "finding": "CONFIRMED — House 331–0 on 21 December; Senate unanimous consent. Presented to Trump 21 December, decision due by 1 January."
+    },
+    {
+      "claim": "China threatened countermeasures",
+      "finding": "CONFIRMED — foreign ministry called the legislation detrimental to bilateral ties and warned of resolute countermeasures if enacted."
+    },
+    {
+      "claim": "China will impose rare-earth curbs in reply",
+      "finding": "REPORTED only — Reuters reporting on curbs being weighed; no Chinese decision announced."
+    },
+    {
+      "claim": "The bill is already law",
+      "finding": "REJECTED at reporting — Trump stated intent to sign; he had not signed yet and the White House gave no signing time."
+    }
+  ],
+  "notConfirmed": "When Trump actually signs; whether China imposes rare-earth curbs or any specific countermeasure; and how presidential discretion over which chips may still be sold would be exercised are not established.",
+  "bodySections": [
+    {
+      "heading": "'Lots of problems' — signing anyway",
+      "paragraphs": [
+        "Two days after answering 'We'll see', Trump settled the question in a phone interview with NBC News on 24 December: 'I think it's a bill that can cause lots of problems, but I'm going to sign it.' He added that he would not veto it. Later at Mar-a-Lago he told reporters he would read the legislation shortly before Christmas and sign it, stressing that many details are up to the president — guard the elite chips, sell the others.",
+        "The bill, S. 6088, passed Congress unanimously. If enacted it gives Congress more power over advanced chip exports, requires tracking to prevent smuggling, and compels allies such as the Netherlands and Japan to match controls on chipmaking equipment. Companies in the blast radius include Nvidia, AMD, Broadcom and ASML. None of that was in force at reporting: stated intent is not a signature."
+      ]
+    },
+    {
+      "heading": "Beijing's warning, and the truce",
+      "paragraphs": [
+        "China's foreign ministry denounced the bill as detrimental to bilateral ties and warned of countermeasures if it is enacted. Reuters separately reports Beijing weighing rare-earth export curbs; that remains reported, not confirmed, and no decision has been announced.",
+        "The timing cuts both ways. Washington and Beijing had just extended their trade truce by six months, confirmed by China's commerce ministry on 24 December — so signing tests a truce both sides had just renewed, while a veto would have overridden a unanimous Congress. Trump chose the signature, problems and all."
+      ]
+    }
+  ],
+  "analysis": [
+    "A unanimous Congress usually makes signing a formality; here the president publicly priced the damage first — stocks, the economy, Beijing's reply — and signed up anyway. The real fight now moves to discretion: which chips count as 'elite' and which still sell will decide whether this is a chokehold or a licensing regime with a loud headline."
+  ],
+  "whyItMatters": "If signed, the toughest AI chip controls on China become statute, not executive policy that can be traded away — with chip tracking and allied equipment controls attached. Beijing's threatened countermeasures, against a just-extended six-month truce, decide whether the chip fight stays in semiconductors or spreads to rare earths and the wider economy.",
+  "whatChangesVerdict": "Trump actually signing (or the 1 January deadline passing); a confirmed Chinese countermeasure, rare-earth or otherwise; or the first licensing decisions showing which chips still sell.",
+  "faqs": [
+    {
+      "q": "Has Trump signed the chip bill?",
+      "a": "Not at reporting. On 24 December he said he is going to sign it and would read it shortly before Christmas; no signing time was given. His decision deadline is 1 January."
+    },
+    {
+      "q": "What did Trump say exactly?",
+      "a": "To NBC News: 'I think it's a bill that can cause lots of problems, but I'm going to sign it.' At Mar-a-Lago: 'I'll sign it', with details up to the president — guard elite chips, sell other chips."
+    },
+    {
+      "q": "Did China announce rare-earth curbs?",
+      "a": "No. China's foreign ministry warned of countermeasures if the bill is enacted. Rare-earth curbs are reported by Reuters as being weighed, not confirmed."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "U.S. Congress (Congressional Record)",
+      "title": "S. 6088 Export Controls Modernization Act of 2026 — bill text, 21 December 2026",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8119.htm",
+      "type": "primary",
+      "supports": "Enrolled bill text; unanimous passage",
+      "accessedAt": "2026-12-25",
+      "publishedAt": "2026-12-21"
+    },
+    {
+      "publisher": "Reuters",
+      "title": "Trump to sign chip export controls into law 'soon,' NBC News reports",
+      "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+      "type": "reporting",
+      "supports": "'Lots of problems, but I'm going to sign it' quote; truce extension; allies affected",
+      "accessedAt": "2026-12-25",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "publisher": "Reuters",
+      "title": "What has Trump said on bill passed by Congress to restrict China's access to AI chips?",
+      "url": "https://www.reuters.com/legal/government/what-has-trump-said-bill-passed-by-congress-restrict-chinas-access-ai-chips-2026-12-25/",
+      "type": "reporting",
+      "supports": "24 Dec intent vs 22 Dec hesitation; 1 Jan deadline; Mar-a-Lago quotes",
+      "accessedAt": "2026-12-25",
+      "publishedAt": "2026-12-25"
+    },
+    {
+      "publisher": "CNN",
+      "title": "Trump says he'll sign bill restricting export of advanced chips",
+      "url": "https://www.cnn.com/2026/12/24/politics/trump-chip-bill?cid=external-feeds_iluminar_meta",
+      "type": "reporting",
+      "supports": "Mar-a-Lago remarks; guard elite chips; China countermeasure warning",
+      "accessedAt": "2026-12-25",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "publisher": "Associated Press via WVLT",
+      "title": "Trump to sign bill that restricts China's access to AI chips",
+      "url": "https://www.wvlt.tv/2026/12/25/trump-says-he-will-sign-bill-curbing-chinas-access-advanced-us-computing-chips/",
+      "type": "reporting",
+      "supports": "Unanimous Congress; presidential discretion; truce through July 2027",
+      "accessedAt": "2026-12-25",
+      "publishedAt": "2026-12-25"
+    },
+    {
+      "publisher": "Moneycontrol (Reuters)",
+      "title": "Trump to sign bill tightening China's access to US AI chips, risks fresh trade war with Beijing over rare earths",
+      "url": "https://www.moneycontrol.com/world/trump-to-sign-bill-tightening-china-s-access-to-us-ai-chips-risks-fresh-trade-war-with-beijing-over-rare-earths-article-14111173.html",
+      "type": "reporting",
+      "supports": "No White House signing time; Nvidia/AMD/Broadcom/ASML impact",
+      "accessedAt": "2026-12-25",
+      "publishedAt": "2026-12-25"
+    },
+    {
+      "publisher": "New Straits Times",
+      "title": "Trump says he will not veto US chip export control bill",
+      "url": "https://www.nst.com.my/amp/world/world/2026/12/1605862/trump-says-he-will-not-veto-us-chip-export-control-bill",
+      "type": "reporting",
+      "supports": "'I'm not going to do a veto'; truce extended to 10 July",
+      "accessedAt": "2026-12-25",
+      "publishedAt": "2026-12-25"
+    }
+  ]
+},
+{
+  "slug": "dutch-court-bans-meta-camera-glasses-100000-euros-day",
+  "title": "Dutch court bans Meta camera glasses — €100,000 a day",
+  "headline": "A Dutch Court Banned Meta's Camera Glasses, With Fines of €100,000 a Day. Meta Will Appeal",
+  "description": "Amsterdam judges banned Meta offering camera glasses in the Netherlands: ordinary look, weak recording light, €100,000 a day from 18 January.",
+  "verdict": "CONFIRMED",
+  "verdictLabel": "CONFIRMED interim ruling, Netherlands only — provisional, Meta appealing, per-order penalty cap DEVELOPING",
+  "date": "2026-12-25",
+  "updated": "2026-12-25",
+  "publishedAt": "2026-12-25T20:00:00+05:00",
+  "updatedAt": "2026-12-25T20:00:00+05:00",
+  "category": "lawsuits",
+  "categoryLabel": "AI Lawsuits",
+  "cover": "/assets/meta-glasses-ban-cover.jpg",
+  "image": "/assets/landscape/meta-glasses-ban.jpg",
+  "imageAlt": "Reel cover: Dutch court bans Meta glasses, €100,000 a day fine, gold VERIFIED badge",
+  "lede": "A Dutch court just banned Meta's camera glasses — with fines of 100,000 euros a day. Amsterdam judges ruled the glasses look too ordinary and the recording light too weak, making secret filming too easy. Meta must stop offering them in the Netherlands immediately, and cannot use Dutch residents' recordings to train AI without a legal basis. Penalties from 18 January are capped at 10 million euros in the court's summary. Meta says it will appeal. Privacy protection, or a ban too far?",
+  "keyFacts": [
+    "Interim ruling, Amsterdam District Court, 24 December 2026, in two summary proceedings brought by Consumentenbond and by Offlimits with The Firewall (ECLI:NL:RBAMS:2026:12601 and 12602).",
+    "Meta must stop offering its camera smart glasses — including the listed Ray-Ban and Oakley variants — in the Netherlands with immediate effect.",
+    "Meta may not process recordings of people living in the Netherlands, including to train AI models, without a valid GDPR legal basis.",
+    "The court: the ordinary-glasses look and the limited effectiveness of the recording LED lower the threshold for unnoticed recording; large-scale, structural privacy infringement is sufficiently plausible.",
+    "Penalty: €100,000 a day from 18 January 2027 for non-compliance, capped at €10 million in the court's press summary; whether the cap applies per order is developing.",
+    "Meta says it will appeal, calling the ruling an incorrect assessment of how its products and privacy protections work.",
+    "The ruling is provisional and Netherlands-only: a full merits case remains possible, the orders apply during appeal, and existing owners are not ordered to surrender their glasses. Claims against Luxottica were dismissed."
+  ],
+  "checked": [
+    {
+      "claim": "A Dutch court banned Meta offering camera glasses in the Netherlands",
+      "finding": "CONFIRMED — interim judgments 24 December, Amsterdam District Court, effective immediately, Netherlands only."
+    },
+    {
+      "claim": "Meta cannot use Dutch residents' recordings to train AI",
+      "finding": "CONFIRMED with condition — processing, including AI training, barred without a valid GDPR legal basis."
+    },
+    {
+      "claim": "The design makes secret filming too easy",
+      "finding": "CONFIRMED as the court's reasoning — ordinary look plus inadequate recording LED lowers the threshold for unnoticed recording."
+    },
+    {
+      "claim": "Fines are €100,000 a day capped at €10 million",
+      "finding": "CONFIRMED core — from 18 January 2027, €10 million cap in the court summary; per-order application of the cap is DEVELOPING, so no higher total is claimed."
+    },
+    {
+      "claim": "Meta will appeal",
+      "finding": "CONFIRMED — Meta: ruling based on 'an incorrect assessment of how our products and privacy protections work'."
+    },
+    {
+      "claim": "Meta glasses are now banned worldwide and owners must hand them in",
+      "finding": "REJECTED — Netherlands offering only; no surrender order; provisional ruling, full merits case still possible."
+    }
+  ],
+  "notConfirmed": "Whether the €10 million penalty cap applies once or per order; the outcome of Meta's appeal or any full merits trial; how Meta separates Dutch residents' recordings in practice; and media reports of hundreds of women secretly filmed, cited by the court, are reported counts, not proven figures.",
+  "bodySections": [
+    {
+      "heading": "Too ordinary, light too weak",
+      "paragraphs": [
+        "The cases were brought by Dutch consumer association Consumentenbond and digital-rights foundations Offlimits and The Firewall. On 24 December the Amsterdam District Court's interim judge sided with them: it is sufficiently plausible the glasses are used to record others unnoticed, and that this can lead to large-scale, structural infringement of private life.",
+        "The reasoning is about design, not just misuse. Glasses that resemble ordinary eyewear, with a recording LED of limited effectiveness, lower the threshold for unnoticed filming — and force everyone else to wonder whether any normal-looking pair is a camera. Individual users remain liable for unlawful filming, the court said, but Meta is responsible for offering the glasses without sufficiently effective safeguards."
+      ]
+    },
+    {
+      "heading": "Sales stop now, penalties in January",
+      "paragraphs": [
+        "Meta must stop offering the glasses in the Netherlands immediately, and may not process recordings of people living there — including for AI training — without a valid GDPR legal basis; the court found it implausible that recorded bystanders always consent, and Meta had not identified another basis. Non-compliance from 18 January 2027 costs €100,000 a day, capped at €10 million in the court's summary. Claims against eyewear partner Luxottica were dismissed as insufficiently substantiated.",
+        "Meta says it fundamentally disagrees and will appeal. The ruling is provisional — a full trial on the merits remains possible — but it is enforceable while the appeal runs, and it stops at the Dutch border: no worldwide ban, no order for existing owners to surrender their glasses."
+      ]
+    }
+  ],
+  "analysis": [
+    "Most privacy fights are about what a company does with data; this one is about what a product looks like. By treating an ordinary appearance and a weak warning light as the violation, the court shifts responsibility from the person secretly filming to the company that made secrecy easy — reasoning built on European privacy law that other courts can now borrow."
+  ],
+  "whyItMatters": "Camera glasses only work commercially if they look like normal glasses — exactly what this ruling penalises. If the reasoning survives appeal, every maker of discreet recording wearables in Europe faces the same question: how does a bystander who never bought your product consent to being filmed, and to feeding your AI training?",
+  "whatChangesVerdict": "Meta's appeal or a full merits judgment; Meta showing a valid GDPR basis for processing Dutch recordings; clarification of the penalty cap; or another European court adopting — or rejecting — the design reasoning.",
+  "faqs": [
+    {
+      "q": "Are Meta glasses banned everywhere now?",
+      "a": "No. The interim ruling covers offering the glasses in the Netherlands only. It is provisional, Meta will appeal, and a full merits case remains possible."
+    },
+    {
+      "q": "What are the fines?",
+      "a": "€100,000 a day from 18 January 2027 if Meta does not comply, capped at €10 million in the court's press summary. Whether the cap applies per order is still developing."
+    },
+    {
+      "q": "Can Meta still train AI on Dutch recordings?",
+      "a": "Not without a valid GDPR legal basis. The court barred processing recordings of people living in the Netherlands, including for AI training, on that condition."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Amsterdam District Court (Rechtspraak)",
+      "title": "Verkoop Meta-bril in Nederland verboden — court press summary, ECLI:NL:RBAMS:2026:12601/12602",
+      "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
+      "type": "court",
+      "supports": "Immediate offering ban; GDPR processing ban; €100k/day from 18 Jan 2027, €10m cap; Luxottica claims dismissed",
+      "accessedAt": "2026-12-25",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "publisher": "Al Jazeera",
+      "title": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
+      "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears",
+      "type": "reporting",
+      "supports": "Interim ruling; AI-training bar; Meta appeal quote",
+      "accessedAt": "2026-12-25",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "publisher": "CNN",
+      "title": "Dutch court orders Meta to stop selling smart glasses over privacy infringement",
+      "url": "https://www.cnn.com/2026/12/24/europe/dutch-court-meta-smart-glasses-intl?cid=external-feeds_iluminar_meta",
+      "type": "reporting",
+      "supports": "Record without knowledge or consent; penalty terms; claimants",
+      "accessedAt": "2026-12-25",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "publisher": "Engadget",
+      "title": "The Netherlands bans sales of Meta's smart glasses over privacy concerns",
+      "url": "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/",
+      "type": "reporting",
+      "supports": "Meta statement in full; Dutch watchdog background",
+      "accessedAt": "2026-12-25",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "publisher": "Straits Times (Reuters)",
+      "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
+      "url": "https://www.straitstimes.com/world/europe/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands",
+      "type": "reporting",
+      "supports": "Covert filming threat; EssilorLuxottica claims dismissed",
+      "accessedAt": "2026-12-25",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "publisher": "The Register",
+      "title": "Dutch court bans Meta 'pervert glasses'",
+      "url": "https://tollbit.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437",
+      "type": "reporting",
+      "supports": "Preliminary injunction effective immediately; appeal does not pause it",
+      "accessedAt": "2026-12-25",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "publisher": "TSN",
+      "title": "Meta Smart Glasses: Amsterdam Court Bans Dutch Sales",
+      "url": "https://tsnmedia.org/amsterdam-court-meta-glasses-ban/",
+      "type": "reporting",
+      "supports": "Court release detail; provisional status; Meta statement via BBC",
+      "accessedAt": "2026-12-25",
+      "publishedAt": "2026-12-24"
+    }
+  ]
+},
+{
+  "slug": "sam-altman-government-cap-ai-smarter-than-people",
+  "title": "Altman: AI is smarter than people — government must cap it",
+  "headline": "Sam Altman Says AI Is Now Smarter Than People in Some Ways — and Wants the Government to Cap It",
+  "description": "Sam Altman proposed a federal agency to cap frontier AI: capability limits, safety cases, inspections. Proposal only — no agency exists yet.",
+  "verdict": "CONFIRMED",
+  "verdictLabel": "CONFIRMED proposal in Altman's own post — NOT law, no agency exists, Congress would have to create it",
+  "date": "2026-12-25",
+  "updated": "2026-12-25",
+  "publishedAt": "2026-12-25T13:00:00+05:00",
+  "updatedAt": "2026-12-25T13:00:00+05:00",
+  "category": "regulation",
+  "categoryLabel": "AI Regulation",
+  "cover": "/assets/altman-cap-ai-cover.jpg",
+  "image": "/assets/landscape/altman-cap-ai.jpg",
+  "imageAlt": "Reel cover: Altman wants a cap on AI, gold VERIFIED badge",
+  "lede": "Sam Altman says AI is now smarter than people in some important ways — and wants the government to cap it. The OpenAI chief proposed a federal agency watching only the handful of labs building systems capable of catastrophic harm. It would set capability limits, demand safety cases and inspect development. Eventually, Altman says, it must limit how smart AI can be relative to people. Proposal only — Congress has not created it. Should government cap AI intelligence?",
+  "keyFacts": [
+    "In a post on X on 23 December 2026, Altman wrote: 'Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.'",
+    "He proposes a federal agency with a dual mandate: protect people from serious AI harms, and ensure abundant access to the technology and its benefits.",
+    "Scope is narrow: exclusively the handful of companies developing the most advanced systems, and only systems reasonably capable of causing catastrophic harm.",
+    "The agency would set common capability limits, require safety cases to advance beyond them, and inspect development at regulated companies, with safeguards for evaluator objectivity and accountability.",
+    "Eventually, Altman says, it will have to limit how smart AI can be relative to people so people stay in control — limits that can rise as human capability increases.",
+    "He wants a national framework over state-by-state rules, and eventually international standards led by the agency.",
+    "Altman says OpenAI has voluntarily slowed its capability improvements for safety — his claim, in his post. No government has agreed to the agency; it does not exist."
+  ],
+  "checked": [
+    {
+      "claim": "Altman said models are smarter than people in some important ways",
+      "finding": "CONFIRMED — his 23 December post, quoted verbatim across independent reports."
+    },
+    {
+      "claim": "He proposed a federal agency with a dual mandate",
+      "finding": "CONFIRMED — protect from serious harms plus abundant access; five principles listed in the post."
+    },
+    {
+      "claim": "It would watch only a handful of frontier labs",
+      "finding": "CONFIRMED — exclusively the most advanced developers, only systems reasonably capable of catastrophic harm."
+    },
+    {
+      "claim": "Capability limits, safety cases and inspections",
+      "finding": "CONFIRMED — common limits, safety-case requirements to exceed them, inspection of development with safeguards."
+    },
+    {
+      "claim": "Eventually a cap on how smart AI can be relative to people",
+      "finding": "CONFIRMED as his proposal — limits rising over time as human capability increases."
+    },
+    {
+      "claim": "The government has agreed and AI is now capped",
+      "finding": "REJECTED — proposal only. No agency, bill or cap exists; Congress would have to create it."
+    }
+  ],
+  "notConfirmed": "Any government response, bill, sponsor, budget or timeline; how 'how smart relative to people' would be measured; and Altman's claim that OpenAI substantially slowed capability improvement, which is his assertion, not independently verified here.",
+  "bodySections": [
+    {
+      "heading": "Five principles, one ceiling",
+      "paragraphs": [
+        "Altman's 23 December post opens with the claim that frames everything else: models are now smarter than people in some important ways, a qualitative shift requiring federal attention. His answer is a new federal agency with a dual mandate — protect people from serious harms while ensuring abundant access to AI's benefits.",
+        "The five principles keep it narrow and then radical. Narrow: only the handful of companies building the most advanced systems, only systems reasonably capable of catastrophic harm, under common capability limits with safety cases required to go beyond them, and inspectors able to examine development. Radical: eventually the agency must place limits on how smart AI can be relative to people, so people stay in control of the future — a ceiling that rises as human capability does. A national framework beats state-by-state rules, he argues, and the agency should eventually lead international standards."
+      ]
+    },
+    {
+      "heading": "A proposal, not a policy",
+      "paragraphs": [
+        "Nothing in the post creates anything. There is no bill, no agency and no cap; Congress would have to legislate, and no government agreement has been reported. Altman also says OpenAI has, on its own initiative, substantially slowed the rate of its capability improvement to focus on safety — his claim, labelled as such.",
+        "That makes the post a negotiating position from the head of a lab the agency would regulate: shared standards and predictability for the frontier, in exchange for inspections and an eventual intelligence ceiling. Whether rivals, Congress or other governments accept that trade is the open question."
+      ]
+    }
+  ],
+  "analysis": [
+    "The striking move is not asking for regulation — Altman has done that before — it is naming the end state: a legal ceiling on machine intelligence relative to humans. That converts AI safety from product rules into a permanent question of who sets the limit, how it is measured, and whether a cap in one country simply hands the lead to another."
+  ],
+  "whyItMatters": "If anything like this agency were created, frontier AI development would need government permission to pass capability limits, with inspectors inside the labs — and eventually a statutory answer to how smart AI is allowed to get. Even as a proposal, it shifts the debate from whether to regulate frontier models to who holds the ceiling.",
+  "whatChangesVerdict": "A bill or administration response adopting the agency idea; rival labs endorsing or rejecting inspections and a ceiling; or a concrete proposal for measuring intelligence relative to people.",
+  "faqs": [
+    {
+      "q": "Is AI capped now?",
+      "a": "No. Altman proposed an agency that would eventually limit how smart AI can be relative to people. No agency, law or cap exists; Congress would have to create it."
+    },
+    {
+      "q": "Who would the agency regulate?",
+      "a": "Only the handful of companies developing the most advanced AI systems, and only systems reasonably capable of causing catastrophic harm, under Altman's five principles."
+    },
+    {
+      "q": "What exactly did Altman say?",
+      "a": "'Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.' The post is dated 23 December 2026."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Sam Altman (@sama) on X, via TechCrunch",
+      "title": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government'",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "type": "primary",
+      "supports": "Primary post quoted: smarter than people, capability limits, eventual ceiling",
+      "accessedAt": "2026-12-25",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "publisher": "Moneycontrol",
+      "title": "Sam Altman wants US to cap AI capabilities, proposes new federal regulator",
+      "url": "https://www.moneycontrol.com/news/business/sam-altman-wants-us-to-cap-ai-capabilities-proposes-new-federal-regulator-14110478.html",
+      "type": "reporting",
+      "supports": "Five principles in full; dual mandate; inspections",
+      "accessedAt": "2026-12-25",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "publisher": "Business Standard",
+      "title": "'Models surpass humans': Sam Altman seeks federal agency to regulate AI",
+      "url": "https://www.business-standard.com/technology/artificial-intelligence/sam-altman-dual-mandate-federal-ai-agency-models-humans-superintelligence-126122400149_1.html",
+      "type": "reporting",
+      "supports": "Dual mandate; national framework over state rules",
+      "accessedAt": "2026-12-25",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "publisher": "Gadgets 360",
+      "title": "Sam Altman Says OpenAI Slowed AI Development for Safety, Calls for Federal Oversight",
+      "url": "https://www.gadgets360.com/ai/news/sam-altman-says-openai-slowed-ai-development-for-safety-calls-for-federal-oversight-12507199/amp",
+      "type": "reporting",
+      "supports": "Voluntarily slowed claim, in Altman's own words",
+      "accessedAt": "2026-12-25",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "publisher": "Times of India",
+      "title": "Sam Altman makes an 'urgent call' to the US government; wants a Federal Agency",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/sam-altman-makes-an-urgent-call-to-the-us-government-wants-a-federal-agency-to-stop-what-till-months-back-he-said-is-openais-goal-as-a-company/articleshow/137003416.cms",
+      "type": "reporting",
+      "supports": "Eventual intelligence limits; not a permanent ban on superintelligence",
+      "accessedAt": "2026-12-25",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "publisher": "Economic Times",
+      "title": "'Urgent moment for AI': OpenAI CEO Altman proposes a federal agency to place 'limits on how smart AI can be'",
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/urgent-moment-for-ai-openai-ceo-altman-proposes-a-federal-agency-to-place-limits-on-how-smart-ai-can-be/articleshow/137001293.cms",
+      "type": "reporting",
+      "supports": "Five principles cross-check; international standards",
+      "accessedAt": "2026-12-25",
+      "publishedAt": "2026-12-24"
+    }
+  ]
+},
+{
   "slug": "congress-331-0-china-ai-chip-bill-trump-well-see",
   "title": "Congress 331–0 on China AI chips — Trump: 'We'll see'",
   "headline": "Congress Voted 331–0 to Choke China's AI Chips. Trump Answered: 'We'll See'",
@@ -3877,6 +4330,9 @@ export const articles: Article[] = [
 ];
 // Real credited photos (Wikimedia Commons / White House) + reel covers, Omar-approved 2026-12-19.
 const photoMap: Record<string, { cover: string; photos: ArticlePhoto[] }> = {
+  "trump-going-to-sign-china-ai-chip-bill-lots-of-problems": { cover: "/assets/trump-signing-chip-bill-cover.jpg", photos: [{ src: "/assets/photos/trump-signing-chip-bill.jpg", alt: "The United States Capitol illuminated at dusk", caption: "The United States Capitol in Washington (file photo). Trump said he will sign the unanimous chip bill; at reporting he had not signed yet.", credit: "Photo: Architect of the Capitol, public domain, via Wikimedia Commons" }] },
+  "dutch-court-bans-meta-camera-glasses-100000-euros-day": { cover: "/assets/meta-glasses-ban-cover.jpg", photos: [{ src: "/assets/photos/meta-glasses-ban.jpg", alt: "Entrance sign to Meta Platforms headquarters in Menlo Park, California", caption: "The entrance to Meta Platforms headquarters in Menlo Park, California (file photo). An Amsterdam court banned Meta offering camera glasses in the Netherlands; Meta will appeal.", credit: "Photo: LPS.1, CC0, via Wikimedia Commons" }] },
+  "sam-altman-government-cap-ai-smarter-than-people": { cover: "/assets/altman-cap-ai-cover.jpg", photos: [{ src: "/assets/photos/altman-cap-ai.jpg", alt: "The Pioneer Building in San Francisco, which housed OpenAI offices when photographed in 2019", caption: "The Pioneer Building in San Francisco, which housed OpenAI offices when photographed in 2019 (file photo). Altman's federal agency is a proposal only.", credit: "Photo: HaeB, CC BY-SA 4.0, via Wikimedia Commons" }] },
   "congress-331-0-china-ai-chip-bill-trump-well-see": { cover: "/assets/congress-331-0-chip-bill-cover.jpg", photos: [{ src: "/assets/photos/congress-331-0-chip-bill.jpg", alt: "The United States Capitol illuminated at dusk", caption: "The United States Capitol in Washington (file photo). Congress passed S. 6088 by 331-0 in the House; the bill is not law yet.", credit: "Photo: Architect of the Capitol, public domain, via Wikimedia Commons" }] },
   "metr-anthropic-861-simulated-rogue-attacks-zero-flagged": { cover: "/assets/metr-anthropic-861-cover.jpg", photos: [{ src: "/assets/photos/metr-anthropic-861.jpg", alt: "Inside Anthropic's San Francisco offices during a 2024 visit", caption: "Inside Anthropic's San Francisco offices in October 2024 (file photo). METR's 861 attacks were simulated; no agent actually went rogue.", credit: "Photo: Alecsandra Dragoi / DSIT, Open Government Licence, via Wikimedia Commons" }] },
   "beijing-court-ai-layoff-unlawful-tester-gao": { cover: "/assets/beijing-court-ai-layoff-cover.jpg", photos: [{ src: "/assets/photos/beijing-court-ai-layoff.jpg", alt: "A judge's gavel in a courtroom", caption: "A courtroom gavel (illustrative photo). A Beijing appeal court ruled tester Gao's AI-linked dismissal unlawful; her contract continues.", credit: "Photo: Joe Gratz, CC0, via Wikimedia Commons" }] },
