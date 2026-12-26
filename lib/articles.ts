@@ -20,6 +20,452 @@ export const categories = [
 ];
 export const articles: Article[] = [
 {
+  "slug": "endava-1300-fewer-staff-hiring-ai-skills",
+  "title": "Endava: 1,300 fewer staff while hiring for AI",
+  "headline": "Endava Targets at Least 1,300 Fewer Staff by June 2027 — While Hiring for AI",
+  "description": "Endava targets at least 1,300 fewer staff net by June 2027 versus March 2026, after 2,300 reductions and 1,500 AI-native hires.",
+  "verdict": "CONFIRMED",
+  "verdictLabel": "CONFIRMED net headcount target in Endava's own filing — not a single round of 1,300 layoffs, and not 1,300 jobs cut solely because of AI",
+  "date": "2026-12-27",
+  "updated": "2026-12-27",
+  "publishedAt": "2026-12-27T00:30:00+05:00",
+  "updatedAt": "2026-12-27T00:30:00+05:00",
+  "category": "jobs",
+  "categoryLabel": "AI Jobs",
+  "cover": "/assets/endava-1300-cover.jpg",
+  "image": "/assets/landscape/endava-1300.jpg",
+  "imageAlt": "Reel cover: Endava 1,300 fewer staff while hiring for AI, net target by June 2027, gold VERIFIED badge",
+  "lede": "Endava wants at least 1,300 fewer staff — while hiring for AI. The London tech firm targets that net reduction by June 2027, versus March 2026 — it is not a single round of 1,300 layoffs. It already reduced staffing by about 2,300 but hired 1,500 people with AI-native skills, leaving it about 800 smaller. Interim CEO Rob Machin says AI is fundamentally changing the work and how it is delivered. Is AI replacing jobs, or replacing skills?",
+  "keyFacts": [
+    "Endava's Form 6-K of 22 December 2026 targets a net headcount reduction of at least 1,300 employees by the end of fiscal 2027, compared with 31 March 2026. Fiscal 2027 ends in June 2027.",
+    "From 31 March to 30 November 2026 the company reduced staffing by approximately 2,300 while hiring approximately 1,500 people with skills for its AI-native strategy — a net reduction of about 800.",
+    "The baseline is 11,225 employees at 31 March 2026, per Endava's Q3 fiscal 2026 results.",
+    "The plan rebalances the global delivery workforce for client needs and the AI-native strategy, through targeted reductions, selective hiring and higher utilisation. No country exit is intended.",
+    "Interim CEO Rob Machin: 'AI is fundamentally changing both the work we do and how we deliver it.' Upskilling, reskilling and selective new expertise are part of the plan.",
+    "The composition of the roughly 2,300 reductions — layoffs, attrition or other exits — is not disclosed, and no WARN filing under Endava's name was found as of 23 December.",
+    "The same announcement covered a smaller, extended revolving credit facility (£287.7 million to June 2028) and a substantially completed fiscal-2026 restatement, with revenue adjustments of about 2–4% of fiscal 2025 revenue."
+  ],
+  "checked": [
+    {
+      "claim": "Endava announced 1,300 layoffs",
+      "finding": "REJECTED as framed — 1,300 is a target for net headcount reduction by June 2027 versus March 2026, in the company's own 6-K. It is not a newly announced round of 1,300 layoffs."
+    },
+    {
+      "claim": "Endava cut 1,300 jobs because of AI",
+      "finding": "REJECTED — AI is named alongside client needs, cost and restructuring. One AI-layoffs register counts 0 of the 1,300 as cleanly AI-attributed."
+    },
+    {
+      "claim": "Staffing fell by about 2,300 while 1,500 AI-native hires joined",
+      "finding": "CONFIRMED — both figures, and the resulting net reduction of about 800, are in the 6-K and the Business Wire release for 31 March to 30 November 2026."
+    },
+    {
+      "claim": "The 2,300 were layoffs",
+      "finding": "NOT CONFIRMED — Endava says 'reduced staffing'; the split between layoffs, attrition and other exits is not disclosed."
+    },
+    {
+      "claim": "AI is changing Endava's work",
+      "finding": "CONFIRMED as the company's stated rationale — Machin's quote is in the primary release; how much of the reduction AI caused is not quantified."
+    }
+  ],
+  "notConfirmed": "Which countries and roles the remaining net reduction affects, any severance terms, and how the roughly 2,300 reductions split between layoffs and attrition are not disclosed. The remaining gap to the target is roughly 500 net by arithmetic from the 800 already achieved — an inference, not a company statement.",
+  "bodySections": [
+    {
+      "heading": "A net target, not a layoff round",
+      "paragraphs": [
+        "The headline number needs its qualifier. Endava's Business Optimization Plan, filed on Form 6-K on 22 December, targets 'a net headcount reduction of at least 1,300 employees by the end of fiscal 2027 compared to March 31, 2026'. Endava's fiscal year ends on 30 June, so the deadline is June 2027, measured against a baseline of 11,225 employees.",
+        "Most of the movement has already happened in both directions. Between 31 March and 30 November 2026, Endava reduced staffing by approximately 2,300 people while hiring approximately 1,500 with the skills its AI-native strategy needs — about 800 smaller net. Calling that '1,300 layoffs' would be wrong twice: the 1,300 is net and future-dated, and the 2,300 is not disclosed as layoffs."
+      ]
+    },
+    {
+      "heading": "Hiring for AI while shrinking",
+      "paragraphs": [
+        "The filing frames the plan as rebalancing the global delivery workforce for clients' needs and the AI-native strategy: targeted reductions, selective hiring and higher utilisation, with no country exit intended. Machin says AI is fundamentally changing both the work and how it is delivered, and the release pairs reductions with upskilling and reskilling.",
+        "That pairing is the story. Endava is not simply automating 1,300 roles away; it is swapping skills at scale — out with roughly 2,300, in with 1,500 AI-native hires — and planning to end at least 1,300 smaller than it started. The announcement also extended its revolving credit facility, at a smaller £287.7 million, to June 2028, alongside a substantially completed restatement."
+      ]
+    }
+  ],
+  "analysis": [
+    "Endava is a clean test of the 'AI replaces skills, not just jobs' claim because both sides of the swap are in one filing. A firm can shrink by 1,300 net while hiring 1,500 people — the pain lands on whoever holds the old skill set, and the filing does not say who they are, where they are, or how many were pushed versus left."
+  ],
+  "whyItMatters": "Tech-services firms sell people's hours, so AI-native delivery changes both headcount and the skills worth hiring. If Endava's pattern — large reductions, large AI hiring, smaller net workforce — repeats across the sector, the jobs question is less 'how many roles vanish' and more 'whose skills stop being bought'.",
+  "whatChangesVerdict": "Endava disclosing the composition, countries or roles of the reductions; a WARN or equivalent filing; or fiscal-2027 results showing whether the 1,300 net target was met and how much AI hiring continued.",
+  "faqs": [
+    {
+      "q": "Is Endava laying off 1,300 people?",
+      "a": "No — not as announced. 1,300 is a target for net headcount reduction by June 2027 versus March 2026. Staffing already fell about 2,300 while 1,500 AI-native hires joined, for a net reduction of about 800."
+    },
+    {
+      "q": "Did AI cause the cuts?",
+      "a": "AI is part of the stated rationale — an AI-native strategy and changing client needs — alongside cost and restructuring. Endava does not attribute a specific number of reductions to AI."
+    },
+    {
+      "q": "How big is Endava?",
+      "a": "Headcount was 11,225 at 31 March 2026, the baseline for the 1,300 net target."
+    },
+    {
+      "q": "When is the deadline?",
+      "a": "The end of fiscal 2027. Endava's fiscal year ends 30 June, so June 2027."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Endava plc (Form 6-K)",
+      "title": "Business Optimization Plan filing, 22 December 2026",
+      "url": "https://investors.endava.com/sec-filings/content/0001193125-26-506141/d67726d6k.htm",
+      "type": "primary",
+      "supports": "Net reduction target of at least 1,300 by end of fiscal 2027 vs 31 March 2026; 2,300 reduced, 1,500 AI-native hires, net about 800",
+      "accessedAt": "2026-12-26",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "publisher": "Endava via Business Wire",
+      "title": "Endava Secures Lender Commitments to Extend Revolving Credit Facility and Provides Business Updates",
+      "url": "https://www.businesswire.com/news/home/20261222243609/en/Endava-Secures-Lender-Commitments-to-Extend-Revolving-Credit-Facility-and-Provides-Business-Updates",
+      "type": "company",
+      "supports": "Same figures; Machin quote on AI changing the work; upskilling and selective hiring",
+      "accessedAt": "2026-12-26",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "publisher": "Endava plc",
+      "title": "Third Quarter Fiscal Year 2026 results, 21 May 2026",
+      "url": "https://d1io3yog0oux5.cloudfront.net/_ed494694c473ac52b9aa70bed34b1a0b/endava/news/2026-05-21_Endava_Announces_Third_Quarter_Fiscal_Year_2026_120.pdf",
+      "type": "company",
+      "supports": "Baseline headcount 11,225 at 31 March 2026",
+      "accessedAt": "2026-12-26",
+      "publishedAt": "2026-05-21"
+    },
+    {
+      "publisher": "TipRanks / TheFly",
+      "title": "Endava targets net headcount reduction of at least 1,300 employees by FY27 end",
+      "url": "https://www.tipranks.com/news/the-fly/endava-targets-net-headcount-reduction-of-at-least-1300-employees-by-fy27-end-thefly-news",
+      "type": "reporting",
+      "supports": "Same net target and 2,300 / 1,500 / about 800 figures",
+      "accessedAt": "2026-12-26",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "publisher": "Pulse2",
+      "title": "Endava secures lender commitment to extend revolving credit facility to June 2028",
+      "url": "https://pulse2.com/endava-secures-lender-commitment-to-extend-revolving-credit-facility-to-june-2028/",
+      "type": "reporting",
+      "supports": "Same figures, Machin quote, no country exit",
+      "accessedAt": "2026-12-26",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "publisher": "US Layoff Radar",
+      "title": "Endava net headcount reduction 1,300 — correction and context",
+      "url": "https://uslayoffradar.com/news/2026-12-23-endava-net-headcount-reduction-1300",
+      "type": "reporting",
+      "supports": "Net target, not a new layoff round; 2,300 composition undisclosed; no WARN filing found",
+      "accessedAt": "2026-12-26",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "publisher": "AI Layoffs register",
+      "title": "Endava company entry, updated 24 December 2026",
+      "url": "https://ailayoffs.org/companies/endava",
+      "type": "data",
+      "supports": "Mixed attribution: AI alongside cost and restructuring; 0 of 1,300 cleanly AI-attributed",
+      "accessedAt": "2026-12-26",
+      "publishedAt": "2026-12-24"
+    }
+  ]
+},
+{
+  "slug": "meta-82tb-pirated-books-authors-allege",
+  "title": "Authors allege Meta uploaded 82TB of pirated books",
+  "headline": "Authors Allege Meta Uploaded 82TB of Pirated Books. No Court Has Ruled Yet",
+  "description": "Authors allege Meta shared over 82TB of pirated books via BitTorrent to train Llama. No answer yet, and no court finding at all.",
+  "verdict": "DEVELOPING",
+  "verdictLabel": "ALLEGED in court filings — no court finding, Meta has not answered this motion; training fair-use ruling did not decide distribution",
+  "date": "2026-12-26",
+  "updated": "2026-12-26",
+  "publishedAt": "2026-12-26T20:00:00+05:00",
+  "updatedAt": "2026-12-26T20:00:00+05:00",
+  "category": "lawsuits",
+  "categoryLabel": "AI Lawsuits",
+  "cover": "/assets/meta-82tb-cover.jpg",
+  "image": "/assets/landscape/meta-82tb.jpg",
+  "imageAlt": "Reel cover: Meta uploaded 82TB of pirated books, authors allege, red ALLEGED badge, no court finding yet",
+  "lede": "Authors say Meta didn't just download pirated books — it allegedly uploaded 82 terabytes of them. Court filings allege over 27.5 million copies downloaded, about 25 million torrented to train Llama, using over 2,000 Amazon servers. Meta has not answered yet, and no judge has ruled this true. Training was fair use last year — is sharing the books different?",
+  "keyFacts": [
+    "In Kadrey v. Meta Platforms, Inc. (3:23-cv-03417-VC, Northern District of California), plaintiffs refiled a motion for summary judgment and partial reconsideration on 23 December 2026 with fewer redactions (Docket 911; first lodged 16 December as Docket 897).",
+    "The filing alleges Meta downloaded over 27.5 million pirated copies and torrented about 25 million of them between October 2022 and June 2024 to train Llama.",
+    "It alleges over 82 terabytes were distributed to other BitTorrent users, including 782 copies of the plaintiffs' 49 books shared and 273 downloaded.",
+    "Reporting on the filing says roughly 70 terabytes allegedly went out from April to June 2024 using over 2,000 Amazon (AWS) machines; one expert figure is about 82 TiB uploaded and 333 TiB downloaded — TiB and TB are not the same unit.",
+    "In June 2025 the judge ruled training Llama on the authors' books was fair use, but left the distribution claim open.",
+    "Meta has not answered this motion. Its response is due 12 January 2027, with a hearing on 25 February 2027.",
+    "Meta's earlier position, per reports, is that sharing is part and parcel of downloading, or fair use. No court has found the 82TB allegation true."
+  ],
+  "checked": [
+    {
+      "claim": "Meta uploaded 82TB of pirated books",
+      "finding": "ALLEGED — claimed in the plaintiffs' 23 December filing (Docket 911), with expert figures reported around 82 TB/TiB. No court finding; Meta has not answered this motion."
+    },
+    {
+      "claim": "27.5 million copies were torrented",
+      "finding": "CORRECTED from early summaries — the primary filing says over 27.5 million copies downloaded and about 25 million torrented, October 2022 to June 2024."
+    },
+    {
+      "claim": "Over 2,000 Amazon servers were used",
+      "finding": "ALLEGED — reported from the filing, tied to roughly 70TB allegedly distributed April to June 2024."
+    },
+    {
+      "claim": "Training on the books was ruled fair use",
+      "finding": "CONFIRMED for training — June 2025 ruling. It did not decide whether distributing the books to torrent users was lawful; that claim was left open."
+    },
+    {
+      "claim": "Meta has admitted or been found liable for sharing",
+      "finding": "REJECTED — no admission and no ruling on distribution. Response due 12 January 2027, hearing 25 February 2027."
+    }
+  ],
+  "notConfirmed": "Whether Meta in fact distributed 82TB, whether any sharing was intentional seeding or an automatic part of torrent downloading, and whether distribution is fair use are all undecided. The exact unit matters too: reports mix 82 TB and about 82 TiB.",
+  "bodySections": [
+    {
+      "heading": "Downloaded, then allegedly shared",
+      "paragraphs": [
+        "The authors in Kadrey v. Meta, including Sarah Silverman and Ta-Nehisi Coates, refiled their motion on 23 December with fewer redactions. The primary filing alleges Meta downloaded over 27.5 million pirated copies, torrenting about 25 million between October 2022 and June 2024, and distributed over 82 terabytes to other BitTorrent users — including, it says, 782 copies of the plaintiffs' own 49 books shared and 273 downloaded.",
+        "BitTorrent works by sharing pieces of a file with other users while downloading, which is why the legal fight is over what that sharing means. Reporting on the filing puts roughly 70 terabytes of the alleged distribution in April to June 2024 alone, using over 2,000 Amazon servers. Those are allegations with expert estimates behind them, not findings."
+      ]
+    },
+    {
+      "heading": "Fair use for training, open for sharing",
+      "paragraphs": [
+        "In June 2025 the judge ruled that training Llama on the authors' books was fair use — a major win for Meta — but left the distribution claim open. This motion asks the court to decide that remaining piece, and to reconsider part of the earlier ruling.",
+        "Meta has not answered yet. Its earlier position, as reported, is that sharing is part and parcel of the download process, or itself fair use. The response is due 12 January 2027 and a hearing is set for 25 February 2027. Until then, 'Meta uploaded 82TB' is something authors allege, in a filing anyone can read — not something a court has ruled."
+      ]
+    }
+  ],
+  "analysis": [
+    "The training question and the sharing question split cleanly, and only one has been answered. Even if learning from pirated books is fair use, handing copies to other torrent users looks much more like ordinary distribution — which is why plaintiffs are pressing it and why Meta's 'part and parcel of downloading' argument will carry the case."
+  ],
+  "whyItMatters": "Every AI lab that torrented training data faces the same exposure: downloading may be defended as fair use, but seeding pirated works to the public could be infringement with statutory damages per work. The February hearing could set the line for the whole industry.",
+  "whatChangesVerdict": "Meta's 12 January 2027 response; the 25 February 2027 hearing and any ruling on distribution or reconsideration; or evidence that separates automatic torrent sharing from deliberate seeding.",
+  "faqs": [
+    {
+      "q": "Did Meta upload 82TB of pirated books?",
+      "a": "Authors allege so in a 23 December 2026 court filing. No judge has ruled it true, and Meta has not answered this motion yet."
+    },
+    {
+      "q": "How many books are involved?",
+      "a": "The filing alleges over 27.5 million pirated copies downloaded and about 25 million torrented, including 782 copies of the plaintiffs' 49 books shared."
+    },
+    {
+      "q": "Wasn't training already ruled fair use?",
+      "a": "Yes, in June 2025, for training Llama on the authors' books. The court left the separate distribution claim open; that is what this motion targets."
+    },
+    {
+      "q": "What happens next?",
+      "a": "Meta's response is due 12 January 2027, with a hearing on 25 February 2027."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Kadrey v. Meta Platforms, Inc. (N.D. Cal.)",
+      "title": "Plaintiffs' Motion for Summary Judgment and Partial Reconsideration, Docket 911, refiled 23 December 2026",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.415175/gov.uscourts.cand.415175.911.0.pdf",
+      "type": "court",
+      "supports": "Alleges 27.5M+ copies downloaded, about 25M torrented, over 82TB distributed, 782 copies of plaintiffs' 49 books shared",
+      "accessedAt": "2026-12-26",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "publisher": "BetaNews",
+      "title": "Meta pirated-books lawsuit over Llama training",
+      "url": "https://betanews.com/article/meta-pirated-books-lawsuit-llama/",
+      "type": "reporting",
+      "supports": "82.7TB alleged, about 70TB April–June 2024 via 2,000+ AWS machines, response 12 January, hearing 25 February 2027, June 2025 fair-use ruling left distribution open",
+      "accessedAt": "2026-12-26"
+    },
+    {
+      "publisher": "TorrentFreak",
+      "title": "Meta answered Anna's Archive's call for seeders, rightsholders say",
+      "url": "https://torrentfreak.com/meta-answered-annas-archives-call-for-seeders-rightsholders-say/",
+      "type": "reporting",
+      "supports": "Publishers' expert about 82 TiB up and 333 TiB down, 2,000+ AWS servers; TiB differs from TB",
+      "accessedAt": "2026-12-26"
+    },
+    {
+      "publisher": "The Press Abides",
+      "title": "Meta seeded pirated books via BitTorrent, reconsideration motion",
+      "url": "https://thepressabides.com/news/meta-seeded-pirated-books-bittorrent-reconsideration/",
+      "type": "reporting",
+      "supports": "Coverage of the refiled motion and seeding allegation",
+      "accessedAt": "2026-12-26"
+    },
+    {
+      "publisher": "The Benchmarque",
+      "title": "Meta, Anna's Archive and the 82 TiB seeding allegation in the Llama fair-use case",
+      "url": "https://thebenchmarque.com/articles/2026-12-21-meta-annas-archive-82-tib-seeding-lawsuit-llama-fair-use-audit",
+      "type": "reporting",
+      "supports": "Analysis of the seeding allegation against the fair-use ruling",
+      "accessedAt": "2026-12-26",
+      "publishedAt": "2026-12-21"
+    },
+    {
+      "publisher": "Nacionale",
+      "title": "Did Meta share pirated books? The Anna's Archive lawsuit and the 82 TiB seeding claim",
+      "url": "https://www.nacionale.com/en/articles/did-meta-share-pirated-books-annas-archive-lawsuit-82-tib-seeding-what-it-means",
+      "type": "reporting",
+      "supports": "Explainer on the allegation and what it means",
+      "accessedAt": "2026-12-26"
+    }
+  ]
+},
+{
+  "slug": "new-york-data-center-law-1-million-per-megawatt",
+  "title": "New York charges hyperscale AI data centres $1M per megawatt",
+  "headline": "New York's Data Centre Law Charges $1 Million per Megawatt — With Hearings Before Permits",
+  "description": "New York signed a data centre law: hyperscale sites pay at least $1M per megawatt to host communities, with hearings before permits.",
+  "verdict": "CONFIRMED",
+  "verdictLabel": "CONFIRMED signed law announced 24 December 2026 — $1M per megawatt applies to hyperscale sites of 36MW and up; final chapter-amendment text still to be voted in January",
+  "date": "2026-12-26",
+  "updated": "2026-12-26",
+  "publishedAt": "2026-12-26T13:00:00+05:00",
+  "updatedAt": "2026-12-26T13:00:00+05:00",
+  "category": "regulation",
+  "categoryLabel": "AI Regulation",
+  "cover": "/assets/ny-data-center-law-cover.jpg",
+  "image": "/assets/landscape/ny-data-center-law.jpg",
+  "imageAlt": "Reel cover: New York charges AI $1M per megawatt, 100MW campus equals $100 million, gold VERIFIED badge",
+  "lede": "New York just put a price on hyperscale AI data centres: $1 million per megawatt. A 100-megawatt campus owes host communities at least $100 million, plus two public hearings and a binding benefits deal before permits. Sites of 20MW and up also lose state sales-tax breaks and discounted hydropower, and must reach 70% renewable energy by 2040. The freeze on hyperscale builds extends through 2027, sponsors say — with the final chapter-amendment text still to be voted in January. Should every town charge AI this rent, or will builders just leave?",
+  "keyFacts": [
+    "Governor Kathy Hochul signed the Responsible Data Center Development Act (S.10642/A.11560), sponsored by Senator Kristen Gonzalez and Assemblymember Didi Barrett; announced 24 December 2026 after signing late on 23 December, before a midnight deadline.",
+    "Hyperscale sites of 36MW and up must give notice, hold at least two public hearings per host community, and sign a legally binding community benefits agreement before state DEC permits.",
+    "Those sites must put at least $1 million per megawatt into a community investment fund — so a 100MW campus owes at least $100 million.",
+    "Sites of 20MW and up lose state sales-tax breaks and discounted NYPA hydropower and incentives, and must reach 70% renewable energy by 2040.",
+    "The moratorium on hyperscale builds runs until six months after the state's generic environmental impact statement (GEIS) is completed. Sponsors describe that as extending the freeze through the end of 2027; the governor's release gives no fixed calendar end date.",
+    "The definition of hyperscale drops to 36MW — roughly 22,000 homes' worth of power — from 50MW in an earlier executive order.",
+    "A chapter amendment agreed as a compromise still has to be voted on in the January session, so the final statutory language was unpublished at signing. Hospitals and schools are exempt."
+  ],
+  "checked": [
+    {
+      "claim": "New York charges AI data centres $1M per megawatt",
+      "finding": "CONFIRMED with scope — at least $1M per megawatt into a community investment fund, for hyperscale sites of 36MW and up, per the governor's release. A 100MW campus means at least $100 million."
+    },
+    {
+      "claim": "Two public hearings and a binding deal come before permits",
+      "finding": "CONFIRMED — at least two hearings per host community and a legally binding benefits agreement before DEC permits for 36MW-plus sites."
+    },
+    {
+      "claim": "Big sites lose tax breaks",
+      "finding": "CONFIRMED as state breaks — sites of 20MW and up lose state sales-tax breaks and discounted NYPA hydropower and incentives, and face 70% renewable energy by 2040."
+    },
+    {
+      "claim": "The freeze runs through 2027",
+      "finding": "SPONSORS' DESCRIPTION — Gonzalez says the moratorium extends to the end of 2027, but the legal trigger is GEIS completion plus six months, with no fixed date in the release."
+    },
+    {
+      "claim": "The law is final as signed",
+      "finding": "NOT YET — a chapter amendment still needs a January vote and its text was unpublished at signing, so details can still move."
+    }
+  ],
+  "notConfirmed": "The final chapter-amendment language, the GEIS completion date that sets the moratorium's actual end, and how builders respond — pay, shrink below thresholds, or build in other states — are not established.",
+  "bodySections": [
+    {
+      "heading": "$1 million per megawatt, hearings first",
+      "paragraphs": [
+        "New York's Responsible Data Center Development Act, signed by Governor Hochul and announced on 24 December, is built in two tiers. At 20MW and up, a data centre loses state sales-tax breaks and discounted hydropower from the New York Power Authority, and must reach 70% renewable energy by 2040. At 36MW and up — the new definition of hyperscale, down from 50MW — the community terms kick in: notice, at least two public hearings per host community, a legally binding benefits agreement before the Department of Environmental Conservation issues permits, and at least $1 million per megawatt into a community investment fund.",
+        "The arithmetic is the headline: a 100MW campus owes its host communities at least $100 million before it builds. Sponsors Kristen Gonzalez and Didi Barrett call the package the nation's strongest data centre protections, and 36MW is roughly the power draw of 22,000 homes."
+      ]
+    },
+    {
+      "heading": "A freeze with a moving end date",
+      "paragraphs": [
+        "The moratorium on hyperscale builds extends to six months after the state completes its generic environmental impact statement. Gonzalez describes that as running to the end of 2027, and reporting puts the GEIS completion around July — but the governor's release sets no fixed calendar date, so 'through 2027' is the sponsors' reading, not a date in the law.",
+        "There is one more caveat: the signing came with a chapter-amendment compromise whose text was unpublished and still needs a vote in the January session. The structure above is confirmed; final wording can still shift. Hospitals and schools are exempt from the regime."
+      ]
+    }
+  ],
+  "analysis": [
+    "New York is pricing the externalities instead of just pausing them: community money per megawatt, hearings with a binding deal, no state tax breaks, and a renewable deadline. The thresholds invite gaming — expect proposals sized at 35MW — and the January chapter amendment decides how much of this survives contact with Albany."
+  ],
+  "whyItMatters": "Data centre fights are now local fights over power bills, water and land. New York's per-megawatt charge gives every other state and town a template — and builders a reason to test whether $1M per megawatt is rent worth paying or a signal to build elsewhere.",
+  "whatChangesVerdict": "The January chapter-amendment vote and its published text; the GEIS completion date that fixes the moratorium's end; and the first 36MW-plus applications showing whether builders pay, shrink or leave.",
+  "faqs": [
+    {
+      "q": "Does every data centre pay $1M per megawatt?",
+      "a": "No. The charge applies to hyperscale sites of 36MW and up, as at least $1 million per megawatt into a community investment fund. A 100MW campus owes at least $100 million."
+    },
+    {
+      "q": "What happens at 20MW?",
+      "a": "Sites of 20MW and up lose state sales-tax breaks and discounted NYPA hydropower and incentives, and must reach 70% renewable energy by 2040."
+    },
+    {
+      "q": "How long is the freeze on hyperscale builds?",
+      "a": "Until six months after the state completes its generic environmental impact statement. Sponsors say that runs through the end of 2027; the release gives no fixed date."
+    },
+    {
+      "q": "Is the law final?",
+      "a": "Signed and announced on 24 December 2026, but a chapter amendment still needs a January vote and its text was unpublished at signing."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Office of Governor Kathy Hochul",
+      "title": "Governor Hochul Signs Nation's Strongest Data Center Protections into Law",
+      "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law",
+      "type": "primary",
+      "supports": "20MW tier: 70% renewable by 2040, ends state sales-tax breaks, no discounted hydropower; 36MW tier: notice, two hearings, binding benefits deal, at least $1M per megawatt; moratorium to GEIS plus six months",
+      "accessedAt": "2026-12-26",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "publisher": "RealtyWire",
+      "title": "New York data center law and moratorium",
+      "url": "https://realtywire.com/new-york-data-center-law-moratorium/",
+      "type": "reporting",
+      "supports": "S.10642/A.11560, both thresholds, 100MW equals at least $100M, sponsors say through end of 2027, chapter amendment",
+      "accessedAt": "2026-12-26",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "publisher": "North Country Public Radio",
+      "title": "Hochul cuts deal to sign data center moratorium bill",
+      "url": "https://www.northcountrypublicradio.org/news/npr/g-s297-105165/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill",
+      "type": "reporting",
+      "supports": "Signed just before midnight deadline late 23 December, January chapter changes, 36MW about 22,000 homes, GEIS expected July",
+      "accessedAt": "2026-12-26"
+    },
+    {
+      "publisher": "ServerNewsHub",
+      "title": "New York data center law, Hochul, December 2026",
+      "url": "https://servernewshub.com/new-york-data-center-law-hochul-december-2026/",
+      "type": "reporting",
+      "supports": "Two-tier structure, $1M per megawatt floor, moratorium GEIS plus six months, sponsors through 2027",
+      "accessedAt": "2026-12-26",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "publisher": "Seeking Alpha via TradingView",
+      "title": "New York governor signs bill to extend data center moratorium through end of 2027",
+      "url": "https://www.tradingview.com/news/seekingalpha:a3e09cb27094b:0-n-y-governor-signs-bill-to-extend-data-center-moratorium-through-end-of-2027/",
+      "type": "reporting",
+      "supports": "Moratorium for 36MW-plus through end of 2027 per sponsors, 70% renewable 2040, at least $1M per megawatt",
+      "accessedAt": "2026-12-26",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "publisher": "Build.inc",
+      "title": "New York S.10642 data center power permit law",
+      "url": "https://build.inc/insights/new-york-s-10642-data-center-power-permit-law",
+      "type": "reporting",
+      "supports": "S.10642/A.11560 summary, 36MW down from 50MW executive order, no GEIS completion date in release",
+      "accessedAt": "2026-12-26"
+    },
+    {
+      "publisher": "TheTechSignal",
+      "title": "New York: Hochul signs data center moratorium extension, hyperscale 2027",
+      "url": "https://thetechsignal.com/signal/new-york-hochul-signs-data-center-moratorium-extension-hyperscale-2027",
+      "type": "reporting",
+      "supports": "Signed late 23 December, announced 24 December, chapter-amendment text unpublished, January vote",
+      "accessedAt": "2026-12-26"
+    }
+  ]
+},
+{
   "slug": "trump-going-to-sign-china-ai-chip-bill-lots-of-problems",
   "title": "Trump on chip bill: 'can cause lots of problems, but I'm going to sign it'",
   "headline": "Trump Warned the China Chip Bill 'Can Cause Lots of Problems' — Then Said: 'I'm Going to Sign It'",
@@ -4366,6 +4812,9 @@ export const articles: Article[] = [
 ];
 // Real credited photos (Wikimedia Commons / White House) + reel covers, Omar-approved 2026-12-19.
 const photoMap: Record<string, { cover: string; photos: ArticlePhoto[] }> = {
+  "endava-1300-fewer-staff-hiring-ai-skills": { cover: "/assets/endava-1300-cover.jpg", photos: [{ src: "/assets/photos/endava-1300.jpg", alt: "HSBC Tower and One Canada Square at Canary Wharf, London", caption: "Office towers at Canary Wharf, London (illustrative photo, not Endava premises). Endava targets at least 1,300 fewer staff net by June 2027 while hiring for AI.", credit: "Photo: Acabashi, CC BY-SA 4.0, via Wikimedia Commons" }] },
+  "meta-82tb-pirated-books-authors-allege": { cover: "/assets/meta-82tb-cover.jpg", photos: [{ src: "/assets/photos/meta-82tb.jpg", alt: "Entrance sign to Meta Platforms headquarters in Menlo Park, California", caption: "The entrance to Meta Platforms headquarters in Menlo Park, California (file photo). Authors allege Meta distributed over 82TB of pirated books; no court has ruled.", credit: "Photo: LPS.1, CC0, via Wikimedia Commons" }] },
+  "new-york-data-center-law-1-million-per-megawatt": { cover: "/assets/ny-data-center-law-cover.jpg", photos: [{ src: "/assets/photos/ny-data-center-law.jpg", alt: "Rows of server racks inside a data centre", caption: "Server racks inside a data centre (illustrative photo). New York now charges hyperscale sites at least $1 million per megawatt for host communities.", credit: "Photo: Tony Webster, CC BY, via Wikimedia Commons" }] },
   "trump-going-to-sign-china-ai-chip-bill-lots-of-problems": { cover: "/assets/trump-signing-chip-bill-cover.jpg", photos: [{ src: "/assets/photos/trump-signing-chip-bill.jpg", alt: "The United States Capitol illuminated at dusk", caption: "The United States Capitol in Washington (file photo). Trump said he will sign the unanimous chip bill; at reporting he had not signed yet.", credit: "Photo: Architect of the Capitol, public domain, via Wikimedia Commons" }] },
   "dutch-court-bans-meta-camera-glasses-100000-euros-day": { cover: "/assets/meta-glasses-ban-cover.jpg", photos: [{ src: "/assets/photos/meta-glasses-ban.jpg", alt: "Entrance sign to Meta Platforms headquarters in Menlo Park, California", caption: "The entrance to Meta Platforms headquarters in Menlo Park, California (file photo). An Amsterdam court banned Meta offering camera glasses in the Netherlands; Meta will appeal.", credit: "Photo: LPS.1, CC0, via Wikimedia Commons" }] },
   "sam-altman-government-cap-ai-smarter-than-people": { cover: "/assets/altman-cap-ai-cover.jpg", photos: [{ src: "/assets/photos/altman-cap-ai.jpg", alt: "The Pioneer Building in San Francisco, which housed OpenAI offices when photographed in 2019", caption: "The Pioneer Building in San Francisco, which housed OpenAI offices when photographed in 2019 (file photo). Altman's federal agency is a proposal only.", credit: "Photo: HaeB, CC BY-SA 4.0, via Wikimedia Commons" }] },
@@ -4415,6 +4864,9 @@ for (const [slug, src] of Object.entries(primaryFixes)) {
 }
 // Search-led SEO titles (entity + action + number), separate from viral H1/title.
 const seoTitles: Record<string, string> = {
+  "endava-1300-fewer-staff-hiring-ai-skills": "Endava 1,300 Fewer Staff Target, 1,500 AI Hires",
+  "meta-82tb-pirated-books-authors-allege": "Meta 82TB Pirated Books Allegation: Kadrey Filing",
+  "new-york-data-center-law-1-million-per-megawatt": "New York Data Center Law: $1M per Megawatt Charge",
   "trump-going-to-sign-china-ai-chip-bill-lots-of-problems": "Trump to Sign China AI Chip Bill Despite Problems",
   "dutch-court-bans-meta-camera-glasses-100000-euros-day": "Dutch Court Bans Meta Glasses: €100,000 a Day",
   "sam-altman-government-cap-ai-smarter-than-people": "Sam Altman: Government Must Cap AI Smarter Than People",
@@ -4458,6 +4910,7 @@ export const entities: { slug: string; label: string; blurb: string }[] = [
   { slug: "ai-lawsuits", label: "AI lawsuits", blurb: "AI court cases we have verified: who sued whom, what is alleged, and what a court has actually decided." },
 ];
 const entityMap: Record<string, string[]> = {
+  "meta-82tb-pirated-books-authors-allege": ["meta","ai-lawsuits"],
   "trump-going-to-sign-china-ai-chip-bill-lots-of-problems": ["trump","china","nvidia"],
   "dutch-court-bans-meta-camera-glasses-100000-euros-day": ["meta"],
   "sam-altman-government-cap-ai-smarter-than-people": ["openai"],
