@@ -4908,6 +4908,9 @@ export const entities: { slug: string; label: string; blurb: string }[] = [
   { slug: "anthropic", label: "Anthropic", blurb: "Verdicts involving Anthropic and Claude — safety tests and copyright lawsuits checked against filings and reports." },
   { slug: "china", label: "China", blurb: "Verdicts involving China and AI — chip controls, court rulings and countermeasure threats, confirmed vs reported." },
   { slug: "ai-lawsuits", label: "AI lawsuits", blurb: "AI court cases we have verified: who sued whom, what is alleged, and what a court has actually decided." },
+  { slug: "ai-jobs", label: "AI jobs", blurb: "Verdicts on AI and work: layoffs, hiring, strikes and workplace rules checked against primary documents." },
+  { slug: "ai-regulation", label: "AI regulation", blurb: "Verdicts on AI laws and regulators: what was signed, proposed or merely claimed, with primary sources first." },
+  { slug: "ai-cheating", label: "AI cheating", blurb: "Verdicts on AI cheating in exams and education: bans, traps and penalties checked claim by claim." },
 ];
 const entityMap: Record<string, string[]> = {
   "meta-82tb-pirated-books-authors-allege": ["meta","ai-lawsuits"],
@@ -4933,6 +4936,17 @@ const entityMap: Record<string, string[]> = {
   "turin-judge-chatgpt-rulings": ["openai"],
   "characterai-chats-sale": ["google","ai-lawsuits"],
   "jensen-huang-one-dollar-salary": ["nvidia"],
+  "endava-1300-fewer-staff-hiring-ai-skills": ["ai-jobs"],
+  "new-york-data-center-law-1-million-per-megawatt": ["ai-regulation"],
+  "korea-university-professor-trap-120-students-ai-cheating": ["ai-cheating"],
+  "ukg-frontline-workers-58-percent-gen-z-quit-ai": ["ai-jobs"],
+  "hsbc-bans-ai-agents-41-million-accounts": ["ai-regulation"],
+  "eu-quality-jobs-act-ai-firing-ban-48-million": ["ai-jobs","ai-regulation"],
+  "uk-facial-age-ai-children-consent": ["ai-regulation"],
+  "kaiser-nurses-strike-ai-december-21": ["ai-jobs"],
+  "ai-bill-of-rights-framework": ["ai-regulation","trump"],
+  "ai-agent-degree": ["ai-cheating"],
+  "korea-ai-exam-ban": ["ai-cheating","ai-regulation"],
 };
 for (const a of articles) { a.seoTitle = seoTitles[a.slug] ?? a.title; a.entities = entityMap[a.slug] ?? []; }
 // Meta description with verdict prefix, capped at 165 chars total.
@@ -4973,6 +4987,7 @@ for (const a of articles) {
   const rootPub = (s: Source) => s.publisher.toLowerCase().replace(/ via .*/, "").replace(/ \(.*\)/, "").trim();
   const reportingRoots = a.sources.filter((s) => s.type === "reporting").map(rootPub);
   for (const r of new Set(reportingRoots)) if (reportingRoots.filter((x) => x === r).length > 2) throw new Error(`${a.slug}: >2 reporting sources from same publisher (${r}) — syndication is not independence`);
+  if (!a.entities?.length) throw new Error(`${a.slug}: no topic hub — every article needs topic chips/internal links`);
   if (!a.seoTitle || a.seoTitle.length > 60) throw new Error(`${a.slug}: seoTitle missing or >60 chars`);
   const md = metaDescription(a); if (md.length > 165 || md.length < 100) throw new Error(`${a.slug}: final meta description ${md.length} chars, outside 100-165`);
   const pub = a.publishedAt ?? `${a.date}T00:00:00+05:00`;

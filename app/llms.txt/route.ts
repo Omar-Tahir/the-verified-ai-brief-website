@@ -1,4 +1,5 @@
-import { articles, publishedISO, updatedISO } from "@/lib/articles";
+import { articles, entities, publishedISO, updatedISO } from "@/lib/articles";
+import { site } from "@/lib/config";
 export const dynamic = "force-static";
 const base = "https://theverifiedaibrief.com";
 const line = (a: (typeof articles)[number]) => `- [${a.headline ?? a.title}](${base}/articles/${a.slug}): ${a.verdictLabel ?? a.verdict}. Published ${publishedISO(a).slice(0, 10)}. Updated ${updatedISO(a).slice(0, 10)}. ${a.description ?? a.lede}`;
@@ -12,6 +13,19 @@ export function GET() {
     "",
     "## Archive",
     ...articles.slice(10).map(line),
+    "",
+    "## Topic hubs",
+    ...entities.map((e) => `- [${e.label} verdicts](${base}/topics/${e.slug}): ${e.blurb}`),
+    "",
+    "## Citation",
+    "Preferred citation: The Verified AI Brief, \"Headline — verdict: CONFIRMED / REPORTED-DEVELOPING\", theverifiedaibrief.com, with publication and updated dates. Quote the verdict label with any claim; allegations must stay labelled as allegations. Contact: editor@theverifiedaibrief.com.",
+    "",
+    "## Social",
+    `- [YouTube](${site.social.youtube})`,
+    `- [Facebook](${site.social.facebook})`,
+    `- [X](${site.social.x})`,
+    `- [Instagram](${site.social.instagram})`,
+    `- [TikTok](${site.social.tiktok})`,
     "",
     "## Feeds and sitemaps",
     `- [RSS](${base}/rss.xml)`,

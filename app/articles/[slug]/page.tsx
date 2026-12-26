@@ -23,7 +23,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 // Link first mentions of hub entities inside body copy to /topics/<slug>.
 const entityLinks: [RegExp, string][] = [
   [/\bOpenAI\b/, "/topics/openai"], [/\bMeta\b/, "/topics/meta"], [/\bTrump\b/, "/topics/trump"],
-  [/\bGoogle\b/, "/topics/google"], [/\bNvidia\b/, "/topics/nvidia"], [/\bAnthropic\b/, "/topics/anthropic"],
+  [/\bGoogle\b/, "/topics/google"], [/\bNvidia\b/, "/topics/nvidia"], [/\bAnthropic\b/, "/topics/anthropic"], [/\bChina\b/, "/topics/china"],
 ];
 function linkify(text: string, keyPrefix: string) {
   for (const [re, href] of entityLinks) {
@@ -36,7 +36,7 @@ function linkify(text: string, keyPrefix: string) {
 }
 export default async function ArticlePage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params; const a = getArticle(slug); if (!a) notFound();
-  const related = [...articles.filter((x) => x.slug !== a.slug && x.category === a.category), ...articles.filter((x) => x.slug !== a.slug && x.category !== a.category)].slice(0, 6);
+  const related = articles.filter((x) => x.slug !== a.slug).map((x) => ({ x, score: (x.entities?.filter((e) => a.entities?.includes(e)).length ?? 0) * 2 + (x.category === a.category ? 1 : 0) })).sort((m, n) => n.score - m.score).slice(0, 6).map((r) => r.x);
   const articleCorrections = corrections.filter((c) => c.slug === a.slug);
   const schema = { "@context": "https://schema.org", "@type": "NewsArticle", headline: a.headline ?? a.title, description: a.description ?? a.lede,
     datePublished: publishedISO(a), dateModified: updatedISO(a), image: [`https://theverifiedaibrief.com${a.image}`],
@@ -81,7 +81,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
               <div className="mt-6"><Badge verdict={a.verdict} /></div>
               <h1 className="font-display mt-5 text-[clamp(32px,4.5vw,52px)] leading-[0.98] font-black">{a.headline ?? a.title}</h1>
               <p className="mt-6 max-w-3xl text-xl leading-relaxed text-slate-300">{a.lede}</p>
-              <p className="mt-7 text-sm font-bold tracking-wide text-slate-400 uppercase">By The Verified AI Brief Editorial · <time dateTime={publishedISO(a)}>{formatDate(a.date)}</time> · Updated <time dateTime={updatedISO(a)}>{formatDate(a.updated)}</time> · {readMins(a)} min read</p>
+              <p className="mt-7 text-sm font-bold tracking-wide text-slate-400 uppercase">By <Link href="/masthead#omar" className="underline decoration-gold-400 decoration-2 underline-offset-4 hover:text-gold-400">Omar — Founder</Link> · Verification: <Link href="/masthead#elias-grant-nexus" className="underline decoration-gold-400 decoration-2 underline-offset-4 hover:text-gold-400">Elias Grant (Nexus) — AI Verification Editor</Link> · <time dateTime={publishedISO(a)}>{formatDate(a.date)}</time> · Updated <time dateTime={updatedISO(a)}>{formatDate(a.updated)}</time> · {readMins(a)} min read</p>
               {(a.entities?.length ?? 0) > 0 && <p className="mt-5 flex flex-wrap gap-2">{a.entities!.map((e) => { const ent = entities.find((x) => x.slug === e); return ent ? <Link key={e} href={`/topics/${e}`} className="rounded-full border border-gold-400/60 px-3.5 py-1.5 text-sm font-bold text-gold-400 hover:bg-gold-400 hover:text-[#171200]">{ent.label} verdicts</Link> : null; })}</p>}
               <div className="mt-8 flex flex-wrap gap-3">
                 {a.shortUrl && <a href={a.shortUrl} target="_blank" rel="noreferrer" className="rounded-full bg-gold-400 px-6 py-3 font-black text-[#171200] hover:bg-white">▶ Watch the Short</a>}
