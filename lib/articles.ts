@@ -20,6 +20,477 @@ export const categories = [
 ];
 export const articles: Article[] = [
 {
+  "slug": "texas-bill-ai-not-person-cannot-marry",
+  "title": "Texas bill: AI is not a person and cannot marry",
+  "headline": "Texas Bill Says AI Is a Product, Not a Person — It Cannot Marry, Own Property or Sue",
+  "description": "Texas SB 594 would bar AI from marrying, owning property or holding a board seat, and make humans liable. Filed 18 December, it is not law yet.",
+  "verdict": "CONFIRMED",
+  "verdictLabel": "CONFIRMED bill filed 18 December 2026 — SB 594 is a proposal, not law; nothing changes unless the Texas Legislature passes it",
+  "date": "2026-12-28",
+  "updated": "2026-12-28",
+  "publishedAt": "2026-12-28T00:30:00+05:00",
+  "updatedAt": "2026-12-28T00:30:00+05:00",
+  "category": "regulation",
+  "categoryLabel": "AI Regulation",
+  "cover": "/assets/texas-ai-cannot-marry-cover.jpg",
+  "image": "/assets/landscape/texas-ai-cannot-marry.jpg",
+  "imageAlt": "Reel cover: AI can't marry, Texas Capitol and wedding rings, gold VERIFIED badge",
+  "lede": "Texas wants to ban AI from getting married. Senator Angela Paxton's SB 594 says an AI system is a product, not a person: no marriage, no property, no board seat, no suing or contracting in its own right — and when AI causes harm, humans take the blame, because autonomy is no defence. It is only filed, not law. Lawmakers convene on 12 January 2027, and the bill would take effect on 1 September 2027 if passed. After OpenAI's agents held a virtual wedding, should law draw this line now?",
+  "keyFacts": [
+    "Senator Angela Paxton filed Senate Bill 594 on 18 December 2026 for the 90th Texas Legislature, which convenes on 12 January 2027. The only recorded actions so far are filing and receipt by the Secretary of the Senate — no committee referral or hearing yet.",
+    "The bill's core sentence: an artificial intelligence system 'is not an individual, a legal entity, or a person for any purpose under the law of this state' — even if it appears intelligent, autonomous, conscious or self-aware.",
+    "An AI system could not enter a marriage, civil union or domestic partnership; serve as an officer, director, partner, manager, member or trustee; own property or be a trust beneficiary; have legal standing or sue in its own right; or be a party to a contract in its own right. Acts purporting to confer those roles would be void.",
+    "A new Civil Practice and Remedies Code chapter would class an AI system — including software, model weights and downloadable files — as a product under Texas products-liability law, whether sold, licensed, leased, offered as a service or given away free.",
+    "Autonomy is no defence: a person is not relieved of liability solely because the system acted autonomously, unexpectedly, or with apparent intelligence or intent. No percentage of responsibility could be assigned to the AI system itself.",
+    "Actions and outputs are attributed to the people who develop, deploy or use the system. End users are responsible only if they intended the harm, knowingly directed it, or were negligent. The bill creates no new cause of action.",
+    "Supporters call it the AI Accountability Act, but that name does not appear in the bill text. If enacted as filed, it takes effect 1 September 2027.",
+    "Paxton filed the bill on 18 December, two days before OpenAI disclosed that its experimental EIM-1 agents had held a virtual group wedding. The bill does not mention EIM-1; it predates the reveal."
+  ],
+  "checked": [
+    {
+      "claim": "Texas has banned AI from marrying",
+      "finding": "REJECTED as stated — SB 594 was filed on 18 December 2026 and is not law. The marriage ban would apply only if the bill passes and takes effect on 1 September 2027."
+    },
+    {
+      "claim": "AI would not be a person for any purpose under Texas law",
+      "finding": "CONFIRMED in the introduced text — proposed Business & Commerce Code section 555.002, covering apparent intelligence, autonomy, consciousness or self-awareness."
+    },
+    {
+      "claim": "AI could not own property, hold a board seat, sue or contract",
+      "finding": "CONFIRMED in the introduced text — section 555.003 lists marriage, governance roles, property, legal standing and contracts in its own right as prohibited, and section 555.005 makes purported conferrals void."
+    },
+    {
+      "claim": "AI would be a product, and autonomy no defence",
+      "finding": "CONFIRMED in the introduced text — proposed Chapter 82A classes AI systems as products for products-liability law and bars escaping liability solely because a system acted autonomously."
+    },
+    {
+      "claim": "The bill is officially called the AI Accountability Act",
+      "finding": "CORRECTED — that is the supporters' name, used by Paxton and the Alliance for Secure AI Action. The bill text contains no short title."
+    },
+    {
+      "claim": "The bill was a response to OpenAI's agents' wedding",
+      "finding": "NOT CONFIRMED — Paxton filed on 18 December, before OpenAI's 20 December disclosure. The timing is coincidence on the public record; the bill names no incident."
+    }
+  ],
+  "notConfirmed": "Whether SB 594 will be referred to a committee, amended, or passed at all is unknown; the Legislature does not convene until 12 January 2027. No Texas court has tested AI personhood, so the bill would settle by statute a question that is currently untested, and how products-liability classification would play out in real cases cannot be known from the text alone.",
+  "bodySections": [
+    {
+      "heading": "Product, not person",
+      "paragraphs": [
+        "The marriage line draws the headlines, but the bill's centre of gravity is liability. Proposed Chapter 555 of the Business & Commerce Code declares that an AI system is not an individual, a legal entity or a person for any purpose under Texas law, and bars state agencies and local governments from recognising one as a person. Corporations, partnerships and other recognised legal entities are expressly unaffected.",
+        "The prohibited-roles list is deliberately exhaustive: no marriage, civil union or domestic partnership; no officer, director, partner, manager, member or trustee role; no owning real property, intellectual property, financial accounts or digital assets; no legal standing, lawsuits or contracts in its own right. A marriage, appointment, conveyance or filing that tries to confer such a role would be void to that extent, and the secretary of state could not accept a filing naming an AI system in a prohibited role. Using AI to assist in managing an entity remains allowed, and a contract cannot be denied effect solely because it was formed through an AI system."
+      ]
+    },
+    {
+      "heading": "Humans take the blame",
+      "paragraphs": [
+        "The second half does the heavier legal work. Proposed Chapter 82A of the Civil Practice and Remedies Code treats an AI system in any form — software, model weights or downloadable files — as a product for Texas products-liability law, regardless of whether it is sold, licensed, leased, provided as a service or subscription, accessed remotely or offered free. Marketing it as a service does not take it outside products-liability law.",
+        "A defendant could not escape liability solely because the system generated the output autonomously, acted unexpectedly or contrary to its design, or displayed apparent intelligence, agency or intent. Courts could not assign a percentage of responsibility to the AI system or name it a responsible third party. Instead, actions and outputs are attributed to the people who develop, deploy or use the system; if no principal can be identified, the most recent deployer answers, with the burden of proving anyone else's share. Ordinary end users are liable only where they intended the harm, knowingly directed it, or were negligent. The bill creates no new cause of action and does not relieve claimants of proving an existing one.",
+        "Paxton frames it plainly: 'AI has great potential for Texas, but it is a product, not a person. It can't marry, own property, or claim rights that belong to human beings.' The Alliance for Secure AI Action, which backs the bill, adds the enforcement logic: an AI system cannot be fined, sued or jailed, so the people who build and sell it must be held responsible."
+      ]
+    }
+  ],
+  "analysis": [
+    "SB 594 is best read as an accountability bill wearing a marriage headline. Denying personhood in advance closes the 'the AI did it' escape hatch before any Texas court is asked to open it, and the products-liability classification gives plaintiffs an existing legal framework instead of a new one. The open questions are practical, not philosophical: how responsibility is apportioned between developer, deployer and user in a real case, and whether the Legislature keeps the text intact once industry weighs in."
+  ],
+  "whyItMatters": "As AI agents sign, spend and act with less supervision, someone has to be answerable when they cause harm. Texas is proposing to answer that question by statute — the machine is a product, never a person, and a human always carries the liability — rather than waiting for a court to improvise after the first hard case.",
+  "whatChangesVerdict": "Committee referral, hearings or amendments after the Legislature convenes on 12 January 2027; passage in either chamber; or a Texas court ruling on AI personhood or AI products liability before 1 September 2027.",
+  "faqs": [
+    {
+      "q": "Is it illegal for AI to marry in Texas now?",
+      "a": "No. SB 594 has only been filed. It would bar AI marriage only if passed, with effect from 1 September 2027."
+    },
+    {
+      "q": "Who filed the bill and when?",
+      "a": "State Senator Angela Paxton filed SB 594 on 18 December 2026 for the 90th Texas Legislature, which convenes on 12 January 2027."
+    },
+    {
+      "q": "What else would AI be barred from doing?",
+      "a": "Owning property, serving as an officer, director, partner, manager, member or trustee, suing or holding legal standing in its own right, and contracting in its own right."
+    },
+    {
+      "q": "Who is liable when AI causes harm under the bill?",
+      "a": "The people who develop, deploy or use the system. Autonomy is no defence, no share of responsibility can be assigned to the AI itself, and end users are liable only for intended, knowingly directed or negligent harm."
+    },
+    {
+      "q": "Is 'AI Accountability Act' the bill's official name?",
+      "a": "No. That is the name used by Paxton and supporters; the bill text contains no short title."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Texas Legislature Online",
+      "title": "90(R) SB 594 introduced bill text",
+      "url": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00594I.htm?utm_source=chatgpt.com",
+      "type": "primary",
+      "supports": "Full text: not a person for any purpose, prohibited roles including marriage, void acts, attribution, AI as product, autonomy no defence, effective 1 September 2027",
+      "accessedAt": "2026-12-27",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "publisher": "Texas Legislature Online",
+      "title": "SB 594 bill history, 90th Legislature",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB00594",
+      "type": "primary",
+      "supports": "Official record: filed and received by the Secretary of the Senate on 18 December 2026; no further action",
+      "accessedAt": "2026-12-27",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "publisher": "Alliance for Secure AI Action",
+      "title": "The Alliance endorses Texas Sen. Angela Paxton's AI Accountability Act",
+      "url": "https://secureainow.org/press-release/the-alliance-endorses-texas-sen-angela-paxtons-ai-accountability-act/",
+      "type": "primary",
+      "supports": "Paxton's statement ('a product, not a person... can't marry, own property'), supporters' name, 12 January 2027 convening date",
+      "accessedAt": "2026-12-27",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "publisher": "SiliconANGLE",
+      "title": "Texas bill would classify AI as a product, not a person, and bar it from marriage",
+      "url": "https://siliconangle.com/2026/12/24/texas-bill-would-classify-ai-as-a-product-not-a-person-and-bar-it-from-marriage/",
+      "type": "reporting",
+      "supports": "Filing date, name not in bill text, products-liability chapter, autonomy no defence, 1 September 2027 effect",
+      "accessedAt": "2026-12-27",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "publisher": "PPC.land",
+      "title": "Texas bill says AI can't marry, own property or take the blame",
+      "url": "https://ppc.land/texas-bill-says-ai-cant-marry-own-property-or-take-the-blame/",
+      "type": "reporting",
+      "supports": "Section-by-section reading: Chapter 555 prohibitions, Chapter 82A product classification, filed not enacted",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "publisher": "AIVio",
+      "title": "Texas bill: AI is a product, not a legal person",
+      "url": "https://aivio.news/news/texas-sb594-ai-legal-personhood-product-liability/",
+      "type": "reporting",
+      "supports": "Void acts and filings, model weights as product, personhood chapter applies to determinations after effective date",
+      "accessedAt": "2026-12-27",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "publisher": "Dockline Magazine",
+      "title": "Sen. Angela Paxton files bill on legal status of AI systems in Texas",
+      "url": "https://docklinemagazine.com/politics-government/angela-paxton-sb-594-ai-accountability-act-legal-status-artificial-intelligence",
+      "type": "reporting",
+      "supports": "No committee referral or hearing yet; end-user liability limits; no new cause of action",
+      "accessedAt": "2026-12-27"
+    }
+  ]
+},
+{
+  "slug": "blumenthal-warns-musk-zuckerberg-altman-pichai-whistleblowers",
+  "title": "Blumenthal warns Musk, Zuckerberg, Altman, Pichai on whistleblowers",
+  "headline": "Senator Warns Musk, Zuckerberg, Altman and Pichai: Don't Punish Whistleblowers",
+  "description": "Blumenthal's 23 December letters warn Musk, Zuckerberg, Altman and Pichai against whistleblower retaliation. No subpoena, no deadline — yet.",
+  "verdict": "CONFIRMED",
+  "verdictLabel": "CONFIRMED letters sent 23 December 2026 — the retaliation cases they cite are alleged and disputed; no subpoena, no deadline, no finding",
+  "date": "2026-12-27",
+  "updated": "2026-12-27",
+  "publishedAt": "2026-12-27T20:00:00+05:00",
+  "updatedAt": "2026-12-27T20:00:00+05:00",
+  "category": "safety",
+  "categoryLabel": "AI Safety",
+  "cover": "/assets/blumenthal-4-ceos-cover.jpg",
+  "image": "/assets/landscape/blumenthal-4-ceos.jpg",
+  "imageAlt": "Reel cover: 4 CEOs warned, Musk, Zuckerberg, Altman and Pichai before the US Capitol, gold VERIFIED badge",
+  "lede": "One senator just warned Musk, Zuckerberg, Altman and Pichai: don't punish whistleblowers. Richard Blumenthal's 23 December letters cite three fired OpenAI safety researchers, a Grok engineer suing over his firing, and disputes at Meta and Google — retaliation claims the companies dispute. There is no subpoena and no deadline yet. But in January Blumenthal is slated to chair the Senate investigations panel, and he is inviting anonymous tips. Warning shot, or political theatre?",
+  "keyFacts": [
+    "Senator Richard Blumenthal, ranking member of the Senate Permanent Subcommittee on Investigations, sent the four letters on 23 December 2026, in advance of the 120th Congress. Reuters reports he is slated to chair the panel next year.",
+    "The letters went to Elon Musk (SpaceX Super Intelligence LLC), Mark Zuckerberg (Meta), Sam Altman (OpenAI) and Sundar Pichai (Alphabet and Google), copied to current chairman Ron Johnson.",
+    "Each letter warns against deterring or retaliating against whistleblowers or people cooperating with the subcommittee, cites federal protections including the Sarbanes-Oxley Act, and says anonymous, confidential submissions are welcome.",
+    "The OpenAI letter cites three safety team members fired for allegedly sharing information with an AI safety organisation — a claim the employees dispute. OpenAI denies retaliation and says they were dismissed for a pattern of mishandling research information.",
+    "The Musk letter cites Devin Kim's California retaliation lawsuit: the former Grok engineer alleges he was fired in September 2025 shortly before a scheduled AI safety presentation. The claim is alleged in a complaint, not proven.",
+    "The Meta letter cites Sarah Wynn-Williams, who Blumenthal says has faced forced arbitration, surveillance and a gag order after her disclosures — allegations Meta disputes in the underlying proceedings.",
+    "The Google letter reaches back to the late-2020 and February-2021 firings of two prominent AI safety researchers and a pre-publication 'sensitive topics' review. Google disputes parts of that account.",
+    "The letters ask no questions, request no documents and set no deadline. No company response had been reported by 26 December."
+  ],
+  "checked": [
+    {
+      "claim": "Blumenthal warned the four CEOs on 23 December",
+      "finding": "CONFIRMED — the four signed letters are published by the Senate Permanent Subcommittee on Investigations and reported by Reuters."
+    },
+    {
+      "claim": "The companies retaliated against whistleblowers",
+      "finding": "ALLEGED and disputed — the letters cite lawsuits and disputed firings. OpenAI denies retaliation; the Kim and Wynn-Williams claims are allegations in legal proceedings; Google disputes parts of its account. The letters make no finding."
+    },
+    {
+      "claim": "Blumenthal issued subpoenas or set a deadline",
+      "finding": "REJECTED — the letters contain no subpoena, no document request, no questions and no response deadline. They are a warning, not compulsory process."
+    },
+    {
+      "claim": "Blumenthal takes the investigations gavel in January",
+      "finding": "REPORTED — he signed as ranking member; Reuters reports he is slated to chair the panel in the 120th Congress. The chairmanship is not yet in effect."
+    },
+    {
+      "claim": "Anonymous tips are invited",
+      "finding": "CONFIRMED — each letter says the subcommittee welcomes whistleblower disclosures, treats them with privacy and confidentiality, and allows anonymous submissions."
+    }
+  ],
+  "notConfirmed": "Whether any of the cited retaliation claims is true has not been established by a court or by the subcommittee; several are active legal disputes. Whether the four companies replied privately, and whether the warning becomes subpoenas or hearings once Blumenthal chairs the panel, is not yet known.",
+  "bodySections": [
+    {
+      "heading": "Four letters, one warning",
+      "paragraphs": [
+        "The core text is identical in all four letters. Writing 'in advance of the 120th Congress', Blumenthal warns each company against any attempt to deter or retaliate against whistleblowers or individuals who cooperate with the subcommittee's investigations, points to state and federal whistleblower protections such as the Sarbanes-Oxley Act, and closes with the same sentence: the subcommittee expects full compliance and 'will treat any attempt to prevent or discourage employees and others from reporting misconduct, whistleblowing, or cooperating with its investigations as a serious matter.'",
+        "The letters also stake out the panel's agenda — national security threats, corruption and consumer protection involving tech companies, plus oversight of artificial intelligence developments and foreign adversaries' access to sensitive technologies — and note that anonymous submissions have shaped past probes. What they do not contain matters as much: no subpoena, no document demand, no questions and no deadline. As deterrence, the letters put four chief executives on written notice before the new Congress organises, so any later retaliation can be framed as defiance of a standing warning."
+      ]
+    },
+    {
+      "heading": "The cases he cites — alleged, disputed",
+      "paragraphs": [
+        "Each letter anchors the warning to a company-specific dispute, and each dispute is contested. At OpenAI, Blumenthal cites the dismissal of three safety team members accused of sharing information with an AI safety organisation; the employees dispute that account and call the firings chilling, while OpenAI denies retaliation and attributes the dismissals to a pattern of mishandling research information. He also cites earlier non-disclosure and non-disparagement terms employees said deterred complaints.",
+        "At Musk's SpaceX Super Intelligence, the letter cites Devin Kim's California lawsuit alleging the former Grok engineer was fired in September 2025 shortly before a scheduled safety presentation, after complaining the company failed to prioritise AI safety. At Meta, it cites Sarah Wynn-Williams, who Blumenthal says faces forced arbitration, surveillance, heavy legal costs and a gag order after her disclosures about alleged collaboration with Beijing. At Google, it reaches back furthest: the late-2020 and February-2021 firings of two prominent AI safety researchers after research on large-language-model risks, and a pre-publication sensitive-topics review. None of these accounts is established fact; the letters present them as the senator's concerns, and the companies dispute them in whole or part."
+      ]
+    }
+  ],
+  "analysis": [
+    "The letters' power is positional, not legal. Blumenthal cannot compel anything as ranking member writing warning letters, but he is slated to chair the panel in January, and the letters tell every potential whistleblower inside four AI companies exactly where to send anonymous tips — and tell their employers that Congress is watching what happens next. Whether that produces evidence or just headlines depends on what follows the gavel."
+  ],
+  "whyItMatters": "AI safety disputes increasingly turn on insider evidence: what researchers warned about internally, and what happened to them afterwards. A Senate panel inviting anonymous tips, and pre-warning the four most prominent AI chief executives against retaliation, lowers the cost of speaking up — if the follow-through is real.",
+  "whatChangesVerdict": "Blumenthal taking the chair in January and issuing subpoenas, document requests or hearing invitations; a company response on the record; or a court ruling in the Kim or Wynn-Williams proceedings.",
+  "faqs": [
+    {
+      "q": "Who received the letters?",
+      "a": "Elon Musk of SpaceX Super Intelligence LLC, Mark Zuckerberg of Meta, Sam Altman of OpenAI and Sundar Pichai of Alphabet and Google, on 23 December 2026."
+    },
+    {
+      "q": "Did Blumenthal subpoena the companies?",
+      "a": "No. The letters ask no questions, request no documents and set no deadline. They are a warning against deterring or retaliating against whistleblowers."
+    },
+    {
+      "q": "Has retaliation been proven?",
+      "a": "No. The cited cases are allegations and disputed firings. OpenAI denies retaliation, and the Kim and Wynn-Williams claims are untested in court."
+    },
+    {
+      "q": "Why does January matter?",
+      "a": "Blumenthal signed as ranking member and is slated to chair the Permanent Subcommittee on Investigations in the 120th Congress, giving him control of its agenda and compulsory process."
+    },
+    {
+      "q": "Can employees tip the subcommittee anonymously?",
+      "a": "Yes — each letter says disclosures are treated with privacy and confidentiality and anonymous submissions are allowed."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Senate Permanent Subcommittee on Investigations",
+      "title": "Letters from Ranking Member Blumenthal to AI companies on whistleblower retaliation, 23 December 2026",
+      "url": "https://www.hsgac.senate.gov/wp-content/uploads/2026.12.23-Letters-from-Senator-Blumenthal-to-AI-Companies-on-Whistleblower-Retaliation.pdf",
+      "type": "primary",
+      "supports": "All four signed letters: warning text, anonymous submissions, and the OpenAI, Kim, Wynn-Williams and Google cases as cited",
+      "accessedAt": "2026-12-27",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "publisher": "Reuters",
+      "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
+      "url": "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/",
+      "type": "reporting",
+      "supports": "Letters sent 23 December; Blumenthal slated to chair the subcommittee next year; compliance warning quoted",
+      "accessedAt": "2026-12-27",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "publisher": "TradingView / Stocktwits",
+      "title": "Senator Blumenthal warns Meta, Google, OpenAI, SpaceX chiefs against silencing whistleblowers",
+      "url": "https://www.tradingview.com/news/stocktwits:96653ddfe094b:0-senator-blumenthal-warns-meta-google-openai-spacex-chiefs-against-silencing-whistleblowers/",
+      "type": "reporting",
+      "supports": "Statutes cited, company-by-company cases, no subpoenas or immediate enforcement",
+      "accessedAt": "2026-12-27",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "publisher": "Law Commentary",
+      "title": "Blumenthal warns OpenAI, Google, Meta and SpaceX AI unit against whistleblower retaliation",
+      "url": "https://www.lawcommentary.com/articles/blumenthal-openai-google-meta-spacex-whistleblower-retaliation",
+      "type": "reporting",
+      "supports": "OpenAI researchers named, employees dispute sharing claim, OpenAI denial via TechCrunch",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "publisher": "OchtendKrant",
+      "title": "Raising the alarm internally must not be punished: Blumenthal writes to Pichai, Altman, Zuckerberg and Musk",
+      "url": "https://ochtendkrant.be/en/2026-12-25/tech-ai-blumenthal-klokkenluiders-ai",
+      "type": "reporting",
+      "supports": "No questions, documents or deadline; general statutes, no AI-specific federal whistleblower law",
+      "accessedAt": "2026-12-27",
+      "publishedAt": "2026-12-25"
+    },
+    {
+      "publisher": "Chip Dispatch",
+      "title": "Blumenthal warns Musk, Zuckerberg, Altman, Pichai on whistleblower retaliation",
+      "url": "https://chipdispatch.com/articles/blumenthal-warns-musk-zuckerberg-altman-pichai-on-whistleblower-retaliation",
+      "type": "reporting",
+      "supports": "Letters posted on subcommittee website, copied to Chairman Ron Johnson, deterrent function",
+      "accessedAt": "2026-12-27"
+    }
+  ]
+},
+{
+  "slug": "accenture-withdraws-80-iit-offers-ai-cheating-alleged",
+  "title": "Accenture withdrew about 80 IIT selections; AI cheating alleged",
+  "headline": "About 80 IIT Students Lost Accenture Selections. AI Cheating Is Alleged — Evidence Not Shown",
+  "description": "Accenture withdrew about 80 IIT selections over suspected malpractice, reportedly AI tools. About 50 students were left without jobs; proof undisclosed.",
+  "verdict": "DEVELOPING",
+  "verdictLabel": "REPORTED — DEVELOPING: withdrawals confirmed by Accenture and the IITs; AI-cheating reason alleged, specific evidence undisclosed",
+  "date": "2026-12-27",
+  "updated": "2026-12-27",
+  "publishedAt": "2026-12-27T13:00:00+05:00",
+  "updatedAt": "2026-12-27T13:00:00+05:00",
+  "category": "cheating",
+  "categoryLabel": "AI Cheating",
+  "cover": "/assets/accenture-80-iit-cover.jpg",
+  "image": "/assets/landscape/accenture-80-iit.jpg",
+  "imageAlt": "Reel cover: 80 offers vanished, students outside an Accenture building, red REPORTED DEVELOPING badge",
+  "lede": "About 80 students won selections at Accenture. Then they vanished. Across more than 10 IITs, Accenture withdrew about 80 selections over suspected malpractice in its online recruitment tests, reportedly involving AI tools. Around 50 students had already exited campus placements and were left without jobs. India's Education Ministry has demanded answers, IIT directors say they still have no clear evidence, and Accenture has not disclosed its proof. Fair crackdown, or guilty until proven innocent?",
+  "keyFacts": [
+    "Accenture extended around 1,000 selections across more than 10 IITs this placement season, then withdrew about 80 of them days after sharing the selected list with placement teams.",
+    "Of the roughly 80 affected students, about 30 had already secured other jobs and had not accepted Accenture; about 50 had exited the campus placement process and were left without employment.",
+    "Most withdrawn selections were for the Elite Technology Engineer role, with annual pay reported at Rs 22–23 lakh.",
+    "The process was virtual in three stages — a technical assessment, a communication test and a final interview — with candidates using personal laptops, scanned beforehand for unauthorised applications.",
+    "The withdrawals are linked in reporting to suspected malpractice, including alleged use of AI and digital communication tools. Accenture confirmed to The Hindu that an internal review found malpractice violating its recruitment guidelines, but declined to disclose details or the number affected.",
+    "Accenture says no offer letters had been issued: students were shortlisted after the final interview and still subject to further evaluation. Students say their institutes froze their placement-portal accounts under the one-student-one-offer rule, blocking other applications.",
+    "The All IITs Placement Committee held an emergency meeting; several IITs formed committees and asked Accenture for its evidence. IIT directors say clear evidence has not yet been shown.",
+    "The Union Education Ministry has sought institute-wise data on the withdrawals from all IITs, and the issue is expected at the next IIT Council meeting. No public Accenture statement disclosing its evidence had appeared by 27 December."
+  ],
+  "checked": [
+    {
+      "claim": "About 80 IIT selections were withdrawn across 10+ IITs",
+      "finding": "CONFIRMED in substance — Accenture and the All IITs Placement Committee confirmed the withdrawals to The Hindu, and multiple outlets report about 80 across more than 10 IITs. Neither Accenture nor the committee has published an exact count."
+    },
+    {
+      "claim": "The students had job offers withdrawn",
+      "finding": "DISPUTED on terminology — Accenture says no offer letters were issued and students were shortlisted subject to further evaluation. Institutes had frozen students' placement accounts as if selected, so the practical effect was the same."
+    },
+    {
+      "claim": "About 50 students were left jobless",
+      "finding": "REPORTED — about 30 of the 80 had other jobs; about 50 had exited placements. Some institutes later unfroze accounts so students could re-enter placement, though comparable roles had largely closed."
+    },
+    {
+      "claim": "Students cheated using AI tools",
+      "finding": "ALLEGED — reporting links the withdrawals to suspected malpractice including AI and digital communication tools, and Accenture says its internal review found guideline violations. The specific evidence against individual students has not been disclosed, and IIT directors say they have not seen clear evidence."
+    },
+    {
+      "claim": "The Education Ministry has stepped in",
+      "finding": "REPORTED — the ministry sought institute-wise withdrawal data from all IITs, with the issue expected at the next IIT Council meeting. It has no direct role in campus placements and no public statement of its position had appeared."
+    },
+    {
+      "claim": "Accenture has published its proof",
+      "finding": "REJECTED — as of 27 December, no public statement disclosing the evidence had appeared. Students' withdrawal emails gave no specific reason."
+    }
+  ],
+  "notConfirmed": "The exact number affected, the evidence against any individual student, and whether AI tools were actually used — and by whom — remain undisclosed. Whether the IIT committees or the Education Ministry will obtain Accenture's data, and whether affected students will be reinstated or compensated with fresh placement chances, is unresolved.",
+  "bodySections": [
+    {
+      "heading": "Selected, frozen out, then dropped",
+      "paragraphs": [
+        "Accenture was one of the largest recruiters in this IIT placement season, extending around 1,000 selections across more than 10 institutes, most of the withdrawn ones for Elite Technology Engineer roles paying a reported Rs 22–23 lakh a year. The three-stage process — technical assessment, communication test, final interview — ran virtually on students' personal laptops, which institutes say they scanned and sanitised beforehand, while conceding sophisticated tools can evade scanners.",
+        "About a week after the selected list reached placement teams, roughly 80 students received individual emails saying Accenture would not proceed. About 30 already had other jobs. About 50 had accepted and, under the IITs' one-student-one-offer rule, had their placement-portal accounts frozen — so they could not apply elsewhere while comparable roles filled. Accenture's position, given to The Hindu by an unnamed senior spokesperson, is that no offer letters had been issued: the students were shortlisted after the final interview, still subject to further evaluation, and an internal review found some had engaged in malpractice violating its recruitment guidelines. The withdrawal emails themselves, seen by The Hindu, gave students no reason."
+      ]
+    },
+    {
+      "heading": "Where is the evidence?",
+      "paragraphs": [
+        "That missing evidence is now the dispute. The All IITs Placement Committee convened an emergency meeting and asked individual institutes to seek Accenture's proof; several IITs formed committees, and directors say they will act against any student shown to have cheated — but that clear evidence has not yet been shared. One director told reporters the institutes are in discussion with Accenture and have asked for the details behind the alleged AI and digital-communication-tool use; another said plainly: 'We still don't have clear evidence supporting the case for malpractice here.'",
+        "The Union Education Ministry has since sought institute-wise data on the withdrawals from all IITs, despite having no direct role in campus placements, amid concern about reputational damage and AI-assisted cheating in recruitment tests generally. The issue is expected at the next IIT Council meeting. Some institutes have unfrozen affected students' accounts so they can re-enter placement, but students say most comparable packages have already closed. As of 27 December, Accenture had made no public statement disclosing its evidence or the exact number affected."
+      ]
+    }
+  ],
+  "analysis": [
+    "Both sides can be partly right. If candidates used AI tools to defeat a proctored assessment, withdrawing selections is a legitimate defence of hiring integrity — and Accenture's guidelines warned that cheating meant disqualification. But the sequence matters: selections were communicated, students were frozen out of other placements, and only then were they dropped without individual reasons or disclosed proof. A fair crackdown still needs evidence the accused and their institutes can examine; so far, that evidence has not been shown."
+  ],
+  "whyItMatters": "AI tools have made remote assessment integrity genuinely hard, and every large campus recruiter now faces the same detection problem. How this ends — disclosed evidence and due process, or silent withdrawals after students have burned their other options — sets the template for AI-cheating enforcement in hiring far beyond the IITs.",
+  "whatChangesVerdict": "Accenture disclosing its evidence or exact numbers; IIT committee findings for or against individual students; an Education Ministry or IIT Council decision; or reinstatement or fresh placement for the roughly 50 stranded students.",
+  "faqs": [
+    {
+      "q": "How many students were affected?",
+      "a": "About 80 selections were withdrawn across more than 10 IITs, per multiple reports. Accenture and the placement committee confirmed the withdrawals but have not published an exact count."
+    },
+    {
+      "q": "Were they job offers or shortlists?",
+      "a": "Accenture says no offer letters were issued and students were shortlisted subject to further evaluation. Institutes had frozen their placement accounts as selected students, blocking other applications."
+    },
+    {
+      "q": "Did the students cheat with AI?",
+      "a": "That is alleged, not proven publicly. Reporting links the withdrawals to suspected malpractice including AI tools; Accenture says an internal review found guideline violations but has not disclosed the evidence."
+    },
+    {
+      "q": "How many were left without jobs?",
+      "a": "About 50. Roughly 30 of the 80 already had other jobs; the rest had exited campus placements. Some institutes later unfroze accounts for re-entry."
+    },
+    {
+      "q": "What has the Education Ministry done?",
+      "a": "It sought institute-wise data on the withdrawals from all IITs, and the issue is expected at the next IIT Council meeting. No public ministry position had appeared by 27 December."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Accenture and AIPC via The Hindu",
+      "title": "What we know so far about the IIT-Accenture campus recruitment row",
+      "url": "https://www.thehindu.com/education/what-we-know-so-far-about-the-iit-accenture-campus-recruitment-row/article71821260.ece",
+      "type": "company",
+      "supports": "Accenture confirms withdrawals and internal-review malpractice finding, says no offer letters issued, declines details and numbers; AIPC confirms and sought evidence",
+      "accessedAt": "2026-12-27",
+      "publishedAt": "2026-12-16"
+    },
+    {
+      "publisher": "The Times of India",
+      "title": "Accenture revokes 80 job offers across IITs over suspected malpractices",
+      "url": "https://timesofindia.indiatimes.com/city/mumbai/accenture-revokes-80-job-offers-across-iits-over-suspected-malpractices/articleshow/136707759.cms",
+      "type": "reporting",
+      "supports": "About 80 withdrawn, about 50 jobless, about 30 with other jobs, around 1,000 selections, personal laptops, emergency placement-committee meeting",
+      "accessedAt": "2026-12-27",
+      "publishedAt": "2026-12-14"
+    },
+    {
+      "publisher": "CNBC-TV18",
+      "title": "Accenture withdraws 80 job offers across IITs over suspected malpractice: report",
+      "url": "https://www.cnbctv18.com/education/accenture-withdraws-80-job-offers-across-iits-over-suspected-malpractice-report-19793169.htm",
+      "type": "reporting",
+      "supports": "Same counts and sequence; assessment policy warned cheating meant disqualification",
+      "accessedAt": "2026-12-27",
+      "publishedAt": "2026-12-14"
+    },
+    {
+      "publisher": "The New Indian Express",
+      "title": "Accenture revokes 80 job offers across 10 IITs over suspected malpractice: reports",
+      "url": "https://www.newindianexpress.com/business/2026/Dec/14/accenture-revokes-80-job-offers-across-10-iits-over-suspected-malpractice-reports",
+      "type": "reporting",
+      "supports": "Elite Technology Engineer Rs 22–23 lakh, three virtual stages, no specific evidence disclosed",
+      "accessedAt": "2026-12-27",
+      "publishedAt": "2026-12-14"
+    },
+    {
+      "publisher": "The Economic Times",
+      "title": "Education Ministry seeks details from IITs on Accenture offer pullback",
+      "url": "https://economictimes.indiatimes.com/news/india/education-minister-seeks-details-from-iits-on-accenture-offer-pullback/articleshow/136960730.cms",
+      "type": "reporting",
+      "supports": "Ministry sought institute-wise data; IIT committees formed; directors: alleged AI tools, clear evidence still awaited",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "publisher": "ThePrint",
+      "title": "IITs look for answers after Accenture recalls nearly 80 offers",
+      "url": "https://theprint.in/india/education/iits-look-for-answers-after-accenture-recalls-nearly-80-offers-without-explanation/3134476/",
+      "type": "reporting",
+      "supports": "Directors on record: no evidence of malpractice shown so far, institutes wrote to Accenture, ministry sought details",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "publisher": "Moneycontrol",
+      "title": "Over 50 IIT students face uncertainty as Accenture revokes Rs 25 lakh placement offers, Centre seeks explanation",
+      "url": "https://www.moneycontrol.com/education/over-50-iit-students-face-uncertainty-as-accenture-revokes-rs-25-lakh-placement-offers-centre-seeks-explanation-article-14110962.html",
+      "type": "reporting",
+      "supports": "Ministry gathering information, official statement awaited, no individual reasons published",
+      "accessedAt": "2026-12-27",
+      "publishedAt": "2026-12-24"
+    }
+  ]
+},
+{
   "slug": "endava-1300-fewer-staff-hiring-ai-skills",
   "title": "Endava: 1,300 fewer staff while hiring for AI",
   "headline": "Endava Targets at Least 1,300 Fewer Staff by June 2027 — While Hiring for AI",
@@ -4812,6 +5283,9 @@ export const articles: Article[] = [
 ];
 // Real credited photos (Wikimedia Commons / White House) + reel covers, Omar-approved 2026-12-19.
 const photoMap: Record<string, { cover: string; photos: ArticlePhoto[] }> = {
+  "texas-bill-ai-not-person-cannot-marry": { cover: "/assets/texas-ai-cannot-marry-cover.jpg", photos: [{ src: "/assets/photos/texas-ai-cannot-marry.jpg", alt: "Dome of the Texas State Capitol in Austin with the Texas flag", caption: "The Texas State Capitol in Austin (file photo). SB 594 is filed, not law; the Legislature convenes on 12 January 2027.", credit: "Photo: Daderot, CC0, via Wikimedia Commons" }] },
+  "blumenthal-warns-musk-zuckerberg-altman-pichai-whistleblowers": { cover: "/assets/blumenthal-4-ceos-cover.jpg", photos: [{ src: "/assets/photos/blumenthal-4-ceos.jpg", alt: "Official portrait of Senator Richard Blumenthal", caption: "Senator Richard Blumenthal (official portrait, file photo). His 23 December letters warn four AI chief executives against whistleblower retaliation; the cited cases are alleged and disputed.", credit: "Photo: United States Senate, public domain, via Wikimedia Commons" }] },
+  "accenture-withdraws-80-iit-offers-ai-cheating-alleged": { cover: "/assets/accenture-80-iit-cover.jpg", photos: [{ src: "/assets/photos/accenture-80-iit.jpg", alt: "Main building of IIT Bombay", caption: "The main building of IIT Bombay (file photo, illustrative). About 80 Accenture selections were withdrawn across more than 10 IITs; AI cheating is alleged and the evidence has not been disclosed.", credit: "Photo: Shishirdasika, CC BY-SA 4.0, via Wikimedia Commons" }] },
   "endava-1300-fewer-staff-hiring-ai-skills": { cover: "/assets/endava-1300-cover.jpg", photos: [{ src: "/assets/photos/endava-1300.jpg", alt: "HSBC Tower and One Canada Square at Canary Wharf, London", caption: "Office towers at Canary Wharf, London (illustrative photo, not Endava premises). Endava targets at least 1,300 fewer staff net by June 2027 while hiring for AI.", credit: "Photo: Acabashi, CC BY-SA 4.0, via Wikimedia Commons" }] },
   "meta-82tb-pirated-books-authors-allege": { cover: "/assets/meta-82tb-cover.jpg", photos: [{ src: "/assets/photos/meta-82tb.jpg", alt: "Entrance sign to Meta Platforms headquarters in Menlo Park, California", caption: "The entrance to Meta Platforms headquarters in Menlo Park, California (file photo). Authors allege Meta distributed over 82TB of pirated books; no court has ruled.", credit: "Photo: LPS.1, CC0, via Wikimedia Commons" }] },
   "new-york-data-center-law-1-million-per-megawatt": { cover: "/assets/ny-data-center-law-cover.jpg", photos: [{ src: "/assets/photos/ny-data-center-law.jpg", alt: "Rows of server racks inside a data centre", caption: "Server racks inside a data centre (illustrative photo). New York now charges hyperscale sites at least $1 million per megawatt for host communities.", credit: "Photo: Tony Webster, CC BY, via Wikimedia Commons" }] },
@@ -4864,6 +5338,9 @@ for (const [slug, src] of Object.entries(primaryFixes)) {
 }
 // Search-led SEO titles (entity + action + number), separate from viral H1/title.
 const seoTitles: Record<string, string> = {
+  "texas-bill-ai-not-person-cannot-marry": "Texas SB 594: AI Cannot Marry or Own Property",
+  "blumenthal-warns-musk-zuckerberg-altman-pichai-whistleblowers": "Blumenthal Warns Musk, Altman on Whistleblowers",
+  "accenture-withdraws-80-iit-offers-ai-cheating-alleged": "Accenture Withdraws 80 IIT Selections, AI Alleged",
   "endava-1300-fewer-staff-hiring-ai-skills": "Endava 1,300 Fewer Staff Target, 1,500 AI Hires",
   "meta-82tb-pirated-books-authors-allege": "Meta 82TB Pirated Books Allegation: Kadrey Filing",
   "new-york-data-center-law-1-million-per-megawatt": "New York Data Center Law: $1M per Megawatt Charge",
@@ -4913,6 +5390,9 @@ export const entities: { slug: string; label: string; blurb: string }[] = [
   { slug: "ai-cheating", label: "AI cheating", blurb: "Verdicts on AI cheating in exams and education: bans, traps and penalties checked claim by claim." },
 ];
 const entityMap: Record<string, string[]> = {
+  "texas-bill-ai-not-person-cannot-marry": ["ai-regulation","openai"],
+  "blumenthal-warns-musk-zuckerberg-altman-pichai-whistleblowers": ["openai","meta","google","ai-regulation"],
+  "accenture-withdraws-80-iit-offers-ai-cheating-alleged": ["ai-cheating","ai-jobs"],
   "meta-82tb-pirated-books-authors-allege": ["meta","ai-lawsuits"],
   "trump-going-to-sign-china-ai-chip-bill-lots-of-problems": ["trump","china","nvidia"],
   "dutch-court-bans-meta-camera-glasses-100000-euros-day": ["meta"],
