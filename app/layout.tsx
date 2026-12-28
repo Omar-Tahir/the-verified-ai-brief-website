@@ -64,7 +64,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <li><Link href="/category/jobs">AI Jobs</Link></li><li><Link href="/category/cheating">AI Cheating</Link></li></ul></nav>
             <nav aria-label="Company"><p className="font-black tracking-widest text-white uppercase">Company</p><ul className="mt-4 space-y-3">
               <li><Link href="/about">About</Link></li><li><Link href="/masthead">Masthead</Link></li>
-              <li><Link href="/how-we-verify">How we verify</Link></li><li><Link href="/corrections">Corrections</Link></li>
+              <li><Link href="/how-we-verify">How we verify</Link></li><li><Link href="/editorial-guidelines">Editorial guidelines</Link></li><li><Link href="/methodology">Methodology &amp; funding</Link></li><li><Link href="/corrections">Corrections</Link></li>
               <li><Link href="/contact">Contact</Link></li></ul></nav>
             <nav aria-label="Follow"><p className="font-black tracking-widest text-white uppercase">Follow</p><ul className="mt-4 space-y-3">
               <li><a href={site.social.youtube}>{site.social.youtubeLabel}</a></li>

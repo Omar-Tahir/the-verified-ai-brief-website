@@ -36,7 +36,9 @@ export function GET() {
     `- [About](${base}/about): Who we are and why verdicts.`,
     `- [Masthead](${base}/masthead): Omar — Founder; Elias Grant (Nexus) — AI Verification Editor.`,
     `- [How we verify](${base}/how-we-verify): Primary sources first, 5-7 independent references, allegations labelled.`,
-    `- [Corrections](${base}/corrections): Public corrections log; material errors corrected transparently.`,
+    `- [Editorial guidelines](${base}/editorial-guidelines): Accuracy before speed, AI use disclosed, no pay-for-placement.`,
+    `- [Methodology and funding](${base}/methodology): How verdicts are made; free and self-funded, no sponsors or advertisers; conflict rule disclosed.`,
+    `- [Corrections](${base}/corrections): Public corrections log, newest first; material errors corrected transparently.`,
     `- [Contact](${base}/contact)`,
     "",
   ];

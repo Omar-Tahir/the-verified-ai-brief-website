@@ -5939,6 +5939,7 @@ export const readMins=(a:Article)=>Math.max(1,Math.round(([a.title,a.lede,a.notC
 
 export interface Correction { date: string; slug: string; was: string; now: string; }
 export const corrections: Correction[] = [
+  { date: "2026-12-28", slug: "north-korea-facestealer-400-million-ai-fake-calls", was: "The 28 Dec reel attributed the 1,400+ figure to the FBI.", now: "Corrected attribution: 1,400+ is a Wall Street Journal server-data figure; the FBI figures are $400M+ stolen and 900+ recorded faces. The article already separated these; this log entry records the reel error in public." },
   { date: "2026-12-18", slug: "eu-quality-jobs-act-ai-firing-ban-48-million", was: "Earlier EU story described a leaked draft not officially confirmed.", now: "Updated: Commission formally proposed the Quality Jobs Act on 15 Dec 2026; still a proposal, not law. Linked primary sources added." },
   { date: "2026-12-23", slug: "eu-quality-jobs-act-ai-firing-ban-48-million", was: "Two EU pages covered the same Quality Jobs Act story.", now: "Consolidated into this verdict; the older URL redirects here. Correction history preserved above." },
   { date: "2026-12-23", slug: "characterai-chats-sale", was: "Headline and lede still said 42 attorneys general and a pending court decision.", now: "Updated: coalition grew to 48 AGs and the sale was cleared 16 Dec with under-18 accounts excluded." },
