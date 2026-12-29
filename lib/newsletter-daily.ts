@@ -1,14 +1,14 @@
-import { articles } from "@/lib/articles";
+import { articles, publishedISO, verdictText } from "@/lib/articles";
 
 const esc = (s: string) =>
   s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
 export function dailyBriefing(now = new Date()) {
   const date = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Karachi" }).format(now);
-  const latest = [...articles].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 3);
+  const latest = [...articles].sort((a, b) => publishedISO(b).localeCompare(publishedISO(a))).slice(0, 3);
   const subject = `The Verified AI Brief — ${date}: ${latest.map((a) => a.title).join(" · ")}`.slice(0, 180);
   const blocks = latest.map((a) => {
-    const label = a.verdictLabel ?? a.verdict;
+    const label = a.verdictLabel ?? verdictText(a);
     const url = `https://theverifiedaibrief.com/articles/${a.slug}`;
     return { a, label, url };
   });

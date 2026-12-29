@@ -1,6 +1,14 @@
 import Image from "next/image";
 import Link from "next/link";
-import { articles, categories } from "@/lib/articles";
+import type { Metadata } from "next";
+import { articles, categories, formatInstantDate, publishedISO, verdictText } from "@/lib/articles";
+export const metadata: Metadata = {
+  title: { absolute: "The Verified AI Brief — AI News, Verified Before It's Published" },
+  description: "Three AI stories a day for busy professionals and founders, checked claim by claim against primary sources. CONFIRMED or REPORTED — DEVELOPING, with linked receipts.",
+  alternates: { canonical: "/" },
+  openGraph: { type: "website", url: "/", title: "The Verified AI Brief — AI news, verified before it's published", description: "Three verified AI stories a day: what happened, what's proven, what isn't — primary sources first, allegations labelled.", images: [{ url: "/opengraph-image", width: 1200, height: 630 }] },
+  twitter: { card: "summary_large_image", title: "The Verified AI Brief — AI news, verified before it's published", description: "Three verified AI stories a day, checked claim by claim against primary sources.", images: ["/opengraph-image"] },
+};
 import { ArticleCard, Badge, MostWatched, NewsletterForm, SubscribeBlock } from "@/components/ui";
 
 export default function Home() {
@@ -27,7 +35,7 @@ export default function Home() {
               <div className="relative mt-4 aspect-[16/9] overflow-hidden rounded-2xl">
                 <Image src={top.image} alt={top.imageAlt} fill priority sizes="(max-width: 1024px) 90vw, 560px" className="object-cover" />
               </div>
-              <div className="mt-5"><Badge verdict={top.verdict} /></div>
+              <div className="mt-5 flex flex-wrap items-center gap-3"><Badge verdict={top.verdict} /><span className="text-sm font-bold text-slate-500">{top.categoryLabel} · <time dateTime={publishedISO(top)}>{formatInstantDate(publishedISO(top))} UTC</time></span></div>
               <h2 className="font-display mt-3 text-2xl leading-tight font-extrabold"><Link href={`/articles/${top.slug}`} className="hover:underline decoration-gold-400 decoration-4 underline-offset-4">{top.title}</Link></h2>
               <p className="mt-3 leading-relaxed text-slate-600">{top.lede}</p>
               <div className="mt-5 flex flex-wrap gap-3">
@@ -69,11 +77,11 @@ export default function Home() {
           <nav aria-label="More verdicts" className="mt-12 rounded-3xl border border-slate-200 bg-white p-8 shadow-xl">
             <h3 className="font-display text-2xl font-black">More verdicts from the archive</h3>
             <ul className="mt-5 grid gap-x-8 gap-y-3 md:grid-cols-2">
-              {archive.map((a) => <li key={a.slug}><Link href={`/articles/${a.slug}`} className="font-bold text-navy-800 underline decoration-gold-400 decoration-2 underline-offset-4 hover:text-gold-500">{a.title}</Link> <span className="text-sm text-slate-500">· {a.verdict === "CONFIRMED" ? "CONFIRMED" : "REPORTED — DEVELOPING"} · {a.date}</span></li>)}
+              {archive.map((a) => <li key={a.slug}><Link href={`/articles/${a.slug}`} className="font-bold text-navy-800 underline decoration-gold-400 decoration-2 underline-offset-4 hover:text-gold-500">{a.title}</Link> <span className="text-sm text-slate-500">· {verdictText(a)} · <time dateTime={publishedISO(a)}>{formatInstantDate(publishedISO(a))} UTC</time></span></li>)}
             </ul>
           </nav>
         )}
-        <p className="mt-10 text-center"><Link href="/search" className="font-black text-navy-800 underline decoration-gold-400 decoration-2 underline-offset-4">Browse the full archive of {articles.length} verdicts →</Link></p>
+        <p className="mt-10 text-center"><Link href="/archive" className="font-black text-navy-800 underline decoration-gold-400 decoration-2 underline-offset-4">Browse the full archive of {articles.length} verdicts →</Link></p>
       </section>
 
       <section className="mx-auto max-w-7xl px-5 pb-16 lg:px-8"><MostWatched /></section>

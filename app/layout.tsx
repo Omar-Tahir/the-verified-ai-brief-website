@@ -17,15 +17,14 @@ export const siteUrl = site.url;
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: { default: "The Verified AI Brief — AI News, Verified Before It's Published", template: "%s — The Verified AI Brief" },
-  description: "Three AI stories a day, verified against primary sources first. Every story carries a CONFIRMED or DEVELOPING verdict, claim checks and linked sources.",
+  description: "Three AI stories a day, verified against primary sources first. Every story carries a CONFIRMED or REPORTED — DEVELOPING verdict, claim checks and linked sources.",
   alternates: { canonical: "/", types: { "application/rss+xml": "/rss.xml" } },
   openGraph: { type: "website", siteName: "The Verified AI Brief", title: "The Verified AI Brief", description: "AI news, verified before it's published.", url: siteUrl },
-  twitter: { card: "summary_large_image", title: "The Verified AI Brief", description: "AI news, verified before it's published.", images: ["/opengraph-image"] },
   icons: { icon: "/assets/logo.png" },
   robots: { index: true, follow: true },
 };
 
-const nav = [["Latest", "/"], ["Lawsuits", "/category/lawsuits"], ["Regulation", "/category/regulation"], ["Jobs", "/category/jobs"], ["Cheating", "/category/cheating"], ["How we verify", "/how-we-verify"], ["About", "/about"], ["Search", "/search"]] as const;
+const nav = [["Latest", "/"], ["Lawsuits", "/category/lawsuits"], ["Regulation", "/category/regulation"], ["Jobs", "/category/jobs"], ["Cheating", "/category/cheating"], ["How we verify", "/how-we-verify"], ["About", "/about"], ["Archive", "/archive"], ["Search", "/search"]] as const;
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   const org = { "@context": "https://schema.org", "@type": "NewsMediaOrganization", "@id": `${siteUrl}/#organization`, name: "The Verified AI Brief", url: siteUrl, logo: { "@type": "ImageObject", url: `${siteUrl}/assets/logo.png`, width: 256, height: 256 }, slogan: "AI news, verified before it's published.", description: "AI news verified against primary sources, with a published verdict and claim-by-claim checks for every story.", email: "editor@theverifiedaibrief.com", contactPoint: { "@type": "ContactPoint", email: "editor@theverifiedaibrief.com", contactType: "editorial" }, sameAs: [site.social.youtube, site.social.facebook, site.social.x, site.social.instagram, site.social.tiktok] };
@@ -65,7 +64,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <nav aria-label="Company"><p className="font-black tracking-widest text-white uppercase">Company</p><ul className="mt-4 space-y-3">
               <li><Link href="/about">About</Link></li><li><Link href="/masthead">Masthead</Link></li>
               <li><Link href="/how-we-verify">How we verify</Link></li><li><Link href="/editorial-guidelines">Editorial guidelines</Link></li><li><Link href="/methodology">Methodology &amp; funding</Link></li><li><Link href="/corrections">Corrections</Link></li>
-              <li><Link href="/contact">Contact</Link></li></ul></nav>
+              <li><Link href="/contact">Contact</Link></li><li><Link href="/archive">Verdict archive</Link></li></ul></nav>
             <nav aria-label="Follow"><p className="font-black tracking-widest text-white uppercase">Follow</p><ul className="mt-4 space-y-3">
               <li><a href={site.social.youtube}>{site.social.youtubeLabel}</a></li>
               <li><a href={site.social.facebook}>{site.social.facebookLabel}</a></li>

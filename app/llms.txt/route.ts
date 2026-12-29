@@ -1,8 +1,9 @@
-import { articles, entities, publishedISO, updatedISO } from "@/lib/articles";
+import { articles, categories, entities, publishedISO, updatedISO, verdictText } from "@/lib/articles";
 import { site } from "@/lib/config";
 export const dynamic = "force-static";
 const base = "https://theverifiedaibrief.com";
-const line = (a: (typeof articles)[number]) => `- [${a.headline ?? a.title}](${base}/articles/${a.slug}): ${a.verdictLabel ?? a.verdict}. Published ${publishedISO(a).slice(0, 10)}. Updated ${updatedISO(a).slice(0, 10)}. ${a.description ?? a.lede}`;
+const utcDay = (iso: string) => new Date(iso).toISOString().slice(0, 10);
+const line = (a: (typeof articles)[number]) => `- [${a.headline ?? a.title}](${base}/articles/${a.slug}): ${a.verdictLabel ?? verdictText(a)}. Published ${utcDay(publishedISO(a))} UTC. Updated ${utcDay(updatedISO(a))} UTC. ${a.description ?? a.lede}`;
 export function GET() {
   const lines = [
     "# The Verified AI Brief",
@@ -14,7 +15,9 @@ export function GET() {
     "## Archive",
     ...articles.slice(10).map(line),
     "",
-    "## Topic hubs",
+    "## Archive and hubs",
+    `- [Verdict archive](${base}/archive): Every verdict, newest first, with verdict and UTC date on each card.`,
+    ...categories.map((c) => `- [${c.label}](${base}/category/${c.slug}): Verified ${c.label} verdicts, primary sources first.`),
     ...entities.map((e) => `- [${e.label} verdicts](${base}/topics/${e.slug}): ${e.blurb}`),
     "",
     "## Citation",
@@ -35,7 +38,7 @@ export function GET() {
     "## About and standard",
     `- [About](${base}/about): Who we are and why verdicts.`,
     `- [Masthead](${base}/masthead): Omar — Founder; Elias Grant (Nexus) — AI Verification Editor.`,
-    `- [How we verify](${base}/how-we-verify): Primary sources first, 5-7 independent references, allegations labelled.`,
+    `- [How we verify](${base}/how-we-verify): Primary sources first, 5-7 linked references from at least 3 independent origins (relays of one report count once), allegations labelled.`,
     `- [Editorial guidelines](${base}/editorial-guidelines): Accuracy before speed, AI use disclosed, no pay-for-placement.`,
     `- [Methodology and funding](${base}/methodology): How verdicts are made; free and self-funded, no sponsors or advertisers; conflict rule disclosed.`,
     `- [Corrections](${base}/corrections): Public corrections log, newest first; material errors corrected transparently.`,

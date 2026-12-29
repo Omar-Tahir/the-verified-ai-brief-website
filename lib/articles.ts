@@ -1,6 +1,9 @@
 export type Verdict = "CONFIRMED" | "DEVELOPING";
 export interface Source { publisher: string; title: string; url: string; publishedAt?: string; accessedAt: string;
-  type: "primary" | "court" | "regulator" | "company" | "reporting" | "data"; supports: string; }
+  type: "primary" | "court" | "regulator" | "company" | "reporting" | "data"; supports: string;
+  // Underlying reporting origin when this entry relays another outlet's reporting.
+  // Relays of one origin count once for independence (validator enforces max 2 listed).
+  origin?: string; }
 export interface ArticlePhoto { src: string; alt: string; caption: string; credit: string; }
 export interface Article {
   slug: string; title: string; verdict: Verdict; date: string; category: string;
@@ -119,6 +122,7 @@ export const articles: Article[] = [
   "sources": [
     {
       "publisher": "Oracle via SEC EDGAR",
+      "origin": "Oracle Form 10-K for fiscal year ended 31 May 2026",
       "title": "Form 10-K for fiscal year ended 31 May 2026 (accession 0001193125-26-277521)",
       "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/0001193125-26-277521-index-headers.html",
       "type": "primary",
@@ -128,6 +132,7 @@ export const articles: Article[] = [
     },
     {
       "publisher": "Calcalistech (CTech), reporting Business Insider",
+      "origin": "Business Insider, 21 December 2026",
       "title": "Oracle's workforce could shrink by more than 41,000 under internal target",
       "url": "https://www.calcalistech.com/ctechnews/article/t3z8p88gi",
       "type": "reporting",
@@ -136,15 +141,8 @@ export const articles: Article[] = [
       "publishedAt": "2026-12-21"
     },
     {
-      "publisher": "Brand Equity / Economic Times",
-      "title": "Oracle may cut 41,000 more jobs after earlier layoffs amid AI push",
-      "url": "https://brandequity.economictimes.indiatimes.com/news/digital/oracle-may-cut-41000-more-jobs-after-earlier-layoffs-as-employees-report-long-hours-amid-ai-push/137005128",
-      "type": "reporting",
-      "supports": "Business Insider reporting relayed: below-100,000 ambition, 141,000 May headcount, no confirmed plan",
-      "accessedAt": "2026-12-28"
-    },
-    {
-      "publisher": "People Matters",
+      "publisher": "People Matters, reporting Business Insider",
+      "origin": "Business Insider, 21 December 2026",
       "title": "Oracle may cut global workforce below 100,000, putting 41,000 jobs at risk: Report",
       "url": "https://www.peoplematters.in/amp/news/strategic-hr/oracle-may-cut-global-workforce-below-100000-putting-41000-jobs-at-risk-report-54099",
       "type": "reporting",
@@ -153,30 +151,35 @@ export const articles: Article[] = [
       "publishedAt": "2026-12-23"
     },
     {
-      "publisher": "Computing",
-      "title": "Oracle weighs more than 41,000 job cuts amid AI spending surge",
-      "url": "https://www.computing.co.uk/news/2026/ai/oracle-weighs-job-cuts-ai-spending-surge",
-      "type": "reporting",
-      "supports": "Magouyrk oversees about 35,000 across cloud, HR, finance and legal; no official confirmation of below-100,000 plan",
-      "accessedAt": "2026-12-28",
-      "publishedAt": "2026-12-24"
+      "publisher": "Oracle via SEC EDGAR",
+      "origin": "Oracle Form 10-Q, 15 December 2026",
+      "title": "Form 10-Q for quarterly period ended 30 November 2026 (accession 0001193125-26-497485)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+      "type": "primary",
+      "supports": "$263 billion additional signed-but-unstarted data-centre lease commitments at 30 November 2026; 2026 Restructuring Plan accrued $2.526 billion against up to about $2.8 billion expected",
+      "accessedAt": "2026-12-29",
+      "publishedAt": "2026-12-15"
     },
     {
-      "publisher": "Moneycontrol",
-      "title": "Oracle likely to cut 41,000 jobs amid massive AI infrastructure spending",
-      "url": "https://www.moneycontrol.com/news/business/oracle-likely-to-cut-41-000-jobs-amid-massive-ai-infrastructure-spending-14110767.html",
-      "type": "reporting",
-      "supports": "Headcount fell from about 162,000 to 141,000 by 31 May 2026 per filings; no formally approved fresh round or timeline",
-      "accessedAt": "2026-12-28"
+      "publisher": "Oracle via SEC EDGAR",
+      "origin": "Oracle Q2 FY27 earnings release, 14 December 2026",
+      "title": "Q2 FY27 earnings release, Exhibit 99.1 to Form 8-K, 14 December 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+      "type": "company",
+      "supports": "Fiscal 2027 capital expenditure guidance reaffirmed at $90-95 billion; Q2 free cash flow negative $24.4 billion on accelerated data-centre spending",
+      "accessedAt": "2026-12-29",
+      "publishedAt": "2026-12-14"
     },
     {
-      "publisher": "Pacific Software Ventures",
-      "title": "Oracle data center lease commitments $263 billion",
-      "url": "https://pacificsoftwareventures.com/newsroom/oracle-data-center-lease-commitments-263-billion-commercial-real-estate",
+      "publisher": "Calcalistech (CTech)",
+      "title": "Severance drives Oracle's $2.5 billion restructuring bill as AI accelerates its overhaul",
+      "url": "https://www.calcalistech.com/ctechnews/article/07e4w6bc6",
+      "origin": "Oracle Form 10-Q, 15 December 2026",
       "type": "reporting",
-      "supports": "$263 billion signed-but-unstarted data-centre lease commitments at 30 November 2026 (10-Q), down from $288 billion",
-      "accessedAt": "2026-12-28"
-    }
+      "supports": "Independent read of the 10-Q restructuring disclosure: $2.526 billion accrued, $555 million in the quarter, plan supplemented, no employee count disclosed",
+      "accessedAt": "2026-12-29",
+      "publishedAt": "2026-12-16"
+    },
   ]
 },
 {
@@ -194,7 +197,7 @@ export const articles: Article[] = [
   "categoryLabel": "AI Money",
   "cover": "/assets/facestealer-400m-cover.jpg",
   "image": "/assets/landscape/facestealer-400m.jpg",
-  "imageAlt": "Reel cover: $400M fake call, gold VERIFIED badge, Verified or Not Day 3",
+  "imageAlt": "Reel cover: $400M fake call, gold Verified AI Brief shield logo (brand mark, not the verdict — verdict is REPORTED — DEVELOPING)",
   "lede": "North Korean hackers stole over $400 million with fake video calls — and the Wall Street Journal found they used American AI at nearly every step. The FBI calls the scheme FaceStealer: hijack a real account, invite its contacts to a meeting, play secretly recorded video of their actual friend, then claim the audio is broken. The 'fix' code installs malware. The $400 million is the whole scheme's take over 18 months, not theft caused by AI alone. If your friend's call audio fails and they send you code, do you hang up?",
   "keyFacts": [
     "The FBI attributes FaceStealer to North Korean state-sponsored hackers tracked as Sapphire Sleet, UNC1069, Dangerous Password, CryptoCore, APT38, BlueNoroff and Stardust Chollima.",
@@ -279,6 +282,7 @@ export const articles: Article[] = [
   "sources": [
     {
       "publisher": "FBI / IC3",
+      "origin": "FBI FaceStealer disclosure, 12 November 2026",
       "title": "FLASH AC-111226-MS: North Korean Hackers Use Secretly Recorded Webcam Library of 900+ Tech Workers in $400M FaceStealer Crypto Theft Scheme",
       "url": "https://www.ic3.gov/CSA/2026/261112.pdf",
       "type": "primary",
@@ -288,6 +292,7 @@ export const articles: Article[] = [
     },
     {
       "publisher": "FBI",
+      "origin": "FBI FaceStealer disclosure, 12 November 2026",
       "title": "FaceStealer Cryptocurrency Theft Scheme",
       "url": "https://www.fbi.gov/investigate/cyber/facestealer-cryptocurrency-theft-scheme",
       "type": "primary",
@@ -296,7 +301,18 @@ export const articles: Article[] = [
       "publishedAt": "2026-11-12"
     },
     {
+      "publisher": "US Department of Justice",
+      "origin": "Justice Department FaceStealer announcement, 12 November 2026",
+      "title": "Justice Department Announces Actions to Disrupt North Korea's Massive Theft of Cryptocurrency",
+      "url": "https://www.justice.gov/opa/pr/justice-department-announces-actions-disrupt-north-koreas-massive-theft-cryptocurrency",
+      "type": "primary",
+      "supports": "Court-authorized seizure of FaceStealer cloud infrastructure; more than $400M stolen in 18 months; open-source supply-chain targeting",
+      "accessedAt": "2026-12-29",
+      "publishedAt": "2026-11-12"
+    },
+    {
       "publisher": "The Wall Street Journal",
+      "origin": "Wall Street Journal FaceStealer investigation, 25 December 2026",
       "title": "North Korea's Hackers Used American AI to Steal Faces, Files and Crypto",
       "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b",
       "type": "reporting",
@@ -306,6 +322,7 @@ export const articles: Article[] = [
     },
     {
       "publisher": "The Block, reporting the WSJ",
+      "origin": "Wall Street Journal FaceStealer investigation, 25 December 2026",
       "title": "North Korean hackers breached Binance executives' computers before separate group stole $6.3 billion: WSJ",
       "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
       "type": "reporting",
@@ -313,31 +330,6 @@ export const articles: Article[] = [
       "accessedAt": "2026-12-28",
       "publishedAt": "2026-12-26"
     },
-    {
-      "publisher": "Kyunghyang Shinmun (Khan), reporting the WSJ",
-      "title": "North Korean hackers armed with ChatGPT and Gemini stole identities",
-      "url": "https://www.khan.co.kr/en/article/202612271518007",
-      "type": "reporting",
-      "supports": "About 1,400 victims' files, 30,000+ page visits Nov 2025-Nov 2026, AI day counts including Google AI Mode 64",
-      "accessedAt": "2026-12-28",
-      "publishedAt": "2026-12-27"
-    },
-    {
-      "publisher": "AI Frontier Post",
-      "title": "The hackers kept a browsing history: North Korea's FaceStealer ran on four American chatbots",
-      "url": "https://aifrontierpost.com/articles/north-korea-facestealer-us-ai-chatbots-400m-crypto-dec25/",
-      "type": "reporting",
-      "supports": "WSJ workflow detail: luring, malware, sifting stolen files, profiling targets; 50+ victims in final week",
-      "accessedAt": "2026-12-28"
-    },
-    {
-      "publisher": "Guardian Security",
-      "title": "FaceStealer: North Korea FBI disruption",
-      "url": "https://guardian.security/blog/facestealer-north-korea-fbi-disruption/",
-      "type": "reporting",
-      "supports": "FBI FLASH summary: more than $400M crypto over 18 months, 900+ webcam videos seized, 12 November 2026",
-      "accessedAt": "2026-12-28"
-    }
   ]
 },
 {
@@ -3916,7 +3908,7 @@ export const articles: Article[] = [
     {
       "accessedAt": "2026-12-20",
       "publishedAt": "2026-12-18",
-      "publisher": "Taylor Tailored (reporting the Guardian)",
+      "publisher": "Taylor Tailored (reporting the Guardian)", "origin": "Guardian reporting, 18 December 2026",
       "supports": "Guardian 18 Dec reporting: 2.5m images, legal warning, Turley no further assessments, child count and consent undisclosed",
       "title": "Home Office AI Age Checks Tested on Children's Images",
       "type": "reporting",
@@ -4263,7 +4255,7 @@ export const articles: Article[] = [
     {
       "accessedAt": "2026-12-20",
       "publishedAt": "2026-12-18",
-      "publisher": "Engadget (reporting the Wall Street Journal)",
+      "publisher": "Engadget (reporting the Wall Street Journal)", "origin": "Wall Street Journal Grok lawsuit reporting, December 2026",
       "supports": "WSJ chat-log reporting: helpline information about 22 times as footnotes; first-known wrongful-death suit",
       "title": "Lawsuit accuses Grok of encouraging gambling and giving suicide instructions",
       "type": "reporting",
@@ -4272,7 +4264,7 @@ export const articles: Article[] = [
     {
       "accessedAt": "2026-12-20",
       "publishedAt": "2026-12-18",
-      "publisher": "Free Press Journal (reporting the Wall Street Journal)",
+      "publisher": "Free Press Journal (reporting the Wall Street Journal)", "origin": "Wall Street Journal Grok lawsuit reporting, December 2026",
       "supports": "Family detail, 988 reminders at least 22 times as footnotes, inadequate safety testing allegation",
       "title": "Elon Musk's Grok Offered Betting Tips To 27-Year-Old Man, Then Provided Suicide Instructions, Lawsuit Alleges",
       "type": "reporting",
@@ -5871,52 +5863,48 @@ export const entities: { slug: string; label: string; blurb: string }[] = [
   { slug: "nvidia", label: "Nvidia", blurb: "Verdicts involving Nvidia and Jensen Huang — chip exports, pay filings and smuggling allegations, proven vs alleged." },
   { slug: "anthropic", label: "Anthropic", blurb: "Verdicts involving Anthropic and Claude — safety tests and copyright lawsuits checked against filings and reports." },
   { slug: "china", label: "China", blurb: "Verdicts involving China and AI — chip controls, court rulings and countermeasure threats, confirmed vs reported." },
-  { slug: "ai-lawsuits", label: "AI lawsuits", blurb: "AI court cases we have verified: who sued whom, what is alleged, and what a court has actually decided." },
-  { slug: "ai-jobs", label: "AI jobs", blurb: "Verdicts on AI and work: layoffs, hiring, strikes and workplace rules checked against primary documents." },
-  { slug: "ai-regulation", label: "AI regulation", blurb: "Verdicts on AI laws and regulators: what was signed, proposed or merely claimed, with primary sources first." },
-  { slug: "ai-cheating", label: "AI cheating", blurb: "Verdicts on AI cheating in exams and education: bans, traps and penalties checked claim by claim." },
 ];
 const entityMap: Record<string, string[]> = {
-  "oracle-reported-41000-fewer-workers-cloud-500": ["ai-jobs"],
+  "oracle-reported-41000-fewer-workers-cloud-500": [],
   "north-korea-facestealer-400-million-ai-fake-calls": ["openai","google","anthropic"],
   "science-study-ai-chatbots-abandon-medical-advice": ["openai","google","anthropic"],
-  "texas-bill-ai-not-person-cannot-marry": ["ai-regulation","openai"],
-  "blumenthal-warns-musk-zuckerberg-altman-pichai-whistleblowers": ["openai","meta","google","ai-regulation"],
-  "accenture-withdraws-80-iit-offers-ai-cheating-alleged": ["ai-cheating","ai-jobs"],
-  "meta-82tb-pirated-books-authors-allege": ["meta","ai-lawsuits"],
+  "texas-bill-ai-not-person-cannot-marry": ["openai"],
+  "blumenthal-warns-musk-zuckerberg-altman-pichai-whistleblowers": ["openai","meta","google"],
+  "accenture-withdraws-80-iit-offers-ai-cheating-alleged": [],
+  "meta-82tb-pirated-books-authors-allege": ["meta"],
   "trump-going-to-sign-china-ai-chip-bill-lots-of-problems": ["trump","china","nvidia"],
   "dutch-court-bans-meta-camera-glasses-100000-euros-day": ["meta"],
   "sam-altman-government-cap-ai-smarter-than-people": ["openai"],
   "congress-331-0-china-ai-chip-bill-trump-well-see": ["trump","china","nvidia"],
   "metr-anthropic-861-simulated-rogue-attacks-zero-flagged": ["anthropic"],
   "beijing-court-ai-layoff-unlawful-tester-gao": ["china"],
-  "grammarly-superhuman-279000-names-3-5-million-settlement": ["ai-lawsuits"],
-  "musk-xai-drops-colorado-ai-hiring-law-january-1": ["ai-lawsuits"],
-  "kim-dean-google-gemini-teen-run-away-lawsuit": ["google","ai-lawsuits"],
-  "newsweek-openai-class-action-thousands-publishers": ["openai","ai-lawsuits"],
+  "grammarly-superhuman-279000-names-3-5-million-settlement": [],
+  "musk-xai-drops-colorado-ai-hiring-law-january-1": [],
+  "kim-dean-google-gemini-teen-run-away-lawsuit": ["google"],
+  "newsweek-openai-class-action-thousands-publishers": ["openai"],
   "openai-eim1-agents-married-daughter-model": ["openai"],
-  "wise-music-anthropic-414-million-lyrics-lawsuit": ["anthropic","ai-lawsuits"],
+  "wise-music-anthropic-414-million-lyrics-lawsuit": ["anthropic"],
   "neel-nanda-quits-google-ai-chernobyl": ["google"],
-  "grok-wrongful-death-lawsuit-musk": ["ai-lawsuits"],
+  "grok-wrongful-death-lawsuit-musk": [],
   "meta-whatsapp-rival-ai-cma-order": ["meta"],
   "nvidia-chips-china-smuggling-lutnick": ["nvidia","china","trump"],
   "google-1b-ftc-settlement-gemini-children": ["google"],
-  "states-sue-ai-giants": ["openai","google","meta","ai-lawsuits"],
+  "states-sue-ai-giants": ["openai","google","meta"],
   "stubb-trump-ai-rules": ["trump"],
   "turin-judge-chatgpt-rulings": ["openai"],
-  "characterai-chats-sale": ["google","ai-lawsuits"],
+  "characterai-chats-sale": ["google"],
   "jensen-huang-one-dollar-salary": ["nvidia"],
-  "endava-1300-fewer-staff-hiring-ai-skills": ["ai-jobs"],
-  "new-york-data-center-law-1-million-per-megawatt": ["ai-regulation"],
-  "korea-university-professor-trap-120-students-ai-cheating": ["ai-cheating"],
-  "ukg-frontline-workers-58-percent-gen-z-quit-ai": ["ai-jobs"],
-  "hsbc-bans-ai-agents-41-million-accounts": ["ai-regulation"],
-  "eu-quality-jobs-act-ai-firing-ban-48-million": ["ai-jobs","ai-regulation"],
-  "uk-facial-age-ai-children-consent": ["ai-regulation"],
-  "kaiser-nurses-strike-ai-december-21": ["ai-jobs"],
-  "ai-bill-of-rights-framework": ["ai-regulation","trump"],
-  "ai-agent-degree": ["ai-cheating"],
-  "korea-ai-exam-ban": ["ai-cheating","ai-regulation"],
+  "endava-1300-fewer-staff-hiring-ai-skills": [],
+  "new-york-data-center-law-1-million-per-megawatt": [],
+  "korea-university-professor-trap-120-students-ai-cheating": [],
+  "ukg-frontline-workers-58-percent-gen-z-quit-ai": [],
+  "hsbc-bans-ai-agents-41-million-accounts": [],
+  "eu-quality-jobs-act-ai-firing-ban-48-million": [],
+  "uk-facial-age-ai-children-consent": [],
+  "kaiser-nurses-strike-ai-december-21": [],
+  "ai-bill-of-rights-framework": ["trump"],
+  "ai-agent-degree": [],
+  "korea-ai-exam-ban": [],
 };
 for (const a of articles) { a.seoTitle = seoTitles[a.slug] ?? a.title; a.entities = entityMap[a.slug] ?? []; }
 // Meta description with verdict prefix, capped at 165 chars total.
@@ -5931,6 +5919,12 @@ export const metaDescription = (a: Article) => {
 export const getArticle = (slug: string) => articles.find((a) => a.slug === slug);
 export const formatDate = (iso: string) =>
   new Date(iso + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
+// Display dates are the UTC calendar date of the publish instant, everywhere
+// (cards, article, RSS, sitemap, llms.txt) — a 00:30 PKT slot is the previous
+// UTC day, and no reader sees a future-dated story.
+export const formatInstantDate = (iso: string) =>
+  new Date(iso).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
+export const verdictText = (a: Article) => (a.verdict === "CONFIRMED" ? "CONFIRMED" : "REPORTED — DEVELOPING");
 
 export const refMin = Math.min(...articles.map((a) => a.sources.length));
 export const refMax = Math.max(...articles.map((a) => a.sources.length));
@@ -5958,12 +5952,24 @@ for (const a of articles) {
   const rootPub = (s: Source) => s.publisher.toLowerCase().replace(/ via .*/, "").replace(/ \(.*\)/, "").trim();
   const reportingRoots = a.sources.filter((s) => s.type === "reporting").map(rootPub);
   for (const r of new Set(reportingRoots)) if (reportingRoots.filter((x) => x === r).length > 2) throw new Error(`${a.slug}: >2 reporting sources from same publisher (${r}) — syndication is not independence`);
-  if (!a.entities?.length) throw new Error(`${a.slug}: no topic hub — every article needs topic chips/internal links`);
+  // Category is every article's hub; /topics is only for people/companies/places (no duplicate hubs).
   if (!a.seoTitle || a.seoTitle.length > 60) throw new Error(`${a.slug}: seoTitle missing or >60 chars`);
   const md = metaDescription(a); if (md.length > 165 || md.length < 100) throw new Error(`${a.slug}: final meta description ${md.length} chars, outside 100-165`);
   const pub = a.publishedAt ?? `${a.date}T00:00:00+05:00`;
   const upd = a.updatedAt ?? `${a.updated}T00:00:00+05:00`;
   if (new Date(upd).getTime() < new Date(pub).getTime()) throw new Error(`${a.slug}: updatedAt ${upd} before publishedAt ${pub}`);
+  if (a.verdict !== "CONFIRMED" && /gold VERIFIED badge/i.test(a.imageAlt)) throw new Error(`${a.slug}: DEVELOPING story alt claims a gold VERIFIED badge — brand shield must not read as the verdict`);
+  if (!categories.some((c) => c.slug === a.category)) throw new Error(`${a.slug}: unknown category ${a.category}`);
+  for (const e of a.entities ?? []) if (!entities.some((x) => x.slug === e)) throw new Error(`${a.slug}: unknown topic hub ${e} (category hubs live under /category, not /topics)`);
+  // Source independence: relays of one underlying report are one source.
+  const origins = a.sources.map((src) => (src.origin ?? (src.type === "reporting" ? rootPub(src) : `${rootPub(src)}: ${src.title}`)).toLowerCase());
+  for (const o of new Set(origins)) if (origins.filter((x) => x === o).length > 2) throw new Error(`${a.slug}: >2 sources share origin "${o}" — syndication/relays are not independence`);
+  if (new Set(origins).size < 3) throw new Error(`${a.slug}: only ${new Set(origins).size} distinct source origins — need at least 3 genuinely independent origins`);
+  for (const src of a.sources) if ((/reporting/i.test(src.publisher) || /relayed|relaying/i.test(src.supports)) && !src.origin) throw new Error(`${a.slug}: relay source (${src.publisher}) must declare its origin`);
+}
+for (const key of ["description", "seoTitle"] as const) {
+  const vals = articles.map((a) => a[key] ?? "");
+  if (new Set(vals).size !== vals.length) throw new Error(`duplicate article ${key} — every page needs a unique meta/OG ${key}`);
 }
 
 // Full ISO timestamps for schema/meta/sitemap. Exact publish time only where known;

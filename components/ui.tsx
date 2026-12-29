@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { articles, formatDate, type Article } from "@/lib/articles";
+import { articles, formatInstantDate, publishedISO, verdictText, type Article } from "@/lib/articles";
 
 export function Badge({ verdict }: { verdict: Article["verdict"] }) {
   return verdict === "CONFIRMED"
@@ -14,12 +14,13 @@ export function ArticleCard({ article, priority = false }: { article: Article; p
     <article className="group flex flex-col overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-[0_14px_40px_rgba(6,13,36,0.07)] transition duration-300 hover:-translate-y-1.5 hover:shadow-[0_28px_60px_rgba(6,13,36,0.16)]">
       <Link href={`/articles/${article.slug}`} className="relative block aspect-[16/9] overflow-hidden bg-navy-900" aria-label={article.title}>
         <Image src={article.image} alt={article.imageAlt} fill priority={priority} sizes="(max-width: 768px) 90vw, 420px" className="object-cover transition duration-500 group-hover:scale-[1.03]" />
+        <span className="absolute top-3 left-3"><Badge verdict={article.verdict} /></span>
       </Link>
       <div className="flex flex-1 flex-col gap-3 p-6">
         <div className="flex flex-wrap items-center gap-3"><Badge verdict={article.verdict} />
           <p className="text-xs font-bold tracking-[0.14em] text-slate-500 uppercase">
             <Link className="text-navy-700 hover:text-gold-500" href={`/category/${article.category}`}>{article.categoryLabel}</Link>
-            <span aria-hidden> · </span><time dateTime={article.date}>{formatDate(article.date)}</time>
+            <span aria-hidden> · </span><time dateTime={publishedISO(article)}>{formatInstantDate(publishedISO(article))} UTC</time>
           </p></div>
         <h3 className="font-display text-[22px] leading-[1.15] font-extrabold">
           <Link href={`/articles/${article.slug}`} className="hover:underline decoration-gold-400 decoration-4 underline-offset-4">{article.title}</Link>
@@ -80,7 +81,7 @@ export function MostWatched() {
               <Link href={`/articles/${a.slug}`} className="flex min-h-11 items-center gap-5 p-6 transition hover:bg-white/5 md:px-10">
                 <span className="font-display text-4xl font-black text-gold-400">{i + 1}</span>
                 <span className="flex-1"><span className="block font-display text-lg leading-snug font-extrabold">{a.title}</span>
-                <span className="text-sm text-slate-400">{formatDate(a.date)} · {a.verdict} · {a.sources.length} references</span></span>
+                <span className="text-sm text-slate-400">{formatInstantDate(publishedISO(a))} UTC · {verdictText(a)} · {a.sources.length} references</span></span>
               </Link>
             </li>
           ))}

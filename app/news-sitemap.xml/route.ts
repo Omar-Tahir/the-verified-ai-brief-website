@@ -2,7 +2,7 @@ import { articles, publishedISO } from "@/lib/articles";
 
 // Google News sitemap: only articles published in the last 48 hours.
 // Revalidated hourly so entries age out without a redeploy.
-export const revalidate = 3600;
+export const dynamic = "force-dynamic";
 
 const base = "https://theverifiedaibrief.com";
 const esc = (s: string) =>
