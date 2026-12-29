@@ -23,6 +23,491 @@ export const categories = [
 ];
 export const articles: Article[] = [
 {
+  "slug": "trump-refuses-sign-ai-chip-law-becomes-law-anyway",
+  "title": "Trump refuses to sign the AI chip law — it becomes law anyway",
+  "headline": "Trump Refuses to Sign the AI Chip Law — It Becomes Law Anyway Without Him",
+  "description": "Trump reversed in three days: he will not sign the Export Controls Modernization Act, but will not veto it either, so it becomes law in early January.",
+  "verdict": "CONFIRMED",
+  "verdictLabel": "CONFIRMED — Trump's 27 December refusal and the unsigned-enactment path; AP says 1 January, other reporting says 2 January",
+  "date": "2026-12-29",
+  "updated": "2026-12-29",
+  "publishedAt": "2026-12-29T13:00:00+05:00",
+  "updatedAt": "2026-12-29T16:35:00+05:00",
+  "category": "regulation",
+  "categoryLabel": "AI Regulation",
+  "cover": "/assets/trump-wont-sign-cover.jpg",
+  "image": "/assets/landscape/trump-wont-sign.jpg",
+  "imageAlt": "Reel cover: Won't sign, law anyway, Capitol and AI chip, gold VERIFIED badge",
+  "lede": "Trump refuses to sign America's AI chip law — and it becomes law anyway. On 24 December he said he would sign the bill curbing China's access to advanced AI chips. On 27 December he reversed, calling the Export Controls Modernization Act of 2026 misguided and dangerous, but refusing to veto it. Congress passed it unanimously, 331-0 in the House. Top-tier chips to China face licence denial, exported chips must prove where they are, and penalties reach $1.2 million. It becomes law in early January without his signature. Congress forcing the chip war, or Trump dodging blame?",
+  "keyFacts": [
+    "On 27 December 2026 Trump wrote: 'I will allow this misguided Legislation to move forward, but will not sign it, because it is so bad and dangerous for our Country, and its National Security.'",
+    "That reversed his 24 December position, when he told reporters he would sign the bill despite saying it could cause 'lots of problems'.",
+    "Congress passed S. 6088, the Export Controls Modernization Act of 2026, by unanimous consent in the Senate on 20 December and 331-0 in the House on 21 December.",
+    "If a president neither signs nor vetoes a bill within 10 days, excluding Sundays, while Congress can receive a veto, it becomes law without a signature. AP dates enactment to 1 January; Bloomberg reporting via The Hindu BusinessLine says 2 January — the exact day differs across reporting.",
+    "AP reports this would be the third law enacted without Trump's signature across his two terms.",
+    "Licences for top-tier 'restricted' chips must be denied to entities in countries of concern, including China; the chip thresholds are locked for 18 months. That is not a ban on all AI chips for 18 months.",
+    "Within one year, exported covered data-centre chips must carry a security mechanism — such as location verification, audits or attestations — showing they were not diverted. A kill switch or geofencing is not mandated.",
+    "The civil penalty cap rises to the greater of $1.2 million or four times the transaction value. Trump said the law damages relations with China; Beijing had warned of retaliation."
+  ],
+  "checked": [
+    {
+      "claim": "Trump said he would sign, then reversed",
+      "finding": "CONFIRMED — 24 December he said he would sign; on 27 December he said he would not sign but would allow it to move forward. AP, Al Jazeera and USA Today quote the same post."
+    },
+    {
+      "claim": "The bill becomes law without his signature",
+      "finding": "CONFIRMED mechanism — neither signing nor vetoing within 10 days excluding Sundays enacts it while Congress can receive a veto. The exact day is disputed in reporting: AP says 1 January, other reporting says 2 January."
+    },
+    {
+      "claim": "Congress passed it unanimously, 331-0 in the House",
+      "finding": "CONFIRMED — Senate unanimous consent 20 December, House 331-0 on 21 December, per reporting and the Kelley Drye advisory on S. 6088."
+    },
+    {
+      "claim": "All AI chips to China are banned for 18 months",
+      "finding": "CORRECTED — licences for the top 'restricted' tier must be denied to entities in countries of concern; the 18 months is how long the technical thresholds are locked, not a blanket ban period."
+    },
+    {
+      "claim": "Exported chips must prove their location, with a kill switch",
+      "finding": "PARTLY CONFIRMED — a chip security mechanism is required within one year, and location verification is one permitted route alongside audits and attestations. The bill does not mandate a kill switch or geofencing."
+    },
+    {
+      "claim": "Penalties hit $1.2 million",
+      "finding": "CONFIRMED as a cap — the greater of $1.2 million or four times the transaction value, per the Kelley Drye advisory on the bill text."
+    },
+    {
+      "claim": "The law damages China ties and Beijing will retaliate",
+      "finding": "TRUMP'S CLAIM, reported warning — Trump gave damage to the China relationship as his reason; Beijing had warned of countermeasures. Whether retaliation follows is not yet established."
+    }
+  ],
+  "notConfirmed": "The exact enactment day — 1 January per AP, 2 January in other reporting — and whether Beijing retaliates, and how aggressively the Commerce Department implements the licensing, cloud-access and chip-security rules, are not yet established. Trump's stated reasons are his claims, not findings.",
+  "bodySections": [
+    {
+      "heading": "A reversal in three days",
+      "paragraphs": [
+        "The sequence is the story. On 24 December Trump said he would sign the Export Controls Modernization Act, while warning it could cause lots of problems. Three days later, in a long Truth Social post, he called it unnecessary, ridiculous and dangerous, said it did serious damage to the relationship with China — and then declined to veto it. 'I will allow this misguided Legislation to move forward, but will not sign it,' he wrote.",
+        "That combination is rare. A veto would have sent the bill back to a Congress that passed it unanimously; a signature would have put his name on a law he says he opposes. Doing neither lets the law take effect in early January while he distances himself from it — the third unsigned enactment of his two terms, according to AP. Reporting differs on whether the day is 1 or 2 January, so this article does not assert one date as settled."
+      ]
+    },
+    {
+      "heading": "What the law actually does",
+      "paragraphs": [
+        "S. 6088 writes chip controls into statute. From enactment, exporting covered or restricted chips to entities located or headquartered in a country of concern — including China — needs a licence, and for the top restricted tier those licences must be denied. The technical thresholds defining the tiers cannot be loosened for 18 months, which is the real meaning of the 18-month figure often simplified into a ban.",
+        "Two enforcement pieces follow on a clock. Cloud and remote access to covered chips by country-of-concern persons needs licensing rules within 60 days. And within one year, exported covered data-centre chips must be secured by a mechanism that can show they were not diverted — periodic audits, attestations, or ping-based location verification. The bill expressly does not require a kill switch or geofencing. Civil penalties rise to the greater of $1.2 million or four times the transaction value."
+      ]
+    }
+  ],
+  "analysis": [
+    "Congress, not the president, is driving the chip war here: a unanimous vote left Trump choosing between owning a law he calls dangerous and vetoing his own party's unanimous bill. Refusing to sign while refusing to veto splits that difference — the restrictions land, the blame is contested, and Beijing's response will test whether the unsigned route bought any diplomatic cover."
+  ],
+  "whyItMatters": "These controls decide whether China's AI labs can legally obtain top-tier American chips, directly or through the cloud, and they bind future administrations by putting thresholds in statute. How they are implemented — and whether Beijing retaliates — shapes the AI race more than any single product launch.",
+  "whatChangesVerdict": "The formal enactment date and public law number; Commerce Department licensing and chip-security rules; any Beijing countermeasures; or a Trump move to sign, veto or direct non-enforcement before the deadline expires.",
+  "faqs": [
+    {
+      "q": "Can a bill become law without the president's signature?",
+      "a": "Yes. If the president neither signs nor vetoes it within 10 days, excluding Sundays, and Congress remains able to receive a veto, it becomes law unsigned."
+    },
+    {
+      "q": "When does the chip law take effect?",
+      "a": "In early January 2027. AP says 1 January; other reporting says 2 January. The exact day differs across reports and is not asserted here as settled."
+    },
+    {
+      "q": "Did Congress really pass it unanimously?",
+      "a": "Yes — Senate unanimous consent on 20 December and a 331-0 House vote on 21 December 2026."
+    },
+    {
+      "q": "Are all AI chips to China banned for 18 months?",
+      "a": "No. Licences for the top restricted tier must be denied to entities in countries of concern; 18 months is how long the tier thresholds are locked."
+    },
+    {
+      "q": "Must exported chips have a kill switch?",
+      "a": "No. A security mechanism such as location verification, audits or attestations is required within one year; a kill switch or geofencing is not mandated."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "U.S. Congress (Congressional Record)",
+      "title": "S. 6088 Export Controls Modernization Act of 2026 — bill text, 21 December 2026",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8119.htm",
+      "type": "primary",
+      "supports": "Primary bill text for the licensing tiers, chip-security mechanism and penalty provisions",
+      "accessedAt": "2026-12-29",
+      "publishedAt": "2026-12-21"
+    },
+    {
+      "publisher": "Associated Press via WVLT",
+      "origin": "Associated Press, 27 December 2026",
+      "title": "Trump lets chip export controls become law without signature",
+      "url": "https://www.wvlt.tv/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-it-can-become-law-without-him/",
+      "type": "reporting",
+      "supports": "27 December refusal quote, unanimous passage, Jan 1 enactment date, third unsigned law, location verification",
+      "accessedAt": "2026-12-29",
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "publisher": "Al Jazeera",
+      "title": "Trump refuses to sign US Congress's effort to restrict chip sales to China",
+      "url": "https://www.aljazeera.com/amp/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china",
+      "type": "reporting",
+      "supports": "Verbatim refusal quote, Senate unanimous consent 20 Dec, House 331-0, 24 Dec sign position, early-January enactment",
+      "accessedAt": "2026-12-29",
+      "publishedAt": "2026-12-28"
+    },
+    {
+      "publisher": "USA Today",
+      "origin": "USA Today with Reuters contributing, 27 December 2026",
+      "title": "Trump to allow AI chip export bill to become law without signing",
+      "url": "https://www.usatoday.com/story/news/politics/2026/12/27/trump-ai-chip-export-bill-law-china/93373715007/",
+      "type": "reporting",
+      "supports": "Reversal from 24 Dec, 10-days-excluding-Sundays mechanism, unanimous passage",
+      "accessedAt": "2026-12-29",
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "publisher": "Kelley Drye & Warren LLP",
+      "origin": "Kelley Drye client advisory on S. 6088",
+      "title": "Congress Sends AI Chip Export Control Package to the President",
+      "url": "https://www.kelleydrye.com/viewpoints/client-advisories/congress-sends-ai-chip-export-control-package-to-the-president-what-the-export-controls-modernization-act-means-for-your-business",
+      "type": "reporting",
+      "supports": "Restricted-tier licence denial, thresholds locked 18 months, chip security within one year, no kill switch/geofencing, $1.2M or 4x penalty cap, House 331-0",
+      "accessedAt": "2026-12-29",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "publisher": "The Hindu BusinessLine",
+      "origin": "Bloomberg, 29 December 2026",
+      "title": "Trump to let China chip curbs become law, testing trade truce",
+      "url": "https://www.thehindubusinessline.com/news/world/trump-to-let-china-chip-curbs-become-law-testing-trade-truce/article71867278.ece",
+      "type": "reporting",
+      "supports": "Refusal quote, unanimous passage, Jan 2 enactment date in Bloomberg reporting — the date discrepancy flagged in this article",
+      "accessedAt": "2026-12-29",
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "publisher": "The Business Times",
+      "origin": "Reuters via The Business Times, 28 December 2026",
+      "title": "Trump will let China chip curbs become law but will not sign legislation",
+      "url": "https://www.businesstimes.com.sg/international/global/trump-will-let-china-chip-curbs-become-law-will-not-sign-legislation",
+      "type": "reporting",
+      "supports": "27 Dec announcement, unanimous House and Senate, tracking mandates, constitutional 10-day rule",
+      "accessedAt": "2026-12-29",
+      "publishedAt": "2026-12-28"
+    }
+  ]
+},
+{
+  "slug": "seven-researchers-sworn-ai-safety-cut-alleged",
+  "title": "Seven researchers swear AI safety was cut — companies dispute it",
+  "headline": "Seven Researchers Swear AI Safety Checks Were Cut — OpenAI and Anthropic Dispute It",
+  "description": "Sworn declarations allege OpenAI, Anthropic and Meta waived safety reviews. Reuters could not verify the claims; responses are due 30 December.",
+  "verdict": "DEVELOPING",
+  "verdictLabel": "REPORTED-DEVELOPING — sworn allegations in the four-state lawsuit, disputed by OpenAI and Anthropic; no court has ruled",
+  "date": "2026-12-29",
+  "updated": "2026-12-29",
+  "publishedAt": "2026-12-29T16:35:00+05:00",
+  "updatedAt": "2026-12-29T16:35:00+05:00",
+  "category": "safety",
+  "categoryLabel": "AI Safety",
+  "cover": "/assets/seven-researchers-sworn-cover.jpg",
+  "image": "/assets/landscape/seven-researchers-sworn.jpg",
+  "imageAlt": "Reel cover: 7 sworn, safety cut, red REPORTED tag",
+  "lede": "Seven AI researchers have sworn, under penalty of perjury, that safety checks were cut. Their declarations, reported by Reuters, accuse OpenAI, Anthropic and Meta of waiving reviews and backtracking commitments. One claims a researcher warned a model was the most misaligned ever released — and lost a promotion. OpenAI disputes that. Anthropic disputes the claims. Four states want advanced models halted until independent safety checks exist. Responses are due 30 December. Whistleblowers, or legal theatre?",
+  "keyFacts": [
+    "Seven current or former AI researchers gave sworn declarations — statements under penalty of perjury — filed with the four-state lawsuit in the U.S. District Court for Rhode Island, No. 1:26-cv-00944, Reuters reported on 28 December 2026.",
+    "The declarations allege the companies waived safety reviews, backtracked on commitments and kept weak safeguards against espionage. Reuters said it could not independently verify the accuracy of the claims.",
+    "Each researcher was responding to a civil investigative demand from the state attorneys general — an administrative subpoena-type demand about safety concerns related to their employment.",
+    "One declaration says a researcher called the upcoming GPT-5.6 Sol 'the most misaligned model OpenAI has ever released' in an internal post and was later told he would not be promoted, in part because of it. OpenAI denied that allegation.",
+    "Another declaration quotes Anthropic chief executive Dario Amodei describing an internal safety standard as 'held together with bobby pins and duct tape'. That is an allegation via a former employee, not a verified document release.",
+    "OpenAI and Anthropic broadly disputed rushing releases or ignoring valid internal criticism; Meta declined to comment, Reuters reported.",
+    "Rhode Island, Kentucky, New Hampshire and New Mexico seek to halt development or release of more advanced models until an independent process establishes safety; the suit seeks no damages, per the Rhode Island attorney general.",
+    "Responses to the injunction motion are due 30 December 2026. No judge has ruled on the declarations or the injunction."
+  ],
+  "checked": [
+    {
+      "claim": "Seven researchers swore safety checks were cut",
+      "finding": "CONFIRMED filings, ALLEGED contents — the sworn declarations exist and were filed in No. 1:26-cv-00944; whether safety checks were actually cut is alleged and disputed, and Reuters could not independently verify it."
+    },
+    {
+      "claim": "Reviews were waived and commitments backtracked at OpenAI, Anthropic and Meta",
+      "finding": "ALLEGED — that is what the declarations describe. OpenAI and Anthropic broadly dispute rushing releases or ignoring criticism; Meta declined comment."
+    },
+    {
+      "claim": "A researcher called GPT-5.6 Sol the most misaligned model ever and lost a promotion",
+      "finding": "ALLEGED and DISPUTED — a former OpenAI employee's declaration reports the internal post and the promotion outcome; OpenAI denied the allegation and Reuters could not identify the researcher."
+    },
+    {
+      "claim": "Amodei called Anthropic's safety standard 'bobby pins and duct tape'",
+      "finding": "ALLEGED — quoted in a former Anthropic employee's declaration about an internal document; not independently verified in the reporting checked."
+    },
+    {
+      "claim": "Four states want advanced models halted",
+      "finding": "CONFIRMED — the lawsuit seeks an injunction against developing or releasing more advanced models until an independent safety process exists, with no damages sought."
+    },
+    {
+      "claim": "A judge has ruled for the states",
+      "finding": "NO — responses to the injunction motion are due 30 December 2026 and no court has ruled on the declarations or the motion."
+    }
+  ],
+  "notConfirmed": "Whether the alleged waived reviews, backtracked commitments, espionage-safeguard gaps, the GPT-5.6 Sol post and promotion dispute, or the Amodei quote are accurate is unverified — Reuters could not independently verify the declarations, the companies dispute the picture, and no court has tested the evidence. How the attorneys general selected the seven researchers is also unknown.",
+  "bodySections": [
+    {
+      "heading": "Sworn does not mean proven",
+      "paragraphs": [
+        "A declaration is a sworn statement made under penalty of perjury, which gives these accounts legal weight — and limits. The seven researchers were answering civil investigative demands from the attorneys general, so their statements were gathered by one side of a lawsuit, selected by a process Reuters could not determine, and have not been cross-examined. Reuters, which reported the declarations on 28 December, states plainly that it could not independently verify their accuracy.",
+        "Inside that frame, the allegations are specific: waived safety reviews, commitments quietly backtracked, weak safeguards against espionage. The two most quoted details — a researcher allegedly calling GPT-5.6 Sol the most misaligned model OpenAI has ever released and then losing a promotion, and Dario Amodei allegedly describing an Anthropic safety standard as held together with bobby pins and duct tape — are both single-declaration accounts. OpenAI denied the promotion allegation; OpenAI and Anthropic broadly dispute rushing releases or ignoring valid criticism; Meta declined to comment."
+      ]
+    },
+    {
+      "heading": "What the court is being asked to do",
+      "paragraphs": [
+        "The declarations support the four states' bid for an injunction: no development or release of more advanced models until an independent process has established their safety. Rhode Island, Kentucky, New Hampshire and New Mexico filed on 16 December, alleging public-nuisance violations and ultrahazardous activity, and seek no damages. That makes this a fight over who certifies safety — the labs themselves, or an outside process a court supervises.",
+        "The next hard date is 30 December 2026, when responses to the injunction motion are due. Until those filings and a hearing test the declarations against the companies' evidence, the honest verdict stays where this article puts it: the filings are confirmed, the safety-cut claims are alleged and disputed."
+      ]
+    }
+  ],
+  "analysis": [
+    "The declarations matter less as proof than as a change in who is speaking: insiders, under oath, in a case asking a court to pause frontier development. But oath plus specificity is still one side's evidence. The 30 December responses — and whether the companies answer the particular claims or only the general picture — will show how much of this survives contact with the other side."
+  ],
+  "whyItMatters": "If a court accepts that labs cannot be trusted to certify their own safety, independent oversight becomes a legal requirement rather than a voluntary pledge — changing release timelines for every frontier model. If the claims collapse under scrutiny, the opposite precedent is set.",
+  "whatChangesVerdict": "The companies' 30 December injunction responses; a hearing or ruling on the injunction; corroboration or retraction of the GPT-5.6 Sol and Amodei-quote allegations; or the full declarations entering wider public scrutiny.",
+  "faqs": [
+    {
+      "q": "Did seven researchers really swear safety was cut?",
+      "a": "Seven researchers filed sworn declarations alleging waived reviews and backtracked commitments. The filings are confirmed; the claims are alleged, disputed, and Reuters could not independently verify them."
+    },
+    {
+      "q": "Which companies are accused?",
+      "a": "The declarations concern OpenAI, Anthropic and Meta. OpenAI and Anthropic broadly dispute the picture; Meta declined to comment."
+    },
+    {
+      "q": "What is the GPT-5.6 Sol claim?",
+      "a": "A declaration says a researcher called it the most misaligned model OpenAI has ever released and then lost a promotion in part for that post. OpenAI denied the allegation."
+    },
+    {
+      "q": "What do the four states want?",
+      "a": "An injunction halting development or release of more advanced models until an independent safety process exists. They seek no damages."
+    },
+    {
+      "q": "Has a judge ruled?",
+      "a": "No. Responses to the injunction motion are due 30 December 2026; no court has ruled on the declarations or the motion."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Reuters",
+      "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
+      "url": "https://www.reuters.com/legal/litigation/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-2026-12-28/",
+      "type": "reporting",
+      "supports": "Seven sworn declarations, waived reviews/backtracked commitments/espionage safeguards alleged, GPT-5.6 Sol and Amodei-quote allegations, company disputes, Meta no comment, Reuters could not verify",
+      "accessedAt": "2026-12-29",
+      "publishedAt": "2026-12-28"
+    },
+    {
+      "publisher": "Rhode Island Attorney General",
+      "title": "Attorney General Neronha, bipartisan coalition sue AI companies seeking independent safety oversight",
+      "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent",
+      "type": "primary",
+      "supports": "Primary state release: four-state suit, independent safety oversight sought, no financial penalties",
+      "accessedAt": "2026-12-29",
+      "publishedAt": "2026-12-16"
+    },
+    {
+      "publisher": "New Mexico Department of Justice",
+      "title": "Attorney General Raúl Torrez leads bipartisan lawsuit against major AI companies",
+      "url": "https://nmdoj.gov/press-release/attorney-general-raul-torrez-leads-bipartisan-lawsuit-against-major-ai-companies-seeking-independent-safety-oversight-and-safer-development-practices/",
+      "type": "primary",
+      "supports": "Second plaintiff state's primary release on the lawsuit and independent safety oversight",
+      "accessedAt": "2026-12-29",
+      "publishedAt": "2026-12-16"
+    },
+    {
+      "publisher": "AI Litigation Tracker",
+      "origin": "CourtListener docket, No. 1:26-cv-00944 (D.R.I.), checked 29 December 2026",
+      "title": "AI Injunction Test: Sworn CID Responses in States' Suit",
+      "url": "https://ailitigationtracker.org/news/rhode-island-researcher-declarations-injunction-evidence/",
+      "type": "reporting",
+      "supports": "Case number, declarations filed 16 Dec as exhibits, seven people, responses due 30 Dec 2026, no ruling",
+      "accessedAt": "2026-12-29",
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "publisher": "Associated Press via WVLT",
+      "origin": "Associated Press, 16 December 2026",
+      "title": "AI companies sued by 4 states seeking more safety measures",
+      "url": "https://www.wvlt.tv/2026/12/16/four-states-sue-ai-companies-seeking-more-safety-measures-before-high-risk-ai-is-released/",
+      "type": "reporting",
+      "supports": "Four-state filing and safety-measures-before-release demand at filing",
+      "accessedAt": "2026-12-29",
+      "publishedAt": "2026-12-16"
+    },
+    {
+      "publisher": "CNN",
+      "title": "States sue AI companies to block 'out-of-control' models",
+      "url": "https://www.cnn.com/2026/12/16/business/states-sue-ai-companies?cid=external-feeds_iluminar_meta",
+      "type": "reporting",
+      "supports": "Independent filing-day coverage of the four-state suit and the halt-models demand",
+      "accessedAt": "2026-12-29",
+      "publishedAt": "2026-12-16"
+    }
+  ]
+},
+{
+  "slug": "china-81-article-draft-ai-law-text-unpublished",
+  "title": "China writes an 81-article AI law — the text is still unpublished",
+  "headline": "China's 81-Article Draft AI Law Enters First Reading — Full Text Still Unpublished",
+  "description": "Xinhua: China's draft AI law, six chapters and 81 articles, began first reading on 28 December. Definitions and penalties are unpublished; not law yet.",
+  "verdict": "CONFIRMED",
+  "verdictLabel": "CONFIRMED draft submission and first reading (Xinhua) — NOT law; full text, definitions and penalties unpublished",
+  "date": "2026-12-29",
+  "updated": "2026-12-29",
+  "publishedAt": "2026-12-29T16:35:00+05:00",
+  "updatedAt": "2026-12-29T16:35:00+05:00",
+  "category": "regulation",
+  "categoryLabel": "AI Regulation",
+  "cover": "/assets/china-81-articles-cover.jpg",
+  "image": "/assets/landscape/china-81-articles.jpg",
+  "imageAlt": "Reel cover: 81 articles, China secret, gold VERIFIED badge",
+  "lede": "China has written an 81-article AI law — and nobody outside the legislature can read it. Xinhua says the draft entered its first reading on 28 December: six chapters, tiered oversight, special rules for critical AI, and legal liability when safety fails. But the full text, definitions and penalties are unpublished. It is not law yet. First reading is step one. Should a law governing AI be secret while it is written?",
+  "keyFacts": [
+    "A draft Artificial Intelligence Law was submitted on 28 December 2026 to the 26th session of the 14th National People's Congress Standing Committee, which runs 28-31 December, Xinhua reported.",
+    "The draft has six chapters and 81 articles covering AI development, governance and international cooperation, and is described by Xinhua as foundational, comprehensive legislation for the sector.",
+    "Xinhua's summary groups it into five areas: overall requirements, promoting AI development, strengthening governance, international cooperation, and legal liability.",
+    "Governance is tiered and category-based, with special provisions for 'key' or 'critical' AI — a category the published summary does not define.",
+    "Legal liability attaches to failing safety obligations and causing safety risks or serious consequences, per the summary; no penalty amounts are published.",
+    "The full text, definitions, thresholds and penalties have not been published. What exists publicly is Xinhua's summary.",
+    "First reading is not passage: bills before the Standing Committee generally go through three readings before a vote, and no voting or effective date has been announced."
+  ],
+  "checked": [
+    {
+      "claim": "China submitted an 81-article draft AI law for first reading",
+      "finding": "CONFIRMED — Xinhua, 28 December 2026: draft submitted to the NPC Standing Committee's 26th session (28-31 December), six chapters, 81 articles."
+    },
+    {
+      "claim": "The draft covers development, governance and international cooperation",
+      "finding": "CONFIRMED per Xinhua's summary — five areas including tiered governance, special rules for key/critical AI, and legal liability for safety failures."
+    },
+    {
+      "claim": "The full text is public",
+      "finding": "NO — the text, definitions, tier thresholds and penalty levels are unpublished; only the Xinhua summary is public."
+    },
+    {
+      "claim": "'Critical AI' is defined and penalties are set",
+      "finding": "NOT CONFIRMED — the summary creates the category and the liability principle without defining the term or stating amounts."
+    },
+    {
+      "claim": "The law is passed or in force",
+      "finding": "NO — first reading only. Standing Committee bills generally need three readings before a vote; no vote or effective date is announced."
+    },
+    {
+      "claim": "Most coverage independently confirms the details",
+      "finding": "CORRECTED — most coverage derives from the same Xinhua summary. This article counts it as one primary account, not many independent confirmations."
+    }
+  ],
+  "notConfirmed": "Everything inside the 81 articles beyond Xinhua's five-area summary: the definition of key/critical AI, tier thresholds, which agencies enforce what, penalty amounts, treatment of foreign providers, and the timetable for publication, further readings and any vote.",
+  "bodySections": [
+    {
+      "heading": "A foundational law, described but not shown",
+      "paragraphs": [
+        "Xinhua calls the draft basic, comprehensive legislation for artificial intelligence — the statute under which China's existing sector rules would sit. Its summary promises a national coordination mechanism, an innovation system, tiered and category-based governance, special provisions for key AI, international cooperation toward global AI rules, and legal liability when safety obligations are ignored. That architecture is confirmed as the draft's stated design.",
+        "What cannot be checked is everything that would make it bite. 'Key AI' is undefined in public. The tiers have no published thresholds. Liability has no published amounts. A company trying to comply today could not read the obligations it is being promised. That gap — between a confirmed legislative step and an unreadable text — is the story, and it is why this verdict confirms the submission while refusing to describe the law's contents beyond the summary."
+      ]
+    },
+    {
+      "heading": "First reading is step one",
+      "paragraphs": [
+        "The session running 28-31 December is the draft's first reading, the opening of Standing Committee deliberation. Under China's Legislation Law, bills generally receive three readings before a vote, and drafts are generally published for public comment along the way — neither a publication date nor a voting date has been announced for this one.",
+        "So the honest timeline is: submitted 28 December, contents summarised by state media, text unpublished, not law. Anyone claiming to know the penalties, the definitions or the start date is going beyond the public record. When the text appears — if it appears for comment — the verdict can move from confirming a process to checking a law."
+      ]
+    }
+  ],
+  "analysis": [
+    "China is moving from sector rules to a single AI statute while keeping the statute itself out of public view during its first reading. The structure Xinhua describes — tiered governance, a critical-AI category, liability for safety failures — mirrors the direction of AI law elsewhere; the secrecy of the text does not. The next signal that matters is publication for comment, not another summary."
+  ],
+  "whyItMatters": "China is one of the two largest AI powers. An 81-article foundational law will govern its labs, platforms and exporters — and, through supply chains and standards, firms far beyond China. Its definitions and penalties, once published, will be read in every boardroom that sells AI.",
+  "whatChangesVerdict": "Publication of the full draft text for public comment; a definition of key/critical AI and penalty levels; a second-reading date; or a vote and effective date from the NPC Standing Committee.",
+  "faqs": [
+    {
+      "q": "Is China's AI law in force?",
+      "a": "No. The draft began its first reading on 28 December 2026. Bills generally need three Standing Committee readings before a vote; no vote or effective date is announced."
+    },
+    {
+      "q": "How long is the draft?",
+      "a": "Six chapters and 81 articles, covering development, governance and international cooperation, according to Xinhua."
+    },
+    {
+      "q": "Can the public read the text?",
+      "a": "No. The full text, definitions and penalties are unpublished; only Xinhua's summary is public."
+    },
+    {
+      "q": "What is 'critical AI'?",
+      "a": "A category singled out for special provisions in the summary — but the published summary does not define it."
+    },
+    {
+      "q": "What penalties does it set?",
+      "a": "Unknown. The summary establishes legal liability for safety failures without publishing amounts."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Xinhua",
+      "title": "China's top legislature mulls draft AI law",
+      "url": "https://english.news.cn/20261228/4bca4c36ca1e419ea215b8d95c5b98c7/c.html",
+      "type": "primary",
+      "supports": "Primary state-agency account: first reading 28 Dec, 26th session 28-31 Dec, six chapters, 81 articles, development/security balance, national coordination mechanism",
+      "accessedAt": "2026-12-29",
+      "publishedAt": "2026-12-28"
+    },
+    {
+      "publisher": "Xinhua",
+      "title": "China Focus: China seeks to steer AI development, strengthen safety governance through new legislation",
+      "url": "https://english.news.cn/20261228/29c00ff8e5164db5a8206b3dddacbcd9/c.html",
+      "type": "primary",
+      "supports": "Foundational/comprehensive framing, development/governance/international cooperation provisions, room for sector rules",
+      "accessedAt": "2026-12-29",
+      "publishedAt": "2026-12-28"
+    },
+    {
+      "publisher": "Times of India",
+      "origin": "Xinhua, 28 December 2026",
+      "title": "Who is responsible when AI makes a dangerous mistake? China proposes an 81-article law",
+      "url": "https://timesofindia.indiatimes.com/technology/aiq/who-is-responsible-when-ai-makes-a-dangerous-mistake-china-proposes-an-81-article-law-to-regulate-the-technology-set-safety-rules-and-hold-those-responsible-accountable/articleshow/137097031.cms",
+      "type": "reporting",
+      "supports": "First reading, six chapters/81 articles, five areas, no detailed penalties in the summary, first reading is not approval",
+      "accessedAt": "2026-12-29",
+      "publishedAt": "2026-12-28"
+    },
+    {
+      "publisher": "People's Daily Online",
+      "origin": "Xinhua, 21 December 2026",
+      "title": "China's top legislature to consider AI law proposal at year-end session",
+      "url": "https://en.people.cn/n3/2026/1222/c90000-20531601.html",
+      "type": "reporting",
+      "supports": "Session scheduled 28-31 Dec with draft AI law on the agenda, decided 21 Dec",
+      "accessedAt": "2026-12-29",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "publisher": "llms.blog",
+      "origin": "llms.blog analysis of Xinhua summary and NPC agenda, 28 December 2026",
+      "title": "China Puts Its First National AI Law Before Lawmakers. The Text Is Still Hidden.",
+      "url": "https://www.llms.blog/posts/china-puts-its-first-national-ai-law-before-lawmakers-the-text-is-still-hidden",
+      "type": "reporting",
+      "supports": "Text not released, three-readings/public-comment process, session dates, unknowns list",
+      "accessedAt": "2026-12-29",
+      "publishedAt": "2026-12-28"
+    },
+    {
+      "publisher": "Licentium",
+      "origin": "Licentium analysis of Xinhua summary, 29 December 2026",
+      "title": "China's Draft AI Law Goes to First NPC Standing Committee Reading, 28 December 2026",
+      "url": "https://www.licentium.io/post/china-npcsc-artificial-intelligence-law-draft-first-reading-28-december-2026",
+      "type": "reporting",
+      "supports": "Tiered/classified governance, special key-AI provisions, liability scope, key AI undefined, no penalty amounts, not adopted",
+      "accessedAt": "2026-12-29",
+      "publishedAt": "2026-12-29"
+    }
+  ]
+},
+{
   "slug": "oracle-reported-41000-fewer-workers-cloud-500",
   "title": "Oracle leaders reportedly want 41,000 fewer workers; co-CEO says cloud needs 500",
   "headline": "Oracle Leaders Reportedly Want 41,000 Fewer Workers — Co-CEO Says Cloud Could Run With 500",
@@ -5756,6 +6241,9 @@ export const articles: Article[] = [
 ];
 // Real credited photos (Wikimedia Commons / White House) + reel covers, Omar-approved 2026-12-19.
 const photoMap: Record<string, { cover: string; photos: ArticlePhoto[] }> = {
+  "trump-refuses-sign-ai-chip-law-becomes-law-anyway": { cover: "/assets/trump-wont-sign-cover.jpg", photos: [{ src: "/assets/photos/trump-wont-sign.jpg", alt: "The United States Capitol illuminated at dusk", caption: "The United States Capitol in Washington (file photo). Congress passed S. 6088 unanimously; Trump refused to sign it and refused to veto it, so it becomes law unsigned in early January.", credit: "Photo: Architect of the Capitol, public domain, via Wikimedia Commons" }] },
+  "seven-researchers-sworn-ai-safety-cut-alleged": { cover: "/assets/seven-researchers-sworn-cover.jpg", photos: [{ src: "/assets/photos/seven-researchers-sworn.jpg", alt: "Rhode Island Attorney General Peter Neronha", caption: "Rhode Island Attorney General Peter Neronha (file photo), a lead plaintiff in the four-state suit. The seven researchers' safety-cut claims are sworn allegations, disputed by the companies; no court has ruled.", credit: "Photo: Kenneth C. Zirkel, CC BY-SA 4.0, via Wikimedia Commons" }] },
+  "china-81-article-draft-ai-law-text-unpublished": { cover: "/assets/china-81-articles-cover.jpg", photos: [{ src: "/assets/photos/china-81-articles.jpg", alt: "A judge's gavel in a courtroom", caption: "A courtroom gavel (illustrative photo). China's 81-article draft AI law began first reading on 28 December; the full text is unpublished and it is not law yet.", credit: "Photo: Joe Gratz, CC0, via Wikimedia Commons" }] },
   "oracle-reported-41000-fewer-workers-cloud-500": { cover: "/assets/oracle-41000-cover.jpg", photos: [{ src: "/assets/photos/oracle-41000.jpg", alt: "Oracle logo at Oracle headquarters", caption: "The Oracle logo at Oracle headquarters (file photo, 2005). The below-100,000 headcount ambition is reported, not announced; Oracle declined comment.", credit: "Photo: Peter Kaminski, CC BY 2.0, via Wikimedia Commons" }] },
   "north-korea-facestealer-400-million-ai-fake-calls": { cover: "/assets/facestealer-400m-cover.jpg", photos: [{ src: "/assets/photos/facestealer-400m.jpg", alt: "FBI headquarters, the J. Edgar Hoover Building in Washington DC", caption: "FBI headquarters in Washington (file photo). The FBI puts FaceStealer losses at more than $400 million over 18 months; the AI-use detail is the Wall Street Journal's reporting.", credit: "Photo: Ajay Suresh, CC BY 2.0, via Wikimedia Commons" }] },
   "science-study-ai-chatbots-abandon-medical-advice": { cover: "/assets/medical-chatbots-folded-cover.jpg", photos: [{ src: "/assets/photos/medical-chatbots-folded.jpg", alt: "Harvard Medical School in Boston", caption: "Harvard Medical School in Boston (file photo). Senior author Pranav Rajpurkar is at Harvard Medical School; the 360-conversation figures come from three frontier models, expanded to 13.", credit: "Photo: Ajay Suresh, CC BY 4.0, via Wikimedia Commons" }] },
@@ -5814,6 +6302,9 @@ for (const [slug, src] of Object.entries(primaryFixes)) {
 }
 // Search-led SEO titles (entity + action + number), separate from viral H1/title.
 const seoTitles: Record<string, string> = {
+  "trump-refuses-sign-ai-chip-law-becomes-law-anyway": "Trump Won't Sign AI Chip Law, Law Anyway Jan",
+  "seven-researchers-sworn-ai-safety-cut-alleged": "7 Researchers Swear AI Safety Cut, Disputed",
+  "china-81-article-draft-ai-law-text-unpublished": "China 81-Article Draft AI Law, Text Unpublished",
   "oracle-reported-41000-fewer-workers-cloud-500": "Oracle 41,000 Fewer Workers Reported, Cloud 500",
   "north-korea-facestealer-400-million-ai-fake-calls": "FaceStealer $400M: North Korea Fake Calls, US AI",
   "science-study-ai-chatbots-abandon-medical-advice": "Science Study: AI Chatbots Drop Medical Advice",
@@ -5865,6 +6356,9 @@ export const entities: { slug: string; label: string; blurb: string }[] = [
   { slug: "china", label: "China", blurb: "Verdicts involving China and AI — chip controls, court rulings and countermeasure threats, confirmed vs reported." },
 ];
 const entityMap: Record<string, string[]> = {
+  "trump-refuses-sign-ai-chip-law-becomes-law-anyway": ["trump","china","nvidia"],
+  "seven-researchers-sworn-ai-safety-cut-alleged": ["openai","anthropic","meta"],
+  "china-81-article-draft-ai-law-text-unpublished": ["china"],
   "oracle-reported-41000-fewer-workers-cloud-500": [],
   "north-korea-facestealer-400-million-ai-fake-calls": ["openai","google","anthropic"],
   "science-study-ai-chatbots-abandon-medical-advice": ["openai","google","anthropic"],
