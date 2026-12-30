@@ -23,6 +23,491 @@ export const categories = [
 ];
 export const articles: Article[] = [
 {
+  "slug": "fake-fbi-deepfake-scam-hub-22-rescued",
+  "title": "Fake FBI agents were deepfakes — 22 rescued from an alleged scam hub",
+  "headline": "Fake FBI Video Calls Were Deepfakes: 22 Rescued, Six Arrested in the Philippines",
+  "description": "Philippine investigators raided an Angeles City house, rescued 22 people and arrested six Taiwanese suspects over alleged deepfake FBI video-call scams.",
+  "verdict": "DEVELOPING",
+  "verdictLabel": "REPORTED-DEVELOPING — raid, arrests and rescue confirmed by the Philippines NBI; the scam itself is alleged, nobody is convicted, and the amount stolen is undisclosed",
+  "date": "2026-12-30",
+  "updated": "2026-12-30",
+  "publishedAt": "2026-12-30T07:45:00+05:00",
+  "updatedAt": "2026-12-30T07:45:00+05:00",
+  "category": "safety",
+  "categoryLabel": "AI Safety",
+  "cover": "/assets/fake-fbi-deepfake-cover.jpg",
+  "image": "/assets/landscape/fake-fbi-deepfake.jpg",
+  "imageAlt": "Editorial cover: Fake FBI, 22 rescued, red REPORTED-DEVELOPING badge over FBI headquarters file photo",
+  "lede": "Fake FBI agents on video calls were deepfakes. Philippine investigators raided a house in Angeles City on 22 December and rescued 22 people allegedly forced to impersonate US officers and threaten Americans into paying over fabricated cases. Six Taiwanese suspects were arrested. Agents seized AI face-and-voice software, forged documents and scam scripts. Taiwan confirmed on 29 December that two of the suspects are wanted back home. The amount stolen is still undisclosed. If a face on a call can be fake, what proof would you demand?",
+  "keyFacts": [
+    "The Philippines National Bureau of Investigation (NBI) raided a residential property in Barangay Anunas, Angeles City, Pampanga, on 22 December 2026 under a search warrant from the Angeles City Regional Trial Court, Philippine outlets reported from the NBI statement.",
+    "Operatives rescued 22 people — 14 Filipinos and eight nationals of Nigeria, Uganda, Cameroon and Ghana — who said they were recruited online for customer-service or virtual-assistant jobs and then forced to run scams targeting Americans.",
+    "Six Taiwanese nationals were arrested as the alleged operators. They face possible charges under the Philippines' Expanded Anti-Trafficking in Persons Act; the case has been referred to the Angeles City Prosecutor's Office. Nobody has been convicted.",
+    "NBI Director Melvin Matibag said workers posed as FBI and Washington police officers using AI-generated or manipulated faces and voices, telling victims they had violated the law and must pay or authorities would come after them.",
+    "Taiwan's Central News Agency reported a three-stage scheme described by the NBI: fake FCC officials claiming a victim's number was linked to child-pornography distribution, then fake Washington, D.C. police on video calls, then fake prosecutors or financial investigators directing bank transfers to designated accounts.",
+    "Agents seized computers with AI software able to alter facial features and voices, video equipment, forged law-enforcement documents and scam scripts, according to the NBI via CNA. Gulf News reported rooms furnished to resemble American government offices, with US flags and counterfeit badges.",
+    "On 29 December Taiwan's representative office in the Philippines confirmed all six suspects are Taiwanese nationals and that two are wanted in Taiwan — one for evading mandatory military service, one for fraud. The six have hired lawyers, CNA reported.",
+    "The NBI said it is coordinating with the FBI and US Homeland Security Investigations. That is coordination after the raid — the FBI did not run it. Authorities have not disclosed how much money was obtained or how many people overseas were defrauded."
+  ],
+  "checked": [
+    {
+      "claim": "A raid rescued 22 people and arrested six Taiwanese suspects",
+      "finding": "CONFIRMED by the NBI — the 22 December Angeles City operation, the 22 rescued (14 Filipinos, eight African nationals) and six arrests are stated by the NBI and reported consistently by Inquirer, Philstar, ABS-CBN and Manila Standard, which share the NBI as their source."
+    },
+    {
+      "claim": "Workers impersonated FBI agents using deepfake faces and voices",
+      "finding": "ALLEGED, per investigators — NBI Director Matibag described AI-aided faces superimposed on fake agents threatening victims over fabricated violations. The suspects are charged, not convicted."
+    },
+    {
+      "claim": "The scheme ran in three stages, FCC to police to prosecutors",
+      "finding": "ALLEGED, per the NBI statement reported by CNA on 29 December — frontline FCC impersonators, Washington, D.C. police on video calls, then fake prosecutors directing transfers to designated accounts."
+    },
+    {
+      "claim": "AI face-and-voice software, forged documents and scripts were seized",
+      "finding": "REPORTED by the NBI via CNA — computers with face/voice-altering AI software, video equipment, forged law-enforcement documents and scam scripts."
+    },
+    {
+      "claim": "Two suspects are wanted in Taiwan",
+      "finding": "CONFIRMED 29 December — Taiwan's representative office told CNA two of the six are wanted in Taiwan, for evading mandatory military service and for fraud respectively; the six have hired lawyers."
+    },
+    {
+      "claim": "The FBI ran the raid",
+      "finding": "NO — the raid was the Philippines NBI's, under a Philippine court warrant. The NBI says it is coordinating with the FBI and Homeland Security Investigations because Americans were targeted."
+    },
+    {
+      "claim": "A known amount was stolen from a known number of victims",
+      "finding": "NOT DISCLOSED — authorities have not said how much money the alleged operation obtained or how many people overseas were defrauded, Gulf News reported."
+    }
+  ],
+  "notConfirmed": "How much money was taken, how many victims overseas paid, and whether the six suspects ran the operation as alleged are unproven — charges are referred to prosecutors and nobody is convicted. Philippine reporting shares the NBI as its underlying source; the independent confirmation so far is Taiwan's, on the suspects' nationality and wanted status.",
+  "bodySections": [
+    {
+      "heading": "A fake office, a fake face, a real threat",
+      "paragraphs": [
+        "The alleged operation was built to survive a victim's first instinct — to look at the officer on the screen. According to the NBI, the faces were AI-manipulated, the voices altered, and the rooms behind the callers furnished to resemble American government offices, complete with US flags and counterfeit badges. Director Melvin Matibag warned that even checking the agent's name could mislead: a real name from the FBI website, worn by a deepfake face.",
+        "The pressure script, as the NBI described it to CNA, escalated in stages. A supposed FCC official claimed the victim's phone number was linked to distributing child pornography — an accusation designed to panic. A supposed Washington police officer then appeared on video to intimidate. A supposed prosecutor or financial investigator finally instructed the victim to move bank deposits to designated accounts for 'supervision', where the funds were allegedly stolen."
+      ]
+    },
+    {
+      "heading": "The rescued were allegedly trafficked, not hired",
+      "paragraphs": [
+        "The 22 rescued people told investigators they answered online ads for customer-service and virtual-assistant work, then had identity documents confiscated and movements restricted, worked up to 12 hours a day, and were physically punished for missing targets, according to the NBI via CNA. That is why the charges being prepared are trafficking charges, not only fraud.",
+        "The fresh fact that puts a 22 December raid in today's brief is Taiwan's 29 December confirmation: all six suspects are Taiwanese, two are wanted at home, and they have lawyers. What remains missing is the number that matters most to victims — how much was taken, and from how many people. Until prosecutors or the FBI coordination produce that figure, any total circulating online is unverified."
+      ]
+    }
+  ],
+  "analysis": [
+    "This is the deepfake threat in its most practical form: not a fake celebrity video, but a fake authority figure in a fake office, using a real agent's name. The defence it defeats is 'I saw him on video.' The defence that still works is procedural — hang up, and call the agency back on a number you found yourself. No legitimate officer needs payment over a video call to stop an arrest."
+  ],
+  "whyItMatters": "AI face-and-voice tools have collapsed the cost of impersonating authority, and scam compounds already traffic workers to run the calls at scale. If a video call from 'the FBI' can be manufactured in a rented house in Pampanga, every institution that verifies identity by face — banks, courts, employers — has to move to callback and out-of-band proof.",
+  "whatChangesVerdict": "Prosecutors filing or dropping charges in Angeles City; a disclosed victim count or amount stolen from the NBI, FBI or Homeland Security Investigations; court findings on the trafficking and fraud allegations; or the suspects' defence entering the record.",
+  "faqs": [
+    {
+      "q": "When and where was the raid?",
+      "a": "22 December 2026, at a residential property in Barangay Anunas, Angeles City, Pampanga, Philippines, under a search warrant from the Angeles City Regional Trial Court."
+    },
+    {
+      "q": "How many people were rescued and arrested?",
+      "a": "22 people were rescued — 14 Filipinos and eight nationals of Nigeria, Uganda, Cameroon and Ghana. Six Taiwanese nationals were arrested as the alleged operators."
+    },
+    {
+      "q": "Were the FBI agents real?",
+      "a": "No. Investigators say workers impersonated FBI and Washington police officers using AI-manipulated faces and voices. The FBI is coordinating with the NBI after the raid; it did not run it."
+    },
+    {
+      "q": "Have the suspects been convicted?",
+      "a": "No. They face possible charges under the Expanded Anti-Trafficking in Persons Act and the case was referred to the Angeles City Prosecutor's Office. Two are also wanted in Taiwan, its representative office confirmed on 29 December."
+    },
+    {
+      "q": "How much money was stolen?",
+      "a": "Undisclosed. Authorities have not said how much the alleged operation obtained or how many people overseas were defrauded."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Philippines National Bureau of Investigation via ABS-CBN News",
+      "title": "NBI rescues 22 victims from alleged scam hub in Pampanga",
+      "url": "https://www.abs-cbn.com/news/regions/2026/12/23/nbi-rescues-22-victims-from-alleged-scam-hub-in-pampanga-1404",
+      "type": "regulator",
+      "supports": "NBI account: 22 Dec 4 a.m. raid under RTC Branch 114 warrant, 14 Filipinos and eight African nationals rescued, recruited for customer-service jobs, forced to impersonate US personnel, trafficking charges, forensic examination ongoing",
+      "accessedAt": "2026-12-30",
+      "publishedAt": "2026-12-23",
+      "origin": "NBI statement, 23 December 2026"
+    },
+    {
+      "publisher": "Inquirer",
+      "title": "NBI busts 'AI, deepfake' scam hub in Pampanga; 6 Taiwanese nabbed",
+      "url": "https://globalnation.inquirer.net/353598/nbi-busts-ai-deepfake-scam-hub-in-pampanga-6-taiwanese-nabbed/amp",
+      "type": "reporting",
+      "supports": "Director Matibag: fake agents used real FBI names with AI-superimposed faces, pay-or-we-come threats, six Taiwanese arrested, FBI/HSI coordination",
+      "accessedAt": "2026-12-30",
+      "publishedAt": "2026-12-23",
+      "origin": "NBI Director Matibag briefing, 22-23 December 2026"
+    },
+    {
+      "publisher": "Philstar",
+      "title": "NBI rescues 22 from AI-powered scam hub in Pampanga",
+      "url": "https://qa.philstar.com/nation/2026/12/25/2579025/nbi-rescues-22-ai-powered-scam-hub-pampanga",
+      "type": "reporting",
+      "supports": "22 rescued, six Taiwanese arrested, FBI/Washington Police impersonation with AI faces and voices, seventh scam-hub operation, trafficking charges",
+      "accessedAt": "2026-12-30",
+      "publishedAt": "2026-12-25",
+      "origin": "NBI Director Matibag briefing, 22-23 December 2026"
+    },
+    {
+      "publisher": "Focus Taiwan (Central News Agency)",
+      "title": "6 Taiwanese men arrested in Philippines over AI deepfake scam",
+      "url": "https://focustaiwan.tw/society/202612290018",
+      "type": "reporting",
+      "supports": "29 Dec confirmation by Taiwan's representative office: six Taiwanese, two wanted in Taiwan, lawyers hired; NBI three-stage scheme, seized AI software/forged documents/scripts, prosecutor referral",
+      "accessedAt": "2026-12-30",
+      "publishedAt": "2026-12-29",
+      "origin": "CNA reporting with Taipei Economic and Cultural Office confirmation, 29 December 2026"
+    },
+    {
+      "publisher": "Manila Standard",
+      "title": "NBI rescues 22 from scam hub based in Pampanga",
+      "url": "https://manilastandard.net/news/314834602/nbi-rescues-22-from-scam-hub-based-in-pampanga.html",
+      "type": "reporting",
+      "supports": "22 rescued including 14 Filipinos and eight African nationals, 22 Dec operation under RTC Branch 114 warrant, deepfake impersonation and fabricated-case threats",
+      "accessedAt": "2026-12-30",
+      "publishedAt": "2026-12-24",
+      "origin": "NBI statement, 23 December 2026"
+    },
+    {
+      "publisher": "Gulf News",
+      "title": "Philippines busts AI-powered scam hub impersonating FBI agents in Pampanga",
+      "url": "https://gulfnews.com/world/asia/philippines/philippines-busts-scam-hub-allegedly-using-ai-to-impersonate-fbi-agents-1.500795903",
+      "type": "reporting",
+      "supports": "Rooms resembling US government offices with flags and counterfeit badges; amount obtained and number defrauded not disclosed",
+      "accessedAt": "2026-12-30",
+      "publishedAt": "2026-12-25",
+      "origin": "Philstar reporting, 25 December 2026"
+    }
+  ]
+},
+{
+  "slug": "meta-ai-chief-wang-leaked-tape-humans-stupid",
+  "title": "Meta's AI chief on a leaked tape: 'Humans are so stupid'",
+  "headline": "Meta AI Chief Alexandr Wang on Leaked Tape: 'Humans Are So Stupid', AI Replaces Workers",
+  "description": "A leaked recording has Meta AI chief Alexandr Wang calling humans stupid and predicting AI replaces workers. He apologized; context is disputed.",
+  "verdict": "CONFIRMED",
+  "verdictLabel": "CONFIRMED recording and apology — the New York Times verified the leaked audio and Wang apologized for his language; whether the excerpts fairly represent his views is disputed by Wang and the host",
+  "date": "2026-12-30",
+  "updated": "2026-12-30",
+  "publishedAt": "2026-12-30T07:45:00+05:00",
+  "updatedAt": "2026-12-30T07:45:00+05:00",
+  "category": "jobs",
+  "categoryLabel": "AI Jobs",
+  "cover": "/assets/meta-wang-leaked-tape-cover.jpg",
+  "image": "/assets/landscape/meta-wang-leaked-tape.jpg",
+  "imageAlt": "Editorial cover: Humans stupid? gold VERIFIED badge over Meta headquarters file photo",
+  "lede": "Meta's AI chief was caught on a leaked recording calling humans stupid — and predicting AI replaces workers. Alexandr Wang told founders AI will be better at building businesses and making money than people, used an ableist slur, and said governments may become welfare states redistributing AI wealth. The New York Times published the summer recording on 29 December. Wang apologized, calling his language dumb and wrong, but says he was asked to explore provocative scenarios. Zuckerberg publicly says AI should empower workers. Which Meta message do you believe?",
+  "keyFacts": [
+    "The New York Times obtained and independently verified a roughly 45-minute recording of Alexandr Wang, Meta's chief AI officer, speaking to startup founders at a private, off-the-record Greenoaks event last summer, and reported it on 29 December 2026.",
+    "On the recording Wang said: 'We will all recognize that obviously the AI is going to be better at making money than us,' used an ableist slur about humans, then said: 'Humans are so stupid. AI is definitely going to be better at building businesses than humans.'",
+    "Wang predicted AI would replace human workers and generate so much wealth that governments become welfare states redistributing it: 'Maybe the world just looks like Norway or something,' he said, suggesting people would need new ways to contribute beyond work.",
+    "He also listed existential dangers — biological risk, societal collapse and a major war with China — and said he joined Meta fearing a small group of tech giants would hollow out society and the economy.",
+    "Wang apologized on X on 29 December: 'I apologize for language I used at a private event last summer. It was totally dumb and wrong and that's on me.' He said the excerpts were 'clearly taken out of context' and that he was 'specifically asked to explore provocative scenarios about the future of AI.'",
+    "Greenoaks founder Neil Mehta, who interviewed Wang, backed that account, saying he deliberately challenged Wang to be provocative; Greenoaks' communications head called the recording of an off-the-record conversation illegal and its framing as Wang's worldview disappointing.",
+    "Meta pointed reporters to Wang's and Greenoaks' statements rather than issuing its own repudiation. Most reporting beyond the Times derives from its recording; Wang's apology is an independent primary statement.",
+    "The contrast is Zuckerberg's public position: Meta's published philosophy is 'individual empowerment as the source of prosperity' and 'invention, not automation', predicting AI tools could increase employment over time. Wang's private prediction is not stated Meta policy."
+  ],
+  "checked": [
+    {
+      "claim": "Wang called humans stupid on a recording",
+      "finding": "CONFIRMED — the Times verified the leaked audio; Wang's own apology for his language confirms he said words to that effect. The exact quote is 'Humans are so stupid. AI is definitely going to be better at building businesses than humans.'"
+    },
+    {
+      "claim": "Wang used a slur",
+      "finding": "CONFIRMED — reporting quotes an ableist slur immediately before 'humans are so stupid'. This article does not repeat it; Wang apologized for the language as 'totally dumb and wrong'."
+    },
+    {
+      "claim": "Wang predicted AI replaces workers and governments redistribute AI wealth",
+      "finding": "CONFIRMED as said — multiple reports of the recording carry the replacement prediction and the welfare-state/'Norway' redistribution scenario. It is a prediction in a private talk, not Meta policy."
+    },
+    {
+      "claim": "The remarks were Wang's settled worldview",
+      "finding": "DISPUTED — Wang and host Neil Mehta say he was asked to explore provocative scenarios and challenge founders' thinking, and that excerpts are out of context. The full 45 minutes have not been published, so the framing cannot be independently settled here."
+    },
+    {
+      "claim": "Meta has endorsed or repudiated the remarks",
+      "finding": "NEITHER, on the record checked — Meta pointed to Wang's apology and Greenoaks' statement. Zuckerberg's published position remains empowerment and invention over automation."
+    },
+    {
+      "claim": "This is Meta's official jobs position",
+      "finding": "NO — nothing in the recording or apology states company policy. It is the private talk of the executive running Meta's Superintelligence Labs, set against the CEO's public empowerment message."
+    }
+  ],
+  "notConfirmed": "The full context of the 45-minute conversation is unpublished, so whether the excerpts fairly represent Wang's views — as he and Greenoaks dispute — cannot be settled from the reporting. Whether his replacement-and-redistribution prediction is his genuine expectation or a provocation exercise is likewise unproven, and Meta has not stated a company position on the remarks themselves.",
+  "bodySections": [
+    {
+      "heading": "What the tape actually contains",
+      "paragraphs": [
+        "Strip away the slur and the profanity and the substance is a forecast: AI will be better than people at making money and building businesses, human workers will be replaced, a few giant companies will capture the value, and governments will be forced to redistribute it as welfare states — 'maybe the world just looks like Norway or something.' Wang framed even the optimistic branch starkly: survive bio-risk, societal collapse and a possible China war, and abundance arrives with people needing new ways to be relevant, perhaps, he suggested, singing songs for their community.",
+        "That forecast matters because of who said it. Wang is not a commentator; Zuckerberg handpicked him to run Meta's Superintelligence Labs, the unit building the systems in question. A private prediction of replacement from that chair carries different weight than the same words from a pundit — which is precisely why the context dispute matters."
+      ]
+    },
+    {
+      "heading": "Provocation or confession?",
+      "paragraphs": [
+        "Wang's defence is specific and checkable in principle: he says he was asked to explore provocative scenarios, and Mehta confirms he deliberately pushed Wang into uncomfortable territory. Greenoaks adds that the session was off the record and recording it was illegal. If the full tape showed a structured devil's-advocate exercise, the 'confession' reading would weaken; the Times, which holds the recording, presented the remarks as Wang's view, and Wang's apology concedes the language while contesting the framing.",
+        "Against both readings sits Meta's public doctrine. Zuckerberg's published philosophy promises individual empowerment, invention over automation, and possibly more employment over time. Either the private talk was theatre that contradicts the company's real expectation, or the public message is the theatre. The recording alone cannot decide that — but Congress, which has Zuckerberg testifying on 9 February, now has the question on tape."
+      ]
+    }
+  ],
+  "analysis": [
+    "The apology settles the language; it does not settle the forecast. Wang apologized for how he said it, not for predicting replacement and redistribution, and his context defence is backed by the host but unverifiable without the full recording. The honest verdict is narrow: the words are confirmed, the worldview is disputed, and the gap between Meta's empowerment message and its AI chief's private scenario is now a documented fact either way."
+  ],
+  "whyItMatters": "Workers are being asked to trust that AI will empower rather than replace them, by the same companies building the replacement technology. When the executive running Meta's AI lab privately predicts replacement and welfare-state redistribution — even as provocation — it tests whether public empowerment messaging is a plan or a posture, weeks before Zuckerberg faces Congress.",
+  "whatChangesVerdict": "Publication of the full recording or a fuller transcript; a Meta company statement endorsing or repudiating the forecast; Wang restating or retracting the replacement prediction on the record; or Zuckerberg addressing it under questioning on 9 February.",
+  "faqs": [
+    {
+      "q": "What did Alexandr Wang say?",
+      "a": "On a verified leaked recording he said AI will be better at making money and building businesses than humans, called humans 'so stupid', used an ableist slur, predicted AI replaces workers, and suggested governments may become welfare states redistributing AI wealth."
+    },
+    {
+      "q": "When and where did he say it?",
+      "a": "At a private, off-the-record Greenoaks founders event last summer. The New York Times obtained the roughly 45-minute recording and reported it on 29 December 2026."
+    },
+    {
+      "q": "Did Wang apologize?",
+      "a": "Yes, on X on 29 December: 'I apologize for language I used at a private event last summer. It was totally dumb and wrong and that's on me.' He also said excerpts were taken out of context."
+    },
+    {
+      "q": "Is this Meta's official position on jobs?",
+      "a": "No. It is a private-talk prediction, disputed as provocation. Meta's published position under Zuckerberg is individual empowerment and invention over automation; Meta pointed reporters to Wang's and Greenoaks' statements."
+    },
+    {
+      "q": "Who backs Wang's context claim?",
+      "a": "Greenoaks founder Neil Mehta, who interviewed him, said he deliberately challenged Wang to explore provocative, uncomfortable scenarios. The full recording has not been published."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "The New York Times",
+      "title": "At a private retreat, Meta's A.I. chief called humans stupid — leaked audio report",
+      "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+      "type": "reporting",
+      "supports": "Original verified 45-minute recording: 'humans are so stupid' quote, replacement and welfare-state predictions, Greenoaks summer retreat setting",
+      "accessedAt": "2026-12-30",
+      "publishedAt": "2026-12-29",
+      "origin": "New York Times verified recording, 29 December 2026"
+    },
+    {
+      "publisher": "Meta (Mark Zuckerberg)",
+      "title": "The Future is for Everyone — Meta's published superintelligence philosophy",
+      "url": "https://www.meta.com/thefutureisforeveryone/",
+      "type": "company",
+      "supports": "Primary contrast: individual empowerment as source of prosperity, invention not automation, AI tools may increase employment over time",
+      "accessedAt": "2026-12-30",
+      "publishedAt": "2026-08-10"
+    },
+    {
+      "publisher": "Engadget",
+      "title": "Meta AI chief says 'humans are so stupid' in leaked comments",
+      "url": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
+      "type": "reporting",
+      "supports": "Quote, Wang X apology text, Greenoaks host Lindsay McKinley and Neil Mehta provocative-scenarios defence",
+      "accessedAt": "2026-12-30",
+      "publishedAt": "2026-12-29",
+      "origin": "New York Times verified recording, 29 December 2026"
+    },
+    {
+      "publisher": "Fox Business",
+      "title": "Meta AI chief apologizes for 'dumb and wrong' language after leaked audio surfaces",
+      "url": "https://foxbusiness.com/technology/meta-ai-chief-apologizes-dumb-wrong-language-after-leaked-audio-surfaces",
+      "type": "reporting",
+      "supports": "Apology wording, out-of-context claim, Wang statement to Fox, Greenoaks illegal-recording claim, June 2025 appointment",
+      "accessedAt": "2026-12-30",
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "publisher": "New York Post",
+      "title": "Meta AI chief apologizes after calling humans a slur on leaked recording",
+      "url": "https://nypost.com/2026/12/29/business/meta-ai-chief-calls-humans-retards-says-tech-renders-them-obsolete-in-45-minute-rant-report/",
+      "type": "reporting",
+      "supports": "Welfare-state redistribution and 'Norway' quote, hollow-out-society 'siphon' passage, Wang statement to the Post",
+      "accessedAt": "2026-12-30",
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "publisher": "TechCrunch",
+      "title": "Meta has been selling a sunny story about AI, but in private its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "type": "reporting",
+      "supports": "Zuckerberg empower-not-replace contrast, redistribution prediction, apology and Mehta backup",
+      "accessedAt": "2026-12-30",
+      "publishedAt": "2026-12-29"
+    }
+  ]
+},
+{
+  "slug": "five-ai-ceos-congress-hearing-february-9",
+  "title": "Five AI chiefs face Congress together on 9 February",
+  "headline": "Musk, Altman, Zuckerberg, Pichai and Amodei to Testify Before Congress on 9 February",
+  "description": "Musk, Altman, Zuckerberg, Pichai and Amodei will testify before the House Energy and Commerce Committee on 9 February, Pallone announced on 29 December.",
+  "verdict": "CONFIRMED",
+  "verdictLabel": "CONFIRMED hearing and witness list — House Energy and Commerce release, 29 December; the five are scheduled/agreed witnesses, not subpoenaed defendants, and Sanders' separate Senate invite is unconfirmed",
+  "date": "2026-12-30",
+  "updated": "2026-12-30",
+  "publishedAt": "2026-12-30T07:45:00+05:00",
+  "updatedAt": "2026-12-30T07:45:00+05:00",
+  "category": "regulation",
+  "categoryLabel": "AI Regulation",
+  "cover": "/assets/five-ai-ceos-feb9-cover.jpg",
+  "image": "/assets/landscape/five-ai-ceos-feb9.jpg",
+  "imageAlt": "Editorial cover: 5 AI CEOs, Feb 9, gold VERIFIED badge over United States Capitol file photo",
+  "lede": "Five AI chiefs must face Congress together on 9 February. Elon Musk, Sam Altman, Mark Zuckerberg, Sundar Pichai and Dario Amodei will testify before the House Energy and Commerce Committee, its incoming chairman Frank Pallone announced on 29 December. He promises strong, enforceable guardrails. Bernie Sanders separately wants them, plus Microsoft's Satya Nadella, questioned on jobs, health and society. After years of light-touch rules, Washington is lining up every rival in one room. Real regulation, or political theatre?",
+  "keyFacts": [
+    "Incoming House Energy and Commerce Committee Chairman Frank Pallone Jr. announced on 29 December 2026 that the committee will hold a hearing with the CEOs of leading frontier AI companies on 9 February 2027, per the committee's own release.",
+    "The named witnesses are Dario Amodei (Anthropic), Sundar Pichai (Google and Alphabet), Mark Zuckerberg (Meta), Sam Altman (OpenAI) and Elon Musk (SpaceX). Reporting says the five have agreed to testify; they are scheduled witnesses, not subpoenaed criminals.",
+    "Pallone said: 'The American people want Congress to establish rules of the road for AI, and we are ready to deliver strong, enforceable guardrails,' adding Congress has a responsibility to establish governing rules for AI.",
+    "It is the first hearing of tech executives announced for the new Congress, which Democrats will lead; reporting differs on the exact handover wording, so this article does not assert a precise control date.",
+    "Separately, incoming Senate HELP Committee Chairman Bernie Sanders wrote to the same five plus Microsoft CEO Satya Nadella calling on them to testify on AI's threat to jobs, privacy, children's mental health, retirement benefits and humanity itself. His release is dated 28 December; no Senate hearing date is set and no acceptance is confirmed.",
+    "Sanders warned unchecked AI 'could destroy tens of millions of jobs' and cited reporting on Altman's home backup preparations. That is Sanders' argument in his letter, not a finding.",
+    "This is a new fact, distinct from Senator Blumenthal's 27 December letters warning Musk, Zuckerberg, Altman and Pichai over whistleblowers: a dated, five-witness House hearing now exists.",
+    "Altman has previously called for federal oversight of the most powerful AI systems and Amodei for mandatory safety testing, Reuters noted — positions the committee can now test against Pallone's guardrails promise."
+  ],
+  "checked": [
+    {
+      "claim": "Five AI CEOs will testify before Congress on 9 February",
+      "finding": "CONFIRMED — the House Energy and Commerce Democrats' release names Amodei, Pichai, Zuckerberg, Altman and Musk as witnesses for 9 February 2027; Reuters, the Wall Street Journal and others report the same list."
+    },
+    {
+      "claim": "They were summoned like defendants under subpoena",
+      "finding": "CORRECTED — they are announced, scheduled witnesses and reporting says they agreed to testify. No subpoena or criminal process is in the release. 'Summoned' headlines overstate the mechanism."
+    },
+    {
+      "claim": "Pallone promises enforceable guardrails",
+      "finding": "CONFIRMED quote — 'strong, enforceable guardrails' and 'rules of the road for AI' are Pallone's words in the committee release. Whether legislation follows is a promise, not a result."
+    },
+    {
+      "claim": "Sanders has secured a second hearing including Nadella",
+      "finding": "NOT CONFIRMED — Sanders sent a letter calling on the five plus Nadella to testify before the Senate HELP Committee on jobs, health and society. No date is set and no acceptance is reported."
+    },
+    {
+      "claim": "This is the Blumenthal whistleblower story again",
+      "finding": "NO — Blumenthal's 27 December letters were warnings without a hearing. The new fact is a dated House hearing with all five rivals as witnesses."
+    },
+    {
+      "claim": "Democrats control Congress from a specific named day",
+      "finding": "REPORTED, wording varies — outlets say Democrats take control next week or on Sunday. This article avoids an exact date rather than asserting one version."
+    }
+  ],
+  "notConfirmed": "Whether all five actually appear on 9 February, what questions and any draft legislation the committee brings, whether Sanders' Senate invite is accepted or a date set, and whether 'enforceable guardrails' become law are all unproven. The hearing and witness list are confirmed; the outcome is not.",
+  "bodySections": [
+    {
+      "heading": "Every rival, one room, one date",
+      "paragraphs": [
+        "Congressional AI hearings usually isolate one company, letting each chief blame the technology, the market or a competitor. Pallone's witness list removes that shelter: Altman, Amodei, Zuckerberg, Pichai and Musk will answer in each other's hearing, on safety, dominance and whether they support binding rules. That format — rivals unable to filibuster in private — is the strongest signal yet that the incoming majority intends legislation, not only oversight theatre.",
+        "The timing sharpens it. The announcement landed the same day a leaked recording had Meta's AI chief privately predicting AI replaces workers, while Zuckerberg's public line is empowerment. Zuckerberg now has a date on which that gap can be put to him under oath-adjacent conditions, alongside four competitors with their own gaps."
+      ]
+    },
+    {
+      "heading": "Two committees, two different questions",
+      "paragraphs": [
+        "Pallone's Energy and Commerce hearing is about governing rules: safety, guardrails, enforceability. Sanders' HELP Committee letter asks the labour-and-health version — tens of millions of jobs, children's mental health, retirees' benefits — and adds Nadella, whose Microsoft is absent from the House list. Only the House hearing is dated and agreed; Sanders has issued a call, not secured a panel, and his strongest claims are arguments in a letter, not findings.",
+        "Watch the gap between promise and text. 'Strong, enforceable guardrails' is a slogan until a bill defines which systems are covered, who tests them, and what penalty follows. Altman and Amodei have both publicly endorsed versions of federal oversight, which gives the committee an opening: either the chiefs accept binding rules in the room, or their earlier support is exposed as positioning."
+      ]
+    }
+  ],
+  "analysis": [
+    "A dated five-witness hearing is harder to dismiss than another warning letter: it creates a public record, a deadline for draft legislation, and a room where rivals contradict each other in real time. It can still decay into theatre if no bill text follows. The verdict to hold is narrow — the hearing is confirmed, the regulation is not — and 9 February is when that distinction gets tested."
+  ],
+  "whyItMatters": "The five companies building frontier AI have operated under largely voluntary commitments. A joint congressional hearing under a chairman promising enforceable guardrails is the clearest path yet to binding US rules on safety testing, jobs impact and market dominance — rules that would shape every product these companies ship worldwide.",
+  "whatChangesVerdict": "Any witness withdrawing or the hearing moving; published draft legislation or committee questions; Sanders securing acceptances and a Senate date; or the chiefs endorsing or rejecting specific binding guardrails on the record.",
+  "faqs": [
+    {
+      "q": "When is the hearing and who testifies?",
+      "a": "9 February 2027, before the House Energy and Commerce Committee. Witnesses: Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman and Elon Musk."
+    },
+    {
+      "q": "Were they subpoenaed?",
+      "a": "No evidence of that. They are announced scheduled witnesses and reporting says they agreed to testify. They are not defendants."
+    },
+    {
+      "q": "Who announced it?",
+      "a": "Incoming committee chairman Frank Pallone Jr., in a House Energy and Commerce Democrats release on 29 December 2026, promising 'strong, enforceable guardrails'."
+    },
+    {
+      "q": "What is Sanders' separate move?",
+      "a": "Incoming Senate HELP chairman Bernie Sanders wrote to the five plus Microsoft's Satya Nadella calling on them to testify on jobs, privacy, children's mental health and retirement benefits. No date is set and acceptance is unconfirmed."
+    },
+    {
+      "q": "Is this the same as the Blumenthal letters?",
+      "a": "No. Blumenthal's 27 December letters warned four chiefs over whistleblowers. This is a new, dated five-witness House hearing."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "House Energy and Commerce Committee Democrats",
+      "title": "Pallone Announces February 9 Hearing with AI CEOs",
+      "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+      "type": "regulator",
+      "supports": "Primary release: 9 February 2027 hearing, witness list Amodei/Pichai/Zuckerberg/Altman/Musk, 'strong, enforceable guardrails' quote",
+      "accessedAt": "2026-12-30",
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "publisher": "Senator Bernie Sanders (HELP Committee)",
+      "title": "Sanders Calls on AI CEOs to Testify Before HELP Committee",
+      "url": "https://www.sanders.senate.gov/press-releases/news-sanders-calls-on-ai-ceos-to-testify-before-help-committee/",
+      "type": "regulator",
+      "supports": "Primary letter release dated 28 Dec: five CEOs plus Nadella called to testify on jobs, privacy, children's mental health, retirement benefits; no date set",
+      "accessedAt": "2026-12-30",
+      "publishedAt": "2026-12-28"
+    },
+    {
+      "publisher": "Reuters",
+      "title": "US House panel sets February hearing with leading AI executives",
+      "url": "https://www.reuters.com/world/us-house-panel-sets-february-hearing-with-leading-ai-executives-2026-12-29/",
+      "type": "reporting",
+      "supports": "9 February hearing, five named CEOs, Pallone announcement 29 December",
+      "accessedAt": "2026-12-30",
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "publisher": "Wall Street Journal",
+      "title": "Musk, Altman, Zuckerberg, Amodei, Pichai to Testify Before New Congress",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-29-2026/card/musk-altman-zuckerberg-amodei-pichai-to-testify-before-new-congress-XT0PaLQgEc6bp1MTv4zb",
+      "type": "reporting",
+      "supports": "First tech-executive hearing announced for the new Democratic-led Congress, AI safety focus, guardrails quote",
+      "accessedAt": "2026-12-30",
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "publisher": "Fast Company",
+      "title": "Amodei, Altman, Musk, Zuckerberg to testify at House AI hearing",
+      "url": "https://www.fastcompany.com/91664490/ai-congress-hearing-amodei-zuckerberg-altman-musk-democrat",
+      "type": "reporting",
+      "supports": "Witness list and 9 February date, Pallone to lead committee as Democrats assume control",
+      "accessedAt": "2026-12-30",
+      "publishedAt": "2026-12-29",
+      "origin": "Associated Press reporting, 29 December 2026"
+    },
+    {
+      "publisher": "Engadget",
+      "title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
+      "url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
+      "type": "reporting",
+      "supports": "Five CEOs testify 9 February on AI safety, Pallone announcement",
+      "accessedAt": "2026-12-30",
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "publisher": "Channel NewsAsia",
+      "title": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation",
+      "url": "https://www.channelnewsasia.com/business/musk-altman-among-ai-bosses-face-us-congress-democrats-seek-regulation-6741771",
+      "type": "reporting",
+      "supports": "Sanders separate invite including Nadella on jobs, public health and society; Altman federal-oversight and Amodei safety-testing positions",
+      "accessedAt": "2026-12-30",
+      "publishedAt": "2026-12-29",
+      "origin": "Reuters reporting, 29 December 2026"
+    }
+  ]
+},
+{
   "slug": "trump-refuses-sign-ai-chip-law-becomes-law-anyway",
   "title": "Trump refuses to sign the AI chip law — it becomes law anyway",
   "headline": "Trump Refuses to Sign the AI Chip Law — It Becomes Law Anyway Without Him",
@@ -6241,6 +6726,9 @@ export const articles: Article[] = [
 ];
 // Real credited photos (Wikimedia Commons / White House) + reel covers, Omar-approved 2026-12-19.
 const photoMap: Record<string, { cover: string; photos: ArticlePhoto[] }> = {
+  "fake-fbi-deepfake-scam-hub-22-rescued": { cover: "/assets/fake-fbi-deepfake-cover.jpg", photos: [{ src: "/assets/photos/fake-fbi-deepfake.jpg", alt: "FBI headquarters, the J. Edgar Hoover Building in Washington DC", caption: "FBI headquarters in Washington (file photo). The alleged impersonators were in Angeles City, Philippines; the FBI is coordinating with the NBI after the raid and did not run it. The scam allegations are unproven and nobody is convicted.", credit: "Photo: Ajay Suresh, CC BY 2.0, via Wikimedia Commons" }] },
+  "meta-ai-chief-wang-leaked-tape-humans-stupid": { cover: "/assets/meta-wang-leaked-tape-cover.jpg", photos: [{ src: "/assets/photos/meta-wang-leaked-tape.jpg", alt: "Entrance sign to Meta Platforms headquarters in Menlo Park, California", caption: "The entrance to Meta Platforms headquarters in Menlo Park, California (file photo). Alexandr Wang's leaked-tape remarks were made at a private Greenoaks founders event; he apologized for the language and disputes the context.", credit: "Photo: LPS.1, CC0, via Wikimedia Commons" }] },
+  "five-ai-ceos-congress-hearing-february-9": { cover: "/assets/five-ai-ceos-feb9-cover.jpg", photos: [{ src: "/assets/photos/five-ai-ceos-feb9.jpg", alt: "The United States Capitol illuminated at dusk", caption: "The United States Capitol in Washington (file photo). Five AI chiefs are scheduled witnesses before the House Energy and Commerce Committee on 9 February 2027; they are not subpoenaed defendants.", credit: "Photo: Architect of the Capitol, public domain, via Wikimedia Commons" }] },
   "trump-refuses-sign-ai-chip-law-becomes-law-anyway": { cover: "/assets/trump-wont-sign-cover.jpg", photos: [{ src: "/assets/photos/trump-wont-sign.jpg", alt: "The United States Capitol illuminated at dusk", caption: "The United States Capitol in Washington (file photo). Congress passed S. 6088 unanimously; Trump refused to sign it and refused to veto it, so it becomes law unsigned in early January.", credit: "Photo: Architect of the Capitol, public domain, via Wikimedia Commons" }] },
   "seven-researchers-sworn-ai-safety-cut-alleged": { cover: "/assets/seven-researchers-sworn-cover.jpg", photos: [{ src: "/assets/photos/seven-researchers-sworn.jpg", alt: "Rhode Island Attorney General Peter Neronha", caption: "Rhode Island Attorney General Peter Neronha (file photo), a lead plaintiff in the four-state suit. The seven researchers' safety-cut claims are sworn allegations, disputed by the companies; no court has ruled.", credit: "Photo: Kenneth C. Zirkel, CC BY-SA 4.0, via Wikimedia Commons" }] },
   "china-81-article-draft-ai-law-text-unpublished": { cover: "/assets/china-81-articles-cover.jpg", photos: [{ src: "/assets/photos/china-81-articles.jpg", alt: "A judge's gavel in a courtroom", caption: "A courtroom gavel (illustrative photo). China's 81-article draft AI law began first reading on 28 December; the full text is unpublished and it is not law yet.", credit: "Photo: Joe Gratz, CC0, via Wikimedia Commons" }] },
@@ -6302,6 +6790,9 @@ for (const [slug, src] of Object.entries(primaryFixes)) {
 }
 // Search-led SEO titles (entity + action + number), separate from viral H1/title.
 const seoTitles: Record<string, string> = {
+  "fake-fbi-deepfake-scam-hub-22-rescued": "Fake FBI Deepfake Scam Hub: 22 Rescued, 6 Arrested",
+  "meta-ai-chief-wang-leaked-tape-humans-stupid": "Alexandr Wang Leaked Tape: Humans Stupid, Apology",
+  "five-ai-ceos-congress-hearing-february-9": "5 AI CEOs Congress Hearing Feb 9: Musk, Altman",
   "trump-refuses-sign-ai-chip-law-becomes-law-anyway": "Trump Won't Sign AI Chip Law, Law Anyway Jan",
   "seven-researchers-sworn-ai-safety-cut-alleged": "7 Researchers Swear AI Safety Cut, Disputed",
   "china-81-article-draft-ai-law-text-unpublished": "China 81-Article Draft AI Law, Text Unpublished",
@@ -6356,6 +6847,9 @@ export const entities: { slug: string; label: string; blurb: string }[] = [
   { slug: "china", label: "China", blurb: "Verdicts involving China and AI — chip controls, court rulings and countermeasure threats, confirmed vs reported." },
 ];
 const entityMap: Record<string, string[]> = {
+  "fake-fbi-deepfake-scam-hub-22-rescued": [],
+  "meta-ai-chief-wang-leaked-tape-humans-stupid": ["meta"],
+  "five-ai-ceos-congress-hearing-february-9": ["openai","meta","google","anthropic"],
   "trump-refuses-sign-ai-chip-law-becomes-law-anyway": ["trump","china","nvidia"],
   "seven-researchers-sworn-ai-safety-cut-alleged": ["openai","anthropic","meta"],
   "china-81-article-draft-ai-law-text-unpublished": ["china"],
