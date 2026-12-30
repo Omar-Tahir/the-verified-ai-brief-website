@@ -23,7 +23,7 @@ export default async function Topic({ params }: { params: Promise<{ slug: string
       <p className="mt-3 max-w-2xl leading-relaxed text-slate-400">{refWording}. Allegations labelled, what is not confirmed stated on every verdict.</p>
       <p className="mt-6 flex flex-wrap gap-2">{entities.filter((x) => x.slug !== e.slug).map((x) => <Link key={x.slug} href={`/topics/${x.slug}`} className="rounded-full border border-white/30 px-3.5 py-1.5 text-sm font-bold hover:border-gold-400 hover:text-gold-400">{x.label}</Link>)}
       {categories.map((x) => <Link key={x.slug} href={`/category/${x.slug}`} className="rounded-full border border-gold-400/60 px-3.5 py-1.5 text-sm font-bold text-gold-400 hover:bg-gold-400 hover:text-[#171200]">{x.label}</Link>)}</p>
-      <p className="mt-6 max-w-2xl leading-relaxed text-slate-400">Every verdict below states what is confirmed, what is only reported, and what would change the verdict — with the primary documents linked so you can check the receipts yourself.</p>
+      <p className="mt-6 max-w-2xl leading-relaxed text-slate-300">Follow {e.label} across lawsuits, regulation, jobs and money in one place — {list.length} verdicts so far, newest first, each dated and scored CONFIRMED or REPORTED — DEVELOPING.</p><p className="mt-3 max-w-2xl leading-relaxed text-slate-400">Every verdict below states what is confirmed, what is only reported, and what would change the verdict — with the primary documents linked so you can check the receipts yourself.</p>
     </div></header>
     <section className="mx-auto max-w-7xl px-5 py-16 lg:px-8">
       <div className="grid gap-7 md:grid-cols-2 xl:grid-cols-3">{list.map((a) => <ArticleCard key={a.slug} article={a} />)}</div>

@@ -13,7 +13,7 @@ export function ArticleCard({ article, priority = false }: { article: Article; p
   return (
     <article className="group flex flex-col overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-[0_14px_40px_rgba(6,13,36,0.07)] transition duration-300 hover:-translate-y-1.5 hover:shadow-[0_28px_60px_rgba(6,13,36,0.16)]">
       <Link href={`/articles/${article.slug}`} className="relative block aspect-[16/9] overflow-hidden bg-navy-900" aria-label={article.title}>
-        <Image src={article.image} alt={article.imageAlt} fill priority={priority} sizes="(max-width: 768px) 90vw, 420px" className="object-cover transition duration-500 group-hover:scale-[1.03]" />
+        <Image src={article.image} alt={article.imageAlt} fill priority={priority} loading={priority ? undefined : "lazy"} sizes="(max-width: 768px) 90vw, (max-width: 1280px) 45vw, 400px" className="object-cover transition duration-500 group-hover:scale-[1.03]" />
         <span className="absolute top-3 left-3"><Badge verdict={article.verdict} /></span>
       </Link>
       <div className="flex flex-1 flex-col gap-3 p-6">

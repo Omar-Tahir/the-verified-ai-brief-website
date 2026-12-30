@@ -30,7 +30,7 @@ export default async function Category({ params }: { params: Promise<{ slug: str
         <p className="text-xs font-black tracking-[0.2em] text-gold-400 uppercase">Section · <span className="tabular">{list.length}</span> {list.length === 1 ? "verdict" : "verdicts"}</p>
         <h1 className="font-display mt-3 text-[clamp(32px,4.5vw,48px)] font-black">{c.label}</h1>
         <p className="mt-4 max-w-2xl text-lg leading-relaxed text-slate-300"><strong className="text-white">What counts as a verdict here:</strong> {definitions[c.slug]}</p>
-        <p className="mt-3 max-w-2xl leading-relaxed text-slate-400">Confirmed means proven against primary documents. Developing means credible reporting, facts still moving — and we say so on the card, not in a footnote.</p>
+        <p className="mt-3 max-w-2xl leading-relaxed text-slate-300">This hub collects every {c.label.toLowerCase()} verdict we have published, newest first, so a developing story can be followed from first filing to final outcome without trusting a headline.</p><p className="mt-3 max-w-2xl leading-relaxed text-slate-400">Confirmed means proven against primary documents. Developing means credible reporting, facts still moving — and we say so on the card, not in a footnote.</p>
         <div className="mt-7 flex flex-wrap gap-3">
           <Link href="#subscribe" className="min-h-11 content-center rounded-full bg-gold-400 px-6 py-3 font-black text-[#171200] hover:bg-white">Subscribe free</Link>
           <Link href="/how-we-verify" className="min-h-11 content-center rounded-full border border-white/30 px-6 py-3 font-black hover:border-gold-400 hover:text-gold-400">How we verify</Link>
