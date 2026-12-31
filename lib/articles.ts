@@ -23,6 +23,479 @@ export const categories = [
 ];
 export const articles: Article[] = [
 {
+  "slug": "chatbot-toys-banned-state-ai-laws-january-1",
+  "title": "Chatbot toys banned tomorrow as state AI laws start 1 January",
+  "headline": "California Bans Chatbot Toys for Under-16s From 1 January as New York and Illinois AI Safety Laws Begin",
+  "description": "California bans making or selling companion-chatbot toys for under-16s until 2031 from 1 January, as New York and Illinois start frontier-AI safety duties.",
+  "verdict": "CONFIRMED",
+  "verdictLabel": "CONFIRMED laws take effect 1 January 2027 — California SB 867 toy ban, New York RAISE Act and Illinois AI Safety Measures Act duties; how many states have laws starting that day varies by register, so no state count is claimed here",
+  "date": "2026-12-31",
+  "updated": "2026-12-31",
+  "publishedAt": "2026-12-31T13:00:00+05:00",
+  "updatedAt": "2026-12-31T13:00:00+05:00",
+  "category": "regulation",
+  "categoryLabel": "AI Regulation",
+  "cover": "/assets/chatbot-toys-banned-cover.jpg",
+  "image": "/assets/landscape/chatbot-toys-banned.jpg",
+  "imageAlt": "Editorial cover: Chatbot toys banned, gold VERIFIED badge over United States Capitol file photo",
+  "lede": "Tomorrow, California bans selling chatbot toys to children under sixteen — until 2031. It is part of a wave of state AI laws starting 1 January while Washington stalls. New York will force the biggest AI builders to register, publish catastrophe safety frameworks and report critical incidents within seventy-two hours. Illinois demands disclosure filings and incident reports too, though its framework and audit duties wait until 2028. Several states will make companion chatbots admit they are not human. Parents get a ban, labs get deadlines. Protection, or states overreaching?",
+  "keyFacts": [
+    "California SB 867 (Chapter 189, Statutes of 2026), approved by the Governor on 10 September 2026, prohibits the manufacture, sale, exchange, possession with intent to sell or exchange, and offering to a retailer of any toy that includes a companion chatbot, from 1 January 2027 until the section is repealed on 1 January 2031.",
+    "The California law defines a toy as a physical product designed, marketed or manufactured for use in play by children under 16, and a companion chatbot as an AI system with a natural-language interface that gives adaptive, human-like responses, can meet a user's social needs, exhibits anthropomorphic features and can sustain a relationship across multiple interactions. Customer-service bots, limited video-game bots and standalone voice assistants are excluded.",
+    "New York's RAISE Act takes effect 1 January 2027: large frontier developers must register with the state, publish a catastrophic-risk safety framework, and frontier developers must report critical safety incidents within 72 hours, according to the law's sponsors and December reporting on the start date.",
+    "Illinois' Artificial Intelligence Safety Measures Act (SB 315, Public Act 104-0538) is effective 1 January 2027. Disclosure filings and 72-hour critical-safety-incident reporting start then; the duties to publish a frontier AI framework and undergo annual independent third-party audits do not begin until 2028.",
+    "Several states starting companion-chatbot rules on 1 January require chatbots to disclose they are not human, alongside self-harm protocols and protections for minors, December reporting summarising the Associated Press roundup of new state laws says.",
+    "Registers disagree on how many states have AI laws starting 1 January — counts vary depending on what each register tracks — so this article does not use a state count. The individual laws above are confirmed in their own texts and start-date reporting.",
+    "The Associated Press put AI guardrails at the top of its 28 December list of new state laws taking effect on New Year's Day, highlighting Illinois and New York catastrophe-prevention protocols and California's four-year chatbot-toy ban, as summarised in later reporting."
+  ],
+  "checked": [
+    {
+      "claim": "California bans chatbot toys for under-16s from tomorrow, until 2031",
+      "finding": "CONFIRMED in the chaptered text of SB 867 — manufacture and sale of toys for children under 16 that include a companion chatbot are prohibited until 1 January 2031. It is a manufacture/sale ban, not a ban on owning a toy already bought."
+    },
+    {
+      "claim": "New York forces big AI builders to publish catastrophe plans and report incidents in 72 hours",
+      "finding": "CONFIRMED — the RAISE Act requires large frontier developers to register and publish safety frameworks describing how they assess and mitigate catastrophic risks, and critical safety incidents must be reported within 72 hours from 1 January 2027."
+    },
+    {
+      "claim": "Illinois starts the same duties on 1 January, including audits",
+      "finding": "PARTLY — Illinois disclosure filings and 72-hour incident reports start 1 January 2027, but its framework-publication and annual third-party audit duties wait until 2028. Any claim that Illinois audits start tomorrow is wrong."
+    },
+    {
+      "claim": "A specific number of states have AI laws starting 1 January",
+      "finding": "NOT CLAIMED — registers count differently depending on which laws and rule sets they track, and published counts vary widely. This article confirms the named laws, not a state total."
+    },
+    {
+      "claim": "Companion chatbots must admit they are not human",
+      "finding": "CONFIRMED for several states starting rules on 1 January — disclosure that the user is talking to AI, with self-harm protocols and minor protections, per December reporting of the state-law wave."
+    }
+  ],
+  "notConfirmed": "How many states in total have AI duties starting 1 January depends on the register and is not settled here. Enforcement is also unproven: no regulator has yet tested the toy ban against a real product, published a list of registered frontier developers under the new duties, or brought a case under the January rules. Whether Washington pre-empts any of this with federal law remains open.",
+  "bodySections": [
+    {
+      "heading": "A toy ban with a sunset, aimed at relationships not screens",
+      "paragraphs": [
+        "California did not ban AI toys in general. SB 867 targets a specific design: a physical toy for a child under 16 containing a companion chatbot built to sustain a social relationship — adaptive, human-like, anthropomorphic, remembering across interactions. A toy that plays prerecorded phrases, a limited video-game bot and a standalone voice assistant fall outside the definition. The ban covers making and selling, including holding stock for sale, and it expires on 1 January 2031 unless lawmakers extend it: a four-year pause, written into the statute itself.",
+        "That narrowness is the policy argument in miniature. Supporters get the highest-risk product — a relationship machine marketed to children — off shelves while child-safety rules phase in. Critics get a sunset and a definition that excludes ordinary talking toys. What neither side has yet is an enforcement record: the first test will be whether a real product on a real shelf is judged a companion chatbot or a voice assistant."
+      ]
+    },
+    {
+      "heading": "New York starts now, Illinois phases in",
+      "paragraphs": [
+        "The frontier-model duties split by state in a way headlines flatten. New York's RAISE Act bites on 1 January: large developers register, publish catastrophic-risk frameworks, and critical incidents are reportable within 72 hours. Illinois starts disclosure and 72-hour incident reporting on the same day, but deliberately holds its framework-publication and annual independent-audit duties until 2028, giving developers and auditors a runway.",
+        "Both laws aim at the same fear — a frontier model materially contributing to catastrophe, from bioweapon assistance to large-scale cyberattacks — and both were modelled on California's earlier frontier law. The practical difference for 2027 is paperwork with legal teeth: a published framework a company must actually follow in New York, and filings plus incident clocks in both states. The audit era, where an outsider checks compliance, is an Illinois 2028 story, not a tomorrow story."
+      ]
+    }
+  ],
+  "analysis": [
+    "States are now writing the AI rules Washington has not. The January wave is not one law but a patchwork with different clocks: a toy ban with a sunset in California, registration and published safety frameworks in New York, filings now and audits in 2028 in Illinois, and not-human disclosures for companion chatbots elsewhere. Companies selling nationally will comply with the strictest version or fragment their products by state — which is how state law becomes national policy without Congress voting."
+  ],
+  "whyItMatters": "These are the first enforceable US duties aimed simultaneously at the two ends of AI risk: a chatbot toy forming a relationship with a child, and a frontier model whose misuse could cause catastrophe. If registration, published frameworks and 72-hour incident clocks work in New York and Illinois, they become the template other states — and eventually Washington — copy. If enforcement never materialises, January 1 will have been a press release, not a regime.",
+  "whatChangesVerdict": "A regulator publishing the first registered-developer list or bringing the first enforcement action; a court challenge to the toy ban or the frontier duties; Illinois audit rules being finalised ahead of 2028; or federal legislation pre-empting state AI laws.",
+  "faqs": [
+    {
+      "q": "What exactly does California ban, and from when?",
+      "a": "From 1 January 2027, making, selling, exchanging or holding for sale a toy for children under 16 that includes a companion chatbot, under SB 867. The ban runs until 1 January 2031."
+    },
+    {
+      "q": "Are all talking toys banned?",
+      "a": "No. The law targets companion chatbots that sustain a social relationship. Customer-service bots, limited video-game bots and standalone voice assistants are excluded from the definition."
+    },
+    {
+      "q": "What must big AI builders do in New York from 1 January?",
+      "a": "Large frontier developers must register with the state and publish a catastrophic-risk safety framework under the RAISE Act, and critical safety incidents must be reported within 72 hours."
+    },
+    {
+      "q": "Do Illinois AI audits start on 1 January 2027?",
+      "a": "No. Illinois disclosure filings and 72-hour incident reports start then; framework publication and annual independent third-party audits begin in 2028."
+    },
+    {
+      "q": "How many states have AI laws starting 1 January?",
+      "a": "Registers disagree because they track different laws and rule sets, so this article does not claim a state count. The named California, New York and Illinois laws are confirmed in their texts."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "California Legislative Information",
+      "title": "Bill Text - SB-867 Toys: companion chatbots",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB867",
+      "type": "primary",
+      "supports": "Chaptered text (Chapter 189, Statutes of 2026, approved 10 Sept 2026): ban until 1 Jan 2031 on manufacture/sale of toys for under-16s including a companion chatbot; definitions and exclusions",
+      "accessedAt": "2026-12-31",
+      "publishedAt": "2026-09-10"
+    },
+    {
+      "publisher": "Illinois General Assembly",
+      "title": "Public Act 104-0538 (SB0315) - Artificial Intelligence Safety Measures Act",
+      "url": "https://ilga.gov/Documents/Legislation/PublicActs/104/PDF/104-0538.pdf",
+      "type": "primary",
+      "supports": "Enrolled act text: frontier AI framework, transparency reports, critical-safety-incident reporting, annual independent audits, effective 1 Jan 2027 with framework/audit duties phased to 2028",
+      "accessedAt": "2026-12-31",
+      "publishedAt": "2026-07-06"
+    },
+    {
+      "publisher": "New York State Senate",
+      "title": "Landmark AI Safety Bill Signed Into Law (RAISE Act)",
+      "url": "https://www.nysenate.gov/newsroom/press-releases/2025/andrew-gounardes/landmark-ai-safety-bill-signed-law",
+      "type": "regulator",
+      "supports": "Sponsors' release: largest developers must write, implement, publish and comply with safety plans for catastrophic risks; critical safety incidents reported within 72 hours; dedicated DFS office funded by developer fees",
+      "accessedAt": "2026-12-31",
+      "publishedAt": "2025-12-19"
+    },
+    {
+      "publisher": "Broadband Breakfast",
+      "title": "New Year, New AI Rules: States Target Lab Safety, Chatbots and Automated Health Decisions",
+      "url": "https://broadbandbreakfast.com/new-year-new-ai-rules-states-target-lab-safety-chatbots-and-automated-health-decisions/",
+      "type": "reporting",
+      "supports": "30 Dec start-date reporting: NY large developers register by 1 Jan and publish catastrophic-risk frameworks; Illinois filings now, framework/audits 2028; California companion-chatbot toy restriction; chatbot disclosure states",
+      "accessedAt": "2026-12-31",
+      "publishedAt": "2026-12-30"
+    },
+    {
+      "publisher": "Artificial Intelligence Regulations register",
+      "title": "US State AI Laws Taking Effect January 1, 2027",
+      "url": "https://artificialintelligenceregulations.com/ai-laws-january-1-2027.html",
+      "type": "data",
+      "supports": "Register of 1 Jan 2027 start dates: SB 867 toy ban until 2031, NY RAISE transparency/incident duties, Illinois transparency/incident/disclosure with frameworks and audits waiting until 2028; register scope explains count differences",
+      "accessedAt": "2026-12-31",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "publisher": "Delana",
+      "title": "State AI Laws 2027: What Changes for Businesses on 1 January",
+      "url": "https://delana.co/cybersecurity/state-ai-laws-2027-january-1-colorado-california-new-york-chatbots-compliance/",
+      "type": "reporting",
+      "supports": "AP 28 Dec roundup summarised: AI guardrails top of new state laws; California toy ban under-16 until 2031; NY/Illinois safety disclosures and 72-hour incident reports",
+      "accessedAt": "2026-12-31",
+      "publishedAt": "2026-12-29",
+      "origin": "Associated Press new-state-laws roundup, 28 December 2026, as summarised"
+    },
+    {
+      "publisher": "Kaowpodz",
+      "title": "New AI Laws 2027: What Changes on January 1 by State",
+      "url": "https://www.kaowpodz.com/news/new-ai-laws/",
+      "type": "reporting",
+      "supports": "AP reported the 1 Jan wave on 28 Dec highlighting Illinois, New York, California and Colorado; California chatbot-toy ban details and disclosure rules",
+      "accessedAt": "2026-12-31",
+      "publishedAt": "2026-12-29",
+      "origin": "Associated Press reporting, 28 December 2026, as summarised"
+    }
+  ]
+},
+{
+  "slug": "meta-workers-ai-layoff-scores-judge-refuses-reinstatement",
+  "title": "25 Meta workers say AI picked them for layoffs — judge won't give jobs back",
+  "headline": "Judge Refuses to Reinstate 25 Meta Workers Who Allege AI Scores Picked Them for Layoffs",
+  "description": "Judge William Orrick denied reinstatement to 25 ex-Meta workers alleging AI scores punished medical and family leave. Meta says humans decided.",
+  "verdict": "CONFIRMED",
+  "verdictLabel": "CONFIRMED ruling 30 December — preliminary injunction denied; the discrimination and AI-selection claims are ALLEGED, not proven, and now go to private arbitration",
+  "date": "2026-12-31",
+  "updated": "2026-12-31",
+  "publishedAt": "2026-12-31T20:00:00+05:00",
+  "updatedAt": "2026-12-31T20:00:00+05:00",
+  "category": "jobs",
+  "categoryLabel": "AI Jobs",
+  "cover": "/assets/meta-ai-layoff-scores-cover.jpg",
+  "image": "/assets/landscape/meta-ai-layoff-scores.jpg",
+  "imageAlt": "Editorial cover: AI fired them? red ALLEGED tag over Meta headquarters file photo",
+  "lede": "Twenty-five Meta workers say AI picked them to be fired — a judge just refused to give their jobs back. They claim Meta's AI tools scored productivity and AI usage, punishing people on medical or family leave during May's eight-thousand-person cuts. Judge William Orrick ruled on Wednesday they are a long way from proving Meta targeted them for taking leave, and showed no irreparable harm. Meta says humans made the decisions. Their discrimination claims now go to private arbitration. If an AI score helps fire you, who should have to prove it was fair?",
+  "keyFacts": [
+    "US District Judge William Orrick in Oakland, California, on 30 December 2026 declined to issue a preliminary injunction that would have temporarily reinstated 25 former Meta employees, Reuters reported from the ruling.",
+    "The workers allege Meta relied on AI tools measuring productivity and AI-token usage — including internal systems they name as Metamate and productivity scoring drawn from keystrokes, screen content, emails and browser history — disadvantaging people who missed work for medical conditions or family care, and that the systems were not paused during protected leave.",
+    "Orrick said the plaintiffs had not shown Meta targeted them for layoffs because they took family or medical leave, as opposed to relying on performance-based criteria, and that they were a long way from establishing a likelihood of success on the merits. He also found no irreparable harm, a requirement for such an order.",
+    "Meta denies wrongdoing and maintains humans made the layoff decisions; the order records Meta's position that AI was not used to select people for termination, and that business leaders used documented criteria such as job level, past performance ratings, tenure and location.",
+    "The plaintiffs — engineers, managers, researchers and designers who sued anonymously in July as Does 1 through 26, with one since dropping out — were among roughly 8,000 employees, about 10% of Meta's workforce, notified of layoffs in May 2026.",
+    "Denying a preliminary injunction is not the end of the case: the underlying discrimination claims proceed in private arbitration under Meta's employment agreements, where Orrick noted discovery may ultimately reveal whether the selection process was discriminatory or otherwise unlawful.",
+    "Secondary reports of the order say only four of the 25 plaintiffs, holders of Meta-sponsored visas, may keep proceeding under pseudonyms, while the other 21 must drop anonymity, with medical, financial and immigration details remaining sealed.",
+    "The case is Does 1 through 26 v. Meta Platforms, US District Court for the Northern District of California, No. 3:26-cv-07122, and is among the first legal challenges to an employer's use of AI software in workforce decisions. Most reporting derives from the same court order, as stated in the sources."
+  ],
+  "checked": [
+    {
+      "claim": "A judge refused to give the 25 workers their jobs back",
+      "finding": "CONFIRMED — Judge Orrick denied a preliminary injunction on 30 December that would have temporarily returned them to their jobs while their claims proceed."
+    },
+    {
+      "claim": "AI scores picked these workers for layoffs",
+      "finding": "ALLEGED, not proven — that is the plaintiffs' claim about productivity and AI-usage scoring. Orrick found the record raised questions about AI references in performance reviews without showing an automated system selected anyone for termination."
+    },
+    {
+      "claim": "Workers were targeted for medical or family leave",
+      "finding": "NOT SHOWN on this record — Orrick said plaintiffs had not shown targeting for leave as opposed to performance-based criteria, and were a long way from a likelihood of success. That is a preliminary assessment, not a final finding that no discrimination occurred."
+    },
+    {
+      "claim": "Meta says humans decided",
+      "finding": "CONFIRMED as Meta's position — the company denies wrongdoing, says humans made the decisions using documented neutral criteria, and maintains AI was not used in the layoffs, per the order and reporting."
+    },
+    {
+      "claim": "The case is over",
+      "finding": "NO — the injunction denial decides temporary relief only. The discrimination claims go to private arbitration, where discovery could still test how selections were made."
+    },
+    {
+      "claim": "All 25 can stay anonymous",
+      "finding": "NO, per secondary reports of the order — four visa-holding plaintiffs may keep pseudonyms; 21 must proceed under their real names, with sensitive details sealed."
+    }
+  ],
+  "notConfirmed": "Whether AI scoring actually influenced who was selected, whether leave-takers were disadvantaged in practice, and whether Meta's stated human criteria explain the selections are all unproven. The merits will be decided in individual, confidential arbitration, so the public record may never contain the full evidence either way.",
+  "bodySections": [
+    {
+      "heading": "A score that keeps running while you are on leave",
+      "paragraphs": [
+        "The allegation is mechanical, which is what makes it testable. The workers say internal AI-assisted systems scored and ranked employees — productivity drawn from device activity, dashboards of AI-token use, performance reviews partly based on AI adoption — and that none of it paused for vacations or legally protected leave. Someone on medical or family leave therefore accumulated lower output and lower AI-usage scores through absence alone, and those scores allegedly fed the termination list.",
+        "Meta's answer is also mechanical: business leaders selected using documented, neutral criteria — level, past ratings, tenure, location — and AI did not pick anyone. Orrick's order sits between those accounts. Additional declarations and expert reports, he found, raised questions about AI references in reviews but did not show targeting for leave rather than performance, and lost pay, insurance and stock could be repaid later if the workers win, so there was no irreparable harm justifying emergency reinstatement."
+      ]
+    },
+    {
+      "heading": "Arbitration decides, in private",
+      "paragraphs": [
+        "The ruling's most consequential line may be its open door: discovery in arbitration may ultimately reveal that the selection process was discriminatory or otherwise unlawful. But arbitration under employment agreements is individual and confidential. Twenty-five workers will litigate the same alleged system separately, without a jury and largely without a public record, while 21 of them must now attach their real names to the court case.",
+        "That structure is the precedent other employers will read. A company can deploy AI-adjacent scoring across its workforce, deny the scores selected anyone, and face the fairness question only in private proceedings where each worker must prove their own case. Whether that burden is the right one — workers proving bias, or the company proving its scores were fair — is the question this ruling leaves for lawmakers, not judges."
+      ]
+    }
+  ],
+  "analysis": [
+    "Orrick did not rule that AI firing scores are lawful; he ruled these workers had not yet proven enough for emergency reinstatement. The distinction matters because the evidence that would settle it — the actual selection data, who saw which scores, how leave periods were treated — sits inside Meta and will be tested, if at all, in confidential arbitration. The public verdict available today is narrow: ruling confirmed, discrimination alleged, fairness unproven either way."
+  ],
+  "whyItMatters": "Every large employer is adopting productivity and AI-usage scoring while cutting jobs. If scores that penalise protected leave can influence layoffs without the company having to prove they were fair, leave rights exist on paper and erode in the dashboard. This case is an early test of who carries the burden of proof when an algorithm is in the room where firing decisions happen.",
+  "whatChangesVerdict": "Arbitration outcomes or disclosed discovery showing how scores were used in selections; Meta publishing its selection criteria and leave-adjustment method; an appeal of the injunction or anonymity rulings; or regulators or lawmakers setting rules for AI scoring in layoffs.",
+  "faqs": [
+    {
+      "q": "What did Judge Orrick decide on 30 December?",
+      "a": "He denied a preliminary injunction that would have temporarily reinstated 25 former Meta employees, finding they were a long way from proving targeting for leave and had not shown irreparable harm."
+    },
+    {
+      "q": "Did AI pick these workers for layoffs?",
+      "a": "That is alleged, not proven. The workers claim AI productivity and AI-usage scores disadvantaged people on medical or family leave. Meta says humans decided using documented criteria and AI was not used to select anyone."
+    },
+    {
+      "q": "Is the case over?",
+      "a": "No. The underlying discrimination claims proceed in private arbitration under Meta's employment agreements. The judge noted arbitration discovery may still reveal whether the process was discriminatory."
+    },
+    {
+      "q": "How many people did Meta cut in May?",
+      "a": "Roughly 8,000 employees, about 10% of its workforce, were notified of layoffs in May 2026. The 25 plaintiffs sued anonymously in July; one of the original 26 dropped out."
+    },
+    {
+      "q": "Can the workers stay anonymous?",
+      "a": "Per secondary reports of the order, only four visa-holding plaintiffs may keep pseudonyms; the other 21 must proceed under their real names, with medical, financial and immigration details sealed."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Reuters",
+      "title": "US judge will not block Meta layoffs allegedly guided by AI tools",
+      "url": "https://www.reuters.com/legal/litigation/us-judge-will-not-block-meta-layoffs-allegedly-guided-by-ai-tools-2026-12-30/",
+      "type": "reporting",
+      "supports": "Orrick declined reinstatement 30 Dec; no showing of targeting for leave vs performance criteria; no irreparable harm; AI productivity/token-usage allegations; case No. 3:26-cv-07122",
+      "accessedAt": "2026-12-31",
+      "publishedAt": "2026-12-30",
+      "origin": "Judge William Orrick order, 30 December 2026"
+    },
+    {
+      "publisher": "GrowthEngineer",
+      "title": "US judge refuses to reinstate 25 Meta workers in AI layoff lawsuit",
+      "url": "https://growthengineer.ai/news/us-judge-refuses-to-reinstate-25-meta-workers-in-ai-layoff-suit",
+      "type": "reporting",
+      "supports": "21-page order; 21 of 25 ordered to drop anonymity, four visa holders keep pseudonyms; arbitration under employment agreements; ~8,000 May cuts",
+      "accessedAt": "2026-12-31",
+      "publishedAt": "2026-12-30",
+      "origin": "Judge William Orrick order, 30 December 2026"
+    },
+    {
+      "publisher": "Aileron Daily",
+      "title": "Meta AI Layoffs Lawsuit: Judge Denies Injunction",
+      "url": "https://ailerondaily.com/judge-refuses-to-reinstate-25-laid-off-meta-workers-who-say-ai-tools-picked-them-for-cuts-and-says-only-four-can-stay-anonymous/",
+      "type": "reporting",
+      "supports": "Preliminary injunction denied, merits to private arbitration; Metamate and device-activity productivity scoring alleged; Meta says people made decisions",
+      "accessedAt": "2026-12-31",
+      "publishedAt": "2026-12-30"
+    },
+    {
+      "publisher": "Automatica Press",
+      "title": "Judge denies injunction to ex-Meta workers alleging AI bias in layoffs",
+      "url": "https://www.automaticapress.com/articles/judge-denies-injunction-to-ex-meta-workers-alleging-ai-bias-in-layoffs-myakui2r",
+      "type": "reporting",
+      "supports": "'A long way' from likelihood of success; Meta denies wrongdoing, humans decided; neutral criteria of level, ratings, tenure, location; confidential individual arbitration",
+      "accessedAt": "2026-12-31",
+      "publishedAt": "2026-12-30"
+    },
+    {
+      "publisher": "Chip Dispatch",
+      "title": "Meta Layoff Suits Stall After Judge Denies Reinstatement",
+      "url": "https://chipdispatch.com/articles/25-meta-layoff-suits-stall-as-judge-denies-reinstatement-bid",
+      "type": "reporting",
+      "supports": "Arbitration discovery may reveal discrimination, per order; Meta maintains AI not used; four visa holders keep anonymity, sensitive details sealed",
+      "accessedAt": "2026-12-31",
+      "publishedAt": "2026-12-30"
+    },
+    {
+      "publisher": "AI Lawsuit Tracker",
+      "title": "Doe 1 v. Meta Platforms Lawsuit: Status & Rulings (2026)",
+      "url": "https://ailawsuittracker.com/cases/does-1-through-26-v-meta-platforms-inc-4-26-cv-07122/",
+      "type": "court",
+      "supports": "Case record background: complaint filed 13 July 2026 by 26 anonymous employees, temporary restraining order denied 17 July, case No. 3:26-cv-07122 (N.D. Cal.)",
+      "accessedAt": "2026-12-31",
+      "publishedAt": "2026-12-21"
+    }
+  ]
+},
+{
+  "slug": "hacker-stole-gemini-code-google-christmas-breach",
+  "title": "Hacker stole code from two Gemini models over Christmas, Google confirms",
+  "headline": "Hacker Stole Code From Google's Gemini 4 Hydrogen and Carbon in Christmas Breach, Alphabet Tells SEC",
+  "description": "Google confirmed an attacker copied code from Gemini 4 Hydrogen and Carbon on 24-25 December via an employee-credential flaw. Weights are undisclosed.",
+  "verdict": "CONFIRMED",
+  "verdictLabel": "CONFIRMED theft of code copies — Google disclosure and Alphabet SEC filing, 29 December; scope and whether model weights were taken are UNVERIFIED, Google did not say weights were taken",
+  "date": "2026-12-31",
+  "updated": "2026-12-31",
+  "publishedAt": "2026-12-31T23:30:00+05:00",
+  "updatedAt": "2026-12-31T23:30:00+05:00",
+  "category": "safety",
+  "categoryLabel": "AI Safety",
+  "cover": "/assets/gemini-code-stolen-cover.jpg",
+  "image": "/assets/landscape/gemini-code-stolen.jpg",
+  "imageAlt": "Editorial cover: Gemini code stolen, gold VERIFIED badge over Google headquarters file photo",
+  "lede": "A hacker stole code from two of Google's Gemini AI models over Christmas. Google confirmed on Tuesday the attacker exploited a vulnerability involving an employee credential, broke into a standalone testing environment on 24 and 25 December, and copied code from Gemini 4 Hydrogen and Carbon. Google says no customer data was touched, nothing was tampered with, and unreleased models were not reached. But it will not say how much code was taken, or whether model weights were included. Experts call it the first disclosed AI code theft from a major lab. How much did Google really lose?",
+  "keyFacts": [
+    "Google disclosed on 29 December 2026, in a post by Heather Adkins, vice president of security engineering, and Chris Betz, chief information security officer of Google Cloud, that on 24 and 25 December it experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models.",
+    "The attacker 'exploited a vulnerability involving an employee credential to obtain copies of code from versions of two widely available AI models — Gemini 4 Hydrogen and Gemini 4 Carbon', Google said. Its security teams blocked the attacker's access to the testing environment.",
+    "Google said there are no signs of model tampering, insider involvement, or unauthorised access to customer, user or training data, and no indication the perpetrator accessed its other models, including unreleased next-generation offerings. Products and operations continued normally, and Google is working with law enforcement to identify the attacker.",
+    "Alphabet filed a Form 8-K with the US Securities and Exchange Commission on 29 December under Item 1.05, Material Cybersecurity Incidents (accession 0001652044-26-000091, earliest event 24 December, signed by Corporate Secretary Kent Walker), giving the same account as the blog post.",
+    "Neither the post nor the filing says how much code was copied, what the credential vulnerability was, when the intrusion was detected, who the attacker is, or whether model weights — the trained parameters needed to run or clone a model — were among what was taken.",
+    "Isaac Evans, founder and chief executive of software security firm Semgrep, called it the first publicly known occurrence of code theft from a leading AI company. That 'first disclosed theft' label is an expert claim, not a Google or regulator finding.",
+    "Alphabet shares fell nearly 2% intraday after the disclosure before paring losses, Reuters reported — a time-bound market reaction on 29 December, not a measure of the theft's ultimate cost.",
+    "Reporting says Google is working with the FBI to identify the hacker; Google's own disclosure says only that it is working with law enforcement. The attacker remains unknown and unattributed."
+  ],
+  "checked": [
+    {
+      "claim": "A hacker stole code from two Gemini models over Christmas",
+      "finding": "CONFIRMED by Google — copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon were obtained during a 24-25 December intrusion into a standalone cloud testing environment."
+    },
+    {
+      "claim": "The hacker stole the models themselves, including weights",
+      "finding": "UNVERIFIED — Google confirmed code copies and did not say weights were taken. Headlines claiming the models were stolen go beyond the disclosure; how much code, and whether weights were included, is undisclosed."
+    },
+    {
+      "claim": "Customer or training data was accessed, or models were tampered with",
+      "finding": "NO SIGNS, per Google — no signs of tampering, insider involvement, or unauthorised access to customer, user or training data, and no indication unreleased models were reached. These are Google's findings so far, not an independent audit."
+    },
+    {
+      "claim": "Entry came through an employee credential",
+      "finding": "CONFIRMED as Google's account — a vulnerability involving an employee credential, with no signs of insider involvement. What the vulnerability was, and how the credential was compromised, is not disclosed."
+    },
+    {
+      "claim": "This is the first disclosed AI code theft from a major lab",
+      "finding": "EXPERT CLAIM — Isaac Evans of Semgrep called it the first publicly known code theft from a leading AI company. It is labelled as expert assessment, not established fact."
+    },
+    {
+      "claim": "The attacker is known",
+      "finding": "NO — the attacker is unidentified and unattributed. Google says it is working with law enforcement; reports name the FBI, which Google's disclosure does not."
+    }
+  ],
+  "notConfirmed": "The scope of the theft is unverified: how much code was copied, whether model weights were included, what the credential vulnerability was, when Google detected the intrusion, and who the attacker is are all undisclosed. Google's containment claims — no tampering, no customer data, unreleased models untouched — are its own findings to date, not independently audited.",
+  "bodySections": [
+    {
+      "heading": "Code copies, not necessarily the crown jewels",
+      "paragraphs": [
+        "The distance between 'code copied' and 'model stolen' is where this story's real stakes hide. A frontier model's value sits largely in its weights, the trained numerical parameters that would let a rival run or clone it. Google confirmed copies of code from versions of two widely available models, Hydrogen and Carbon, and then stopped: no volume, no file list, no statement on weights either way. That silence can be read as reassurance — weights were not in a testing environment, or not taken — or as careful vagueness while forensics continue. On the public record, both readings are speculation.",
+        "What is not speculation is the materiality signal. Alphabet filed under Item 1.05, the SEC item for cybersecurity incidents a company has determined to be material, within days of the Christmas intrusion. A filing that describes no customer harm and no operational disruption was still treated as investor-material — because what was copied, whatever its exact scope, was frontier model code."
+      ]
+    },
+    {
+      "heading": "One credential, a standalone environment, two days",
+      "paragraphs": [
+        "Google's account contains its own tension: the environment was standalone, yet reachable through a vulnerability involving a single employee credential, over Christmas Eve and Christmas Day, before security teams blocked access. No insider involvement was found, which points to a compromised credential rather than a rogue employee — but how it was compromised is exactly what Google has not explained.",
+        "Google also placed the intrusion in a wider campaign, saying it has seen a number of attempts to access, distil or exfiltrate code of AI models from Google and other AI companies. That framing matters for the 'first disclosed theft' claim: if attempts are routine, this may be the first success a major lab has had to disclose, not the first attempt. Until Google says what was taken, the honest summary stays narrow — two released models' code, copied over two days, by someone still unnamed."
+      ]
+    }
+  ],
+  "analysis": [
+    "The disclosure is a model of bounded candour: dates, models, entry point and containment stated plainly; scope, weights and attribution withheld. Investors marked Alphabet down nearly 2% intraday on that uncertainty, then pared the loss — pricing a reputational and competitive risk they cannot yet size. The verdict to hold is equally bounded: theft of code copies confirmed by Google and its SEC filing; everything about how much that code is worth remains unverified."
+  ],
+  "whyItMatters": "Frontier model code and weights are among the most valuable intellectual property on earth, and labs have warned for years that theft was a theoretical risk. A confirmed Christmas break-in through one employee credential — into an environment described as standalone — tests every lab's claim that its models are locked down. If weights were taken, a rival could hold a frontier model without paying to train it; if only code was taken, the loss is smaller but the door it came through still needs explaining.",
+  "whatChangesVerdict": "Google or Alphabet disclosing the scope of the copied code and whether weights were included; an amended SEC filing with cost or competitive-harm estimates; law-enforcement attribution or arrest; or evidence the copied material has surfaced or been used.",
+  "faqs": [
+    {
+      "q": "What did the hacker take?",
+      "a": "Copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon, Google confirmed on 29 December. It has not said how much code, or whether model weights were included."
+    },
+    {
+      "q": "When and how did the break-in happen?",
+      "a": "On 24 and 25 December 2026, into a standalone cloud testing environment hosting Gemini models, by exploiting a vulnerability involving an employee credential, according to Google."
+    },
+    {
+      "q": "Was customer data or unreleased models accessed?",
+      "a": "Google says there are no signs of access to customer, user or training data, no model tampering or insider involvement, and no indication other or unreleased models were reached."
+    },
+    {
+      "q": "Who was the attacker?",
+      "a": "Unknown and unattributed. Google says it is working with law enforcement to investigate and identify the attacker; reports name the FBI."
+    },
+    {
+      "q": "Why did Alphabet file with the SEC?",
+      "a": "It filed a Form 8-K under Item 1.05, Material Cybersecurity Incidents, on 29 December — the item companies use when they determine an incident is material to investors."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Google (Heather Adkins and Chris Betz)",
+      "title": "Unauthorized exfiltration from a testing environment",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "type": "company",
+      "supports": "Primary disclosure 29 Dec: 24-25 Dec intrusion, employee-credential vulnerability, code copies from Gemini 4 Hydrogen and Carbon, access blocked, no signs of tampering/insider/customer-user-training data access, unreleased models not indicated, law enforcement involved",
+      "accessedAt": "2026-12-31",
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "publisher": "Alphabet Inc. via SEC EDGAR",
+      "title": "Form 8-K Item 1.05 Material Cybersecurity Incidents (accession 0001652044-26-000091)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/0001652044-26-000091-index.htm",
+      "type": "regulator",
+      "supports": "Filing index: 8-K filed 29 Dec 2026, period of report 24 Dec 2026, Item 1.05; filing signed by Kent Walker with same account as Google post",
+      "accessedAt": "2026-12-31",
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "publisher": "The Hindu BusinessLine",
+      "title": "Google Gemini AI security breach: Hacker steals code from two models using employee credentials",
+      "url": "https://www.thehindubusinessline.com/info-tech/google-gemini-ai-models-hit-by-cyberattack-code-copies-stolen/article71870171.ece",
+      "type": "reporting",
+      "supports": "Attacker accessed code from Gemini 4 Hydrogen and Carbon via cloud testing environment 24-25 Dec; no signs of unauthorised customer, user or training data access; scope and financial impact unspecified",
+      "accessedAt": "2026-12-31",
+      "publishedAt": "2026-12-30",
+      "origin": "Reuters reporting, 30 December 2026"
+    },
+    {
+      "publisher": "The Times",
+      "title": "Google says hacker stole code for two Gemini models",
+      "url": "https://www.thetimes.com/uk/technology-uk/article/google-gemini-code-theft-ai-cyber-lq33z3vk2",
+      "type": "reporting",
+      "supports": "Isaac Evans of Semgrep: first publicly known code theft from a leading AI company; SEC material-incident disclosure; FBI working to identify hacker; Alphabet shares lost nearly 2% before paring losses",
+      "accessedAt": "2026-12-31",
+      "publishedAt": "2026-12-30"
+    },
+    {
+      "publisher": "9to5Google",
+      "title": "Google suffers 'cyber intrusion': Gemini Carbon code stolen",
+      "url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/",
+      "type": "reporting",
+      "supports": "29 Dec disclosure details: standalone testing environment, employee-credential vulnerability, Hydrogen and Carbon code, no tampering or data access signs, products operating normally",
+      "accessedAt": "2026-12-31",
+      "publishedAt": "2026-12-29",
+      "origin": "Google disclosure, 29 December 2026"
+    },
+    {
+      "publisher": "Inven Global",
+      "title": "'A cyber intrusion': Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "url": "https://www.invenglobal.com/articles/30613/a-cyber-intrusion-google-says-attacker-copied-gemini-4-hydrogen-and-carbon-code",
+      "type": "reporting",
+      "supports": "Blog post and Item 1.05 8-K same account; attacker and vulnerability undisclosed; filing signed by Kent Walker",
+      "accessedAt": "2026-12-31",
+      "publishedAt": "2026-12-29",
+      "origin": "Google disclosure and Alphabet SEC filing, 29 December 2026"
+    }
+  ]
+},
+{
   "slug": "fake-fbi-deepfake-scam-hub-22-rescued",
   "title": "Fake FBI agents were deepfakes — 22 rescued from an alleged scam hub",
   "headline": "Fake FBI Video Calls Were Deepfakes: 22 Rescued, Six Arrested in the Philippines",
@@ -6726,6 +7199,9 @@ export const articles: Article[] = [
 ];
 // Real credited photos (Wikimedia Commons / White House) + reel covers, Omar-approved 2026-12-19.
 const photoMap: Record<string, { cover: string; photos: ArticlePhoto[] }> = {
+  "chatbot-toys-banned-state-ai-laws-january-1": { cover: "/assets/chatbot-toys-banned-cover.jpg", photos: [{ src: "/assets/photos/chatbot-toys-banned.jpg", alt: "The United States Capitol illuminated at dusk", caption: "The United States Capitol in Washington (file photo, illustrative). The 1 January duties are state laws — California's chatbot-toy ban and New York and Illinois frontier-AI rules — not a federal law.", credit: "Photo: Architect of the Capitol, public domain, via Wikimedia Commons" }] },
+  "meta-workers-ai-layoff-scores-judge-refuses-reinstatement": { cover: "/assets/meta-ai-layoff-scores-cover.jpg", photos: [{ src: "/assets/photos/meta-ai-layoff-scores.jpg", alt: "Entrance sign to Meta Platforms headquarters in Menlo Park, California", caption: "The entrance to Meta Platforms headquarters in Menlo Park, California (file photo). Judge Orrick denied reinstatement on 30 December; the AI-selection and discrimination claims are alleged, not proven, and go to private arbitration.", credit: "Photo: LPS.1, CC0, via Wikimedia Commons" }] },
+  "hacker-stole-gemini-code-google-christmas-breach": { cover: "/assets/gemini-code-stolen-cover.jpg", photos: [{ src: "/assets/photos/gemini-code-stolen.jpg", alt: "Googleplex sign at Google headquarters", caption: "The Googleplex in Mountain View, California (file photo). Google confirmed code copies from Gemini 4 Hydrogen and Carbon were taken over Christmas; whether model weights were included is undisclosed.", credit: "Photo: Erik Möller, public domain, via Wikimedia Commons" }] },
   "fake-fbi-deepfake-scam-hub-22-rescued": { cover: "/assets/fake-fbi-deepfake-cover.jpg", photos: [{ src: "/assets/photos/fake-fbi-deepfake.jpg", alt: "FBI headquarters, the J. Edgar Hoover Building in Washington DC", caption: "FBI headquarters in Washington (file photo). The alleged impersonators were in Angeles City, Philippines; the FBI is coordinating with the NBI after the raid and did not run it. The scam allegations are unproven and nobody is convicted.", credit: "Photo: Ajay Suresh, CC BY 2.0, via Wikimedia Commons" }] },
   "meta-ai-chief-wang-leaked-tape-humans-stupid": { cover: "/assets/meta-wang-leaked-tape-cover.jpg", photos: [{ src: "/assets/photos/meta-wang-leaked-tape.jpg", alt: "Entrance sign to Meta Platforms headquarters in Menlo Park, California", caption: "The entrance to Meta Platforms headquarters in Menlo Park, California (file photo). Alexandr Wang's leaked-tape remarks were made at a private Greenoaks founders event; he apologized for the language and disputes the context.", credit: "Photo: LPS.1, CC0, via Wikimedia Commons" }] },
   "five-ai-ceos-congress-hearing-february-9": { cover: "/assets/five-ai-ceos-feb9-cover.jpg", photos: [{ src: "/assets/photos/five-ai-ceos-feb9.jpg", alt: "The United States Capitol illuminated at dusk", caption: "The United States Capitol in Washington (file photo). Five AI chiefs are scheduled witnesses before the House Energy and Commerce Committee on 9 February 2027; they are not subpoenaed defendants.", credit: "Photo: Architect of the Capitol, public domain, via Wikimedia Commons" }] },
@@ -6790,6 +7266,9 @@ for (const [slug, src] of Object.entries(primaryFixes)) {
 }
 // Search-led SEO titles (entity + action + number), separate from viral H1/title.
 const seoTitles: Record<string, string> = {
+  "chatbot-toys-banned-state-ai-laws-january-1": "Chatbot Toys Banned Jan 1: California, NY, Illinois",
+  "meta-workers-ai-layoff-scores-judge-refuses-reinstatement": "Meta AI Layoff Scores: Judge Denies Reinstatement",
+  "hacker-stole-gemini-code-google-christmas-breach": "Gemini Code Stolen: Google Christmas Breach, SEC",
   "fake-fbi-deepfake-scam-hub-22-rescued": "Fake FBI Deepfake Scam Hub: 22 Rescued, 6 Arrested",
   "meta-ai-chief-wang-leaked-tape-humans-stupid": "Alexandr Wang Leaked Tape: Humans Stupid, Apology",
   "five-ai-ceos-congress-hearing-february-9": "5 AI CEOs Congress Hearing Feb 9: Musk, Altman",
@@ -6847,6 +7326,9 @@ export const entities: { slug: string; label: string; blurb: string }[] = [
   { slug: "china", label: "China", blurb: "Verdicts involving China and AI — chip controls, court rulings and countermeasure threats, confirmed vs reported." },
 ];
 const entityMap: Record<string, string[]> = {
+  "chatbot-toys-banned-state-ai-laws-january-1": [],
+  "meta-workers-ai-layoff-scores-judge-refuses-reinstatement": ["meta"],
+  "hacker-stole-gemini-code-google-christmas-breach": ["google"],
   "fake-fbi-deepfake-scam-hub-22-rescued": [],
   "meta-ai-chief-wang-leaked-tape-humans-stupid": ["meta"],
   "five-ai-ceos-congress-hearing-february-9": ["openai","meta","google","anthropic"],
