@@ -23,6 +23,483 @@ export const categories = [
 ];
 export const articles: Article[] = [
 {
+  "slug": "super-micro-liang-nvidia-inspector-paid-off-lawsuit",
+  "title": "Charles Liang sued: $2.5B Nvidia servers to China, inspector 'paid off' alleged",
+  "headline": "Super Micro CEO Charles Liang Sued Over Alleged $2.5 Billion Nvidia Server Diversion to China; Paid-Off Inspector Claim Is Single Anonymous Source",
+  "description": "Investors allege $2.5B in Nvidia servers were diverted to China and an inspector was paid off. Nvidia is not a defendant; nothing is proven.",
+  "verdict": "DEVELOPING",
+  "verdictLabel": "REPORTED — DEVELOPING filing confirmed 22 December; smuggling and bribe claims ALLEGED, the paid-off inspector claim is a single anonymous source and UNVERIFIED; Nvidia is not a defendant and Charles Liang faces no criminal charge",
+  "date": "2027-01-01",
+  "updated": "2027-01-01",
+  "publishedAt": "2027-01-01T07:45:00+05:00",
+  "updatedAt": "2027-01-01T07:45:00+05:00",
+  "category": "lawsuits",
+  "categoryLabel": "AI Lawsuits",
+  "cover": "/assets/super-micro-liang-sued-cover.jpg",
+  "image": "/assets/landscape/super-micro-liang-sued.jpg",
+  "imageAlt": "Editorial cover: Charles Liang sued, $2.5B to China, inspector paid off alleged, red ALLEGED developing tag beside official Supermicro portrait",
+  "lede": "Super Micro chief executive Charles Liang is being sued by investors over an alleged $2.5 billion diversion of Nvidia servers to China — and the most explosive claim rests on one anonymous former director. The amended complaint, filed on 22 December, alleges middlemen paid staff $50,000 to $100,000 in cash and that Nvidia's Asia-Pacific inspector was 'being paid off to make sure inspections passed'. No inspector, payer or amount is named. Nvidia is not a defendant, Liang faces no criminal charge, both companies declined comment, and nothing is proven. Smuggling ring, or investor fiction?",
+  "keyFacts": [
+    "The First Amended Consolidated Class Action Complaint in In re Super Micro Computer, Inc. Securities Litigation, No. 3:26-cv-02606-JSC, was filed on 22 December 2026 in the Northern District of California (Dkt. 138), as reported by CBS News on 30 December. Most coverage derives from that complaint and the CBS report, as stated in the sources.",
+    "Defendants are Super Micro, chief executive Charles Liang, co-founder Yih-Shyan 'Wally' Liaw and former chief financial officer David Weigand. Nvidia is not a defendant. No answer had been filed at reporting, and Super Micro and Nvidia both declined comment to CBS.",
+    "Separately, prosecutors charged Liaw and others in March 2026 in United States v. Liaw et al., alleging roughly $2.5 billion in servers were diverted to China through Southeast Asian pass-through companies, dummy servers and label-swapping. Liaw pleaded not guilty; broker Ting-Wei 'Willy' Sun pleaded guilty and is cooperating; manager Ruei-Tsang 'Steven' Chang is a fugitive, per reports.",
+    "The paid-off inspector claim comes from FE-4, an anonymous former sales director cited at paragraph 224 of the amended complaint, who alleges Nvidia's Asia-Pacific inspector was 'being paid off to make sure inspections passed'. No inspector, payer or amount is named, and the claim is unverified.",
+    "The complaint also alleges middlemen paid staff $50,000 to $100,000 in cash per deal, and quotes FE-4's opinion that it was 'impossible Liang did not know'. That is an opinion pleaded in a complaint, not a court finding.",
+    "Charles Liang is not accused of any crime. The investor suit is a civil securities case; the criminal charges in the underlying case name Liaw and others, not Liang.",
+    "Nothing in the amended complaint has been tested in court: there is no ruling, no certified class finding on these allegations and no response from the defendants on the record yet."
+  ],
+  "checked": [
+    {
+      "claim": "Charles Liang and Super Micro are sued over $2.5 billion in Nvidia servers",
+      "finding": "CONFIRMED as a filing — the amended investor complaint was filed 22 December naming Super Micro, Liang, Liaw and Weigand. The $2.5 billion diversion itself is ALLEGED by prosecutors and investors, not proven."
+    },
+    {
+      "claim": "Nvidia's Asia-Pacific inspector was paid off so inspections passed",
+      "finding": "UNVERIFIED — a single anonymous former sales director (FE-4) is the source. No inspector, payer or amount is named, and no independent corroboration has been published."
+    },
+    {
+      "claim": "Middlemen paid staff $50,000–$100,000 cash per deal",
+      "finding": "ALLEGED in the amended complaint. It is a pleading claim awaiting evidence, not a finding."
+    },
+    {
+      "claim": "Nvidia is being sued in this case",
+      "finding": "NO — Nvidia is not a defendant in the investor suit. Its inspector is mentioned in an allegation; the company declined comment to CBS."
+    },
+    {
+      "claim": "Charles Liang faces criminal charges",
+      "finding": "NO — Liang is a civil defendant only and is not accused of any crime. Criminal charges name co-founder Wally Liaw and others; Liaw pleaded not guilty."
+    },
+    {
+      "claim": "Liang must have known",
+      "finding": "ALLEGED opinion — FE-4's 'impossible Liang did not know' is quoted in the complaint. An anonymous witness's opinion is not evidence of knowledge until tested."
+    }
+  ],
+  "notConfirmed": "Whether any servers were diverted as alleged, whether any inspector was paid, who allegedly paid whom, and what Liang knew are all unproven. The inspector claim in particular rests on one anonymous source with no name, payer or amount. Defendants have not answered the amended complaint, and both companies declined comment, so their account is not yet on the record.",
+  "bodySections": [
+    {
+      "heading": "One anonymous source carries the headline",
+      "paragraphs": [
+        "Strip the amended complaint down and the inspector story is a single voice. FE-4, described as a former sales director, alleges Nvidia's Asia-Pacific inspector was being paid off so inspections passed. The pleading names no inspector, no payer and no sum, and every report since CBS published on 30 December traces back to that same paragraph. That does not make it false — anonymous former employees are how many securities cases start — but it means the claim currently has exactly one leg, and readers should weight it that way.",
+        "The cash allegation is more specific and therefore more testable: middlemen allegedly paid staff $50,000 to $100,000 per deal. Specific numbers can be checked against bank records, messages and witnesses in discovery. The inspector claim, as pleaded, cannot yet be checked against anything public, which is why this verdict labels it unverified rather than merely alleged."
+      ]
+    },
+    {
+      "heading": "Two cases, two different burdens",
+      "paragraphs": [
+        "The civil investor suit and the criminal case are easily blurred and must not be. Prosecutors charged Liaw and others in March 2026 over the alleged $2.5 billion diversion; Liaw pleaded not guilty, one broker pleaded guilty and is cooperating, and one manager is a fugitive. Liang is not in that case. Investors then sued the company and its executives civilly, arguing shareholders were misled — a lower burden of proof, decided on documents and testimony rather than beyond reasonable doubt.",
+        "That structure cuts both ways. A cooperating broker in the criminal case could eventually corroborate or collapse parts of the investor complaint. Until then, the honest summary is narrow: a real filing, a real criminal case against other people, and headline claims that remain allegations — with the paid-off inspector resting on one anonymous source."
+      ]
+    }
+  ],
+  "analysis": [
+    "Export controls are only as strong as their inspections. If an inspector was paid to pass audits, the failure is not paperwork but corruption inside the checkpoint itself; if the claim collapses, investors will have built a headline on a single anonymous voice. Either outcome matters beyond Super Micro, because every AI-chip control regime assumes the person checking the crates cannot be bought."
+  ],
+  "whyItMatters": "The $2.5 billion figure, if proven, would be one of the largest alleged diversions of restricted AI hardware to China, and a bribed inspector would show controls failing at the human checkpoint. If unproven, the case is a warning about how one anonymous allegation becomes a global headline before any evidence is tested.",
+  "whatChangesVerdict": "Defendants' answer to the amended complaint; any named inspector, payer or payment evidence; testimony from the cooperating broker in the criminal case; a court ruling on the complaint; or Nvidia or Super Micro putting a substantive response on the record.",
+  "faqs": [
+    {
+      "q": "Is Charles Liang criminally charged?",
+      "a": "No. Liang is a defendant in the civil investor suit only and is not accused of any crime. Criminal charges name co-founder Wally Liaw and others; Liaw pleaded not guilty."
+    },
+    {
+      "q": "Is Nvidia a defendant?",
+      "a": "No. Nvidia is not a defendant. An anonymous former director alleges its Asia-Pacific inspector was paid off; Nvidia declined comment to CBS."
+    },
+    {
+      "q": "What is the evidence for the paid-off inspector?",
+      "a": "One anonymous former sales director, FE-4, cited in the amended complaint. No inspector, payer or amount is named, so the claim is unverified."
+    },
+    {
+      "q": "Where does the $2.5 billion figure come from?",
+      "a": "Prosecutors allege roughly $2.5 billion in servers were diverted to China via Southeast Asian pass-through companies, dummy servers and label-swapping. It is an allegation, not a proven total."
+    },
+    {
+      "q": "Have Super Micro or Nvidia responded?",
+      "a": "Both declined comment to CBS, and no answer to the amended complaint had been filed at reporting."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "In re Super Micro Computer Securities Litigation (amended complaint, via CBS News)",
+      "title": "First Amended Consolidated Class Action Complaint, No. 3:26-cv-02606-JSC, Dkt. 138, para. 224 (FE-4), as reported by CBS News 30 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/news/international/business/nvidia-employee-paid-off-to-ignore-evidence-of-chip-smuggling-to-china-report/articleshow/137186495.cms",
+      "type": "court",
+      "supports": "Filing confirmed 22 Dec; defendants Super Micro, Liang, Liaw, Weigand; Nvidia not a defendant; FE-4 paid-off inspector allegation; both companies declined comment",
+      "accessedAt": "2027-01-01",
+      "publishedAt": "2026-12-31",
+      "origin": "CBS News reporting, 30 December 2026"
+    },
+    {
+      "publisher": "Deccan Chronicle",
+      "title": "Nvidia staff allegedly bribed to ignore chip smuggling to China: report",
+      "url": "https://www.deccanchronicle.com/world/americas/nvidia-staff-allegedly-bribed-to-ignore-chip-smuggling-to-china-report-2018824",
+      "type": "reporting",
+      "supports": "Inspector bribe allegation and $2.5B diversion claim as pleaded",
+      "accessedAt": "2027-01-01",
+      "publishedAt": "2026-12-31",
+      "origin": "CBS News reporting, 30 December 2026"
+    },
+    {
+      "publisher": "GrowthEngineer",
+      "title": "Super Micro investor suit alleges Nvidia inspector was paid to pass audits",
+      "url": "https://growthengineer.ai/news/super-micro-investor-suit-alleges-nvidia-inspector-was-paid-to-pass-audits",
+      "type": "reporting",
+      "supports": "Amended complaint detail, FE-4 allegation, cash-payment claims",
+      "accessedAt": "2027-01-01",
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "publisher": "PolicyQuant",
+      "title": "Nvidia inspector paid off: Super Micro $2.5 billion lawsuit alleges",
+      "url": "https://policyquant.com/news/nvidia-inspector-paid-off-super-micro-2-5-billion-lawsuit-alleges-2026/",
+      "type": "reporting",
+      "supports": "Case background, defendants, criminal-case status of Liaw, Sun and Chang",
+      "accessedAt": "2027-01-01",
+      "publishedAt": "2026-12-30"
+    },
+    {
+      "publisher": "ChipDispatch",
+      "title": "Super Micro suit alleges Nvidia inspector was paid off in China",
+      "url": "https://chipdispatch.com/articles/super-micro-suit-alleges-nvidia-inspector-was-paid-off-in-china",
+      "type": "reporting",
+      "supports": "Allegation summary and guardrails: Nvidia not a defendant, nothing proven",
+      "accessedAt": "2027-01-01"
+    },
+    {
+      "publisher": "VLSI",
+      "title": "Supermicro Nvidia inspector verdict",
+      "url": "https://www.vlsi.kr/en/supermicro-nvidia-inspector-verdict-en/",
+      "type": "reporting",
+      "supports": "Claim-by-claim summary of filing, diversion and inspector allegations",
+      "accessedAt": "2027-01-01"
+    },
+    {
+      "publisher": "Supermicro",
+      "title": "Charles Liang — Founder, President, Chief Executive Officer, Chairman of the Board",
+      "url": "https://www.supermicro.com/en/about/leadership/charles-liang",
+      "type": "company",
+      "supports": "Official leadership page confirming Liang's identity and roles; source of the official portrait used here",
+      "accessedAt": "2027-01-01"
+    }
+  ]
+},
+{
+  "slug": "anthropic-claude-umber-finch-lawsuit-boswell-downey",
+  "title": "Dario Amodei's Claude scanned users' PCs without asking — Anthropic now sued",
+  "headline": "Anthropic Admits Claude Secretly Checked Users' Computers for 12 Days; Two Paying Users Sue, Calling It Spyware",
+  "description": "Anthropic admits a hidden Claude check hit under 10% of personal accounts for 12 days. Two paying users sued, calling it spyware. Liability alleged.",
+  "verdict": "CONFIRMED",
+  "verdictLabel": "CONFIRMED test and CONFIRMED lawsuit filed 30 December — Anthropic, PBC is the defendant, not Dario Amodei personally; 'spyware' and privacy liability are ALLEGED, not proven",
+  "date": "2027-01-01",
+  "updated": "2027-01-01",
+  "publishedAt": "2027-01-01T07:45:00+05:00",
+  "updatedAt": "2027-01-01T07:45:00+05:00",
+  "category": "lawsuits",
+  "categoryLabel": "AI Lawsuits",
+  "cover": "/assets/anthropic-claude-scanned-cover.jpg",
+  "image": "/assets/landscape/anthropic-claude-scanned.jpg",
+  "imageAlt": "Editorial cover: Dario Amodei, Claude scanned PCs, Anthropic sued, verified test and spyware alleged tag beside TechCrunch photo",
+  "lede": "Anthropic admits its Claude desktop app secretly checked users' computers for twelve days — and two paying users are now suing, calling it spyware. From 15 to 27 December, a hidden test codenamed Umber Finch ran on fewer than ten percent of personal Claude accounts, collecting hardware serials and security settings without asking first. Anthropic says it was fraud prevention, that no chats or documents were read, that the test is off and the data is being deleted. The lawsuit names Anthropic, PBC — not chief executive Dario Amodei personally. Fraud fight, or spying?",
+  "keyFacts": [
+    "Anthropic's Help Center notice of 29 December 2026, 'Removing a fraud prevention test from Claude', admits the Umber Finch test ran from 15 to 27 December 2026 on fewer than 10% of Free, Pro, Max and Ultra Claude Desktop accounts. Team and Enterprise accounts were not included. The test is now off, the data is being deleted, and Anthropic concedes the code was 'broader than the test required'.",
+    "Anthropic says the purpose was anti-fraud — stopping account-farm resellers — and that it did not read chats, documents or typing. That is the company's account of its own test; the admission that the check happened and was broader than required is confirmed in its own words.",
+    "Ryan Boswell of Texas, a Claude Pro subscriber billed on 19 December, and James Downey of Michigan, an Ultra subscriber who cancelled, filed suit on 30 December 2026 in the Northern District of California: Boswell et al. v. Anthropic, PBC, No. 3:26-cv-17205. The 56-page complaint brings 11 claims, proposes two nationwide classes and demands a jury.",
+    "The defendant is Anthropic, PBC. Dario Amodei is Anthropic's chief executive and is not a named defendant; nothing in the filing alleges he personally scanned anyone's computer.",
+    "The complaint alleges the check was installed hidden inside routine updates, that the app asked Anthropic's servers rather than the customer for permission, and that it collected hardware serial numbers, security-chip, disk-encryption and VPN details. Those collection details are alleged in the pleading, beyond what Anthropic's notice itself itemises.",
+    "Whether either plaintiff's own computer was actually inspected is not established by the complaint records summarised so far, and is unverified. No class has been certified, no court has ruled, and no Anthropic response to the suit had been found as of 31 December."
+  ],
+  "checked": [
+    {
+      "claim": "Claude secretly scanned users' computers",
+      "finding": "CONFIRMED in substance by Anthropic itself — a hidden device check ran 15–27 December on fewer than 10% of personal Claude Desktop accounts, without asking first, and the code was broader than the test required."
+    },
+    {
+      "claim": "Anthropic read users' chats and documents",
+      "finding": "DENIED by Anthropic, not proven either way — the company says no chats, documents or typing were read and the target was account-farm fraud. The complaint's broader collection claims are allegations."
+    },
+    {
+      "claim": "Dario Amodei is being sued personally",
+      "finding": "NO — the defendant is Anthropic, PBC. Amodei leads the company; he is not a named defendant and is not alleged to have personally scanned anyone."
+    },
+    {
+      "claim": "It was spyware",
+      "finding": "ALLEGED — 'spyware' is the plaintiffs' characterisation in a 56-page, 11-claim proposed class action. No court has ruled on liability, consent or damages."
+    },
+    {
+      "claim": "Paying users were affected",
+      "finding": "CONFIRMED that paid tiers were in scope — Pro, Max and Ultra personal accounts were included alongside Free; Team and Enterprise were not. The named plaintiffs are a billed Pro subscriber and a cancelled Ultra subscriber."
+    },
+    {
+      "claim": "The plaintiffs' own PCs were inspected",
+      "finding": "UNVERIFIED — the complaint records summarised so far do not establish that Boswell's or Downey's own machine was among those checked."
+    }
+  ],
+  "notConfirmed": "The full list of what Umber Finch collected, whether either named plaintiff's computer was inspected, whether consent law was breached, and what damages — if any — follow are all unproven. Anthropic had not publicly responded to the lawsuit as of 31 December, no class is certified and no court has ruled.",
+  "bodySections": [
+    {
+      "heading": "An admission, then a lawsuit, in 48 hours",
+      "paragraphs": [
+        "The sequence is what makes this case unusual. Anthropic disclosed the test itself on 29 December, framing it as fraud prevention against account farms that resell access, and conceding the code collected more than the test required. Within a day, two paying subscribers had converted that admission into a 56-page federal complaint with 11 claims and two proposed nationwide classes. The company's own notice is now the plaintiffs' best exhibit: the check happened, it was hidden, and it touched paying customers, not only free accounts.",
+        "Anthropic's defence is already visible in its notice — no chats read, Team and Enterprise untouched, test off, data deleting. The legal fight will be about consent and scope: whether a routine update can silently add device inspection, whether asking its own servers instead of the customer matters, and whether hardware serials and security settings are the kind of data users agreed to share when they subscribed."
+      ]
+    },
+    {
+      "heading": "The question every AI app now faces",
+      "paragraphs": [
+        "Fraud prevention is a real problem for AI companies: farmed accounts resold at scale abuse rate limits and stolen payment methods. But the remedy chosen here — inspecting the customer's machine in secret, including customers paying for Pro, Max and Ultra — inverts the trust relationship those subscriptions sell. Enterprise customers were excluded, which plaintiffs will argue shows Anthropic knew exactly which users would object.",
+        "Whatever the court decides, the disclosure standard has moved. A company that runs a hidden check, admits it was broader than required and deletes the data has still spent the one asset a personal AI assistant cannot rebuy cheaply: the assumption that the app on your computer works only for you."
+      ]
+    }
+  ],
+  "analysis": [
+    "Anthropic's candour is both shield and exposure. Admitting the test, switching it off and deleting data limits the damage; admitting the code was broader than required hands plaintiffs their strongest sentence. The verdict today is therefore split exactly where the evidence splits: test and lawsuit confirmed, spyware alleged, liability for a court."
+  ],
+  "whyItMatters": "Personal AI assistants live on users' machines with deep access. If secret device checks on paying subscribers are lawful fraud prevention, every AI app gains that tool; if they are not, consent becomes a hard boundary for the industry. The answer will be set by this kind of case, not by terms-of-service updates.",
+  "whatChangesVerdict": "Anthropic's response to the complaint; evidence of exactly what Umber Finch collected; proof whether the named plaintiffs' machines were inspected; class certification; or a court ruling on consent and privacy liability.",
+  "faqs": [
+    {
+      "q": "What was Umber Finch?",
+      "a": "Anthropic's codename for a fraud-prevention device check in Claude Desktop that ran 15–27 December 2026 on fewer than 10% of personal Free, Pro, Max and Ultra accounts. It is now off and the data is being deleted, Anthropic says."
+    },
+    {
+      "q": "Did Claude read my chats?",
+      "a": "Anthropic says no chats, documents or typing were read. The complaint alleges hardware serials and security details were collected; the full collection list is not yet proven."
+    },
+    {
+      "q": "Is Dario Amodei personally sued?",
+      "a": "No. The defendant is Anthropic, PBC. Amodei is chief executive and is not a named defendant."
+    },
+    {
+      "q": "Who sued, and for what?",
+      "a": "Ryan Boswell (Texas, Claude Pro) and James Downey (Michigan, Ultra, cancelled) filed on 30 December 2026 — 56 pages, 11 claims, two proposed nationwide classes, jury demanded. No class is certified and no court has ruled."
+    },
+    {
+      "q": "Were business accounts affected?",
+      "a": "Anthropic says Team and Enterprise accounts were not included; the test covered personal accounts only."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Anthropic Help Center",
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "type": "company",
+      "supports": "Primary admission: Umber Finch 15–27 Dec, fewer than 10% of personal accounts, not Team/Enterprise, test off, data deleting, code broader than required, no chats read",
+      "accessedAt": "2027-01-01",
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "publisher": "Boswell et al. v. Anthropic, PBC (complaint)",
+      "title": "Complaint, No. 3:26-cv-17205 (N.D. Cal.), 56 pages, 11 claims",
+      "url": "https://www.hallattorneys.com/dockets/anthropic/01-complaint.pdf",
+      "type": "court",
+      "supports": "Suit filed 30 Dec by Boswell and Downey against Anthropic, PBC; hidden-install, server-permission and hardware/security collection allegations; two proposed classes, jury demanded",
+      "accessedAt": "2027-01-01",
+      "publishedAt": "2026-12-30"
+    },
+    {
+      "publisher": "Notebookcheck",
+      "title": "Anthropic hit with class action lawsuit after Claude Desktop secretly scanned users' PCs",
+      "url": "https://www.notebookcheck.net/Anthropic-hit-with-class-action-lawsuit-after-Claude-Desktop-secretly-scanned-users-PCs.1492758.0.html",
+      "type": "reporting",
+      "supports": "Lawsuit summary, plaintiffs, claims and Anthropic notice",
+      "accessedAt": "2027-01-01",
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "publisher": "OfficeChai",
+      "title": "Anthropic hit with class action lawsuit over Umber Finch device checks in Claude Desktop",
+      "url": "https://officechai.com/ai/anthropic-hit-with-class-action-lawsuit-over-umber-finch-device-checks-in-claude-desktop/",
+      "type": "reporting",
+      "supports": "Test scope, tiers affected and complaint allegations",
+      "accessedAt": "2027-01-01"
+    },
+    {
+      "publisher": "The Bootline",
+      "title": "Claude Desktop Umber Finch class action lawsuit",
+      "url": "https://thebootline.com/news/claude-desktop-umber-finch-class-action-lawsuit/",
+      "type": "reporting",
+      "supports": "Filing detail and what is alleged vs admitted",
+      "accessedAt": "2027-01-01"
+    },
+    {
+      "publisher": "MacRumors",
+      "title": "Anthropic removes Claude 'spyware'",
+      "url": "https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware/",
+      "type": "reporting",
+      "supports": "29 Dec removal of the device check and Anthropic explanation",
+      "accessedAt": "2027-01-01",
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "publisher": "Engadget",
+      "title": "Anthropic removes device fingerprinting code from Claude apps",
+      "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
+      "type": "reporting",
+      "supports": "Device-fingerprinting removal, fraud-prevention rationale",
+      "accessedAt": "2027-01-01",
+      "publishedAt": "2026-12-29"
+    }
+  ]
+},
+{
+  "slug": "california-ai-layoff-notice-law-sb-951-january-1",
+  "title": "Newsom's AI layoff law starts today: bosses must confess in writing",
+  "headline": "California SB 951 Takes Effect 1 January: Mass-Layoff Notices Caused by AI Must Open 'This Notice Is for a Technology Displacement'",
+  "description": "California's SB 951 starts 1 January: AI-caused mass-layoff notices must say so in writing, 60 days ahead, or face $500 a day plus back pay.",
+  "verdict": "CONFIRMED",
+  "verdictLabel": "CONFIRMED law effective 1 January 2027 — SB 951, Chapter 860, Statutes of 2026, signed by Governor Gavin Newsom on 30 September 2026; it requires disclosure, it does not ban AI layoffs",
+  "date": "2027-01-01",
+  "updated": "2027-01-01",
+  "publishedAt": "2027-01-01T07:45:00+05:00",
+  "updatedAt": "2027-01-01T07:45:00+05:00",
+  "category": "jobs",
+  "categoryLabel": "AI Jobs",
+  "cover": "/assets/california-ai-layoff-cover.jpg",
+  "image": "/assets/landscape/california-ai-layoff.jpg",
+  "imageAlt": "Editorial cover: Gavin Newsom, AI took your job, say it in writing, gold VERIFIED badge beside official portrait",
+  "lede": "From today, California bosses must confess in writing when AI causes a mass layoff. Under SB 951, signed by Governor Gavin Newsom, a mass-layoff notice caused wholly or substantially by artificial intelligence must open with one line: 'This notice is for a technology displacement.' Employers must state how many jobs AI took, which roles and locations, which job functions were automated and what type of AI replaced them — sixty days before the cuts. Skip it and the existing penalty applies: back pay and benefits, plus up to $500 a day. Honest, or just paperwork?",
+  "keyFacts": [
+    "SB 951 (Chapter 860, Statutes of 2026), introduced by Senator Eloise Gómez Reyes and signed by Governor Gavin Newsom on 30 September 2026, takes effect on 1 January 2027, amending Labor Code sections 1400.5, 1401 and 1402.7.",
+    "Coverage follows California's existing mass-layoff notice regime: an establishment with 75 or more employees, a mass layoff of 50 or more employees within 30 days, and 60 days' notice. Smaller employers and smaller layoffs fall outside it.",
+    "Where a layoff is caused wholly or in substantial part by AI or automation, the notice must open 'This notice is for a technology displacement' and list the number, occupation and location of affected employees, the job functions automated and the type of AI involved.",
+    "The Employment Development Department must publish summaries of these notices and a quarterly total, with reporting in place by 1 January 2028 — creating the first official running count of AI-caused mass layoffs in California.",
+    "Violating the notice duty carries the existing Cal/WARN penalty: back pay and benefits for affected workers plus up to $500 per day of violation.",
+    "The law does not ban AI layoffs, impose severance or require retraining. It is a disclosure duty only, and 'substantial part' is not defined — so not every AI-related job cut is covered, and the boundary will be argued case by case.",
+    "Independent law-firm and policy analyses of the same chaptered text agree on the effective date, thresholds, required wording and penalty; they are analyses of one statute, stated as such in the sources."
+  ],
+  "checked": [
+    {
+      "claim": "California's AI layoff notice law starts 1 January 2027",
+      "finding": "CONFIRMED — SB 951, Chapter 860 of the Statutes of 2026, signed 30 September 2026, is effective 1 January 2027."
+    },
+    {
+      "claim": "Bosses must say AI caused the layoff, in writing",
+      "finding": "CONFIRMED — notices for layoffs caused wholly or substantially by AI must open 'This notice is for a technology displacement' and detail numbers, occupations, locations, automated functions and the type of AI."
+    },
+    {
+      "claim": "Every AI job cut in California is now covered",
+      "finding": "NO — only mass layoffs of 50 or more in 30 days at establishments with 75 or more employees, with 60 days' notice. Small employers, small cuts and gradual attrition sit outside it, and 'substantial part' is undefined."
+    },
+    {
+      "claim": "The law bans AI layoffs or forces severance",
+      "finding": "NO — it bans nothing and mandates no severance or retraining. It compels disclosure and public counting only."
+    },
+    {
+      "claim": "Skipping the notice costs $500 a day",
+      "finding": "CONFIRMED as the existing Cal/WARN penalty — up to $500 per day plus back pay and benefits for a notice violation."
+    },
+    {
+      "claim": "The public will see the numbers",
+      "finding": "CONFIRMED in design — the EDD publishes notice summaries and a quarterly total, with reporting by 1 January 2028."
+    }
+  ],
+  "notConfirmed": "How 'substantial part' will be interpreted, how many employers will attribute layoffs to AI rather than restructuring, and whether the EDD quarterly totals become a trusted measure of AI displacement are all untested. Enforcement begins with the first notices filed under the law; none has yet been tested.",
+  "bodySections": [
+    {
+      "heading": "A confession line, written into statute",
+      "paragraphs": [
+        "Most layoff notices are written to say as little as possible: positions eliminated, business needs, difficult decision. SB 951 removes that discretion for one specific cause. If AI or automation caused the layoff wholly or in substantial part, the first line must name it a technology displacement, and the notice must itemise the human cost — how many people, which occupations, which locations — alongside the machine side: which functions were automated and what type of AI did it.",
+        "That pairing is the point. Workers, unions, journalists and researchers have spent two years arguing from company press releases about whether AI is really taking jobs or merely decorating cost-cutting. A statutory notice, filed 60 days ahead under penalty, is a different class of evidence: signed, specific and countable."
+      ]
+    },
+    {
+      "heading": "The loopholes are the size of the thresholds",
+      "paragraphs": [
+        "The duty inherits Cal/WARN's boundaries, and they are wide. Establishments under 75 employees are out. Layoffs under 50 people in 30 days are out. Cuts spread across months, sites or attrition are out. And because 'substantial part' is undefined, an employer that blends AI with restructuring, outsourcing and demand has room to argue the AI share was not substantial — room that will only narrow through guidance, enforcement or litigation.",
+        "None of that makes the law meaningless. Large California employers conducting large AI-driven cuts — exactly the layoffs that shape the public argument — must now label them, and the EDD must publish summaries and quarterly totals by 2028. For the first time, one major economy will count AI displacement from legal filings instead of surveys and slogans."
+      ]
+    }
+  ],
+  "analysis": [
+    "Disclosure laws work by changing what can be denied. After today, a large California employer cannot quietly automate fifty jobs and call it restructuring in the one document the law requires — the notice itself must confess the cause, sixty days early, under a per-day penalty. The fight now moves to the undefined phrase 'substantial part', where the real coverage of this law will be decided."
+  ],
+  "whyItMatters": "Every government debating AI and jobs lacks the basic number: how many layoffs AI actually caused. California has just made large employers generate that number under legal penalty, in public. If the EDD totals prove credible, they become the reference dataset other states and countries copy — and the first check on both AI-doom and AI-denial claims.",
+  "whatChangesVerdict": "The first notices filed under SB 951 and how employers phrase AI causation; EDD guidance defining 'substantial part'; the first enforcement action or court interpretation; and the first quarterly totals ahead of the 1 January 2028 reporting deadline.",
+  "faqs": [
+    {
+      "q": "What must California employers do from 1 January 2027?",
+      "a": "For a mass layoff caused wholly or substantially by AI, open the 60-day notice with 'This notice is for a technology displacement' and list numbers, occupations, locations, automated functions and the type of AI, under SB 951."
+    },
+    {
+      "q": "Which employers and layoffs are covered?",
+      "a": "Establishments with 75 or more employees conducting a mass layoff of 50 or more employees within 30 days. Smaller employers and smaller layoffs are outside the duty."
+    },
+    {
+      "q": "Does SB 951 ban AI layoffs?",
+      "a": "No. It requires disclosure only — no ban, no mandated severance and no retraining duty."
+    },
+    {
+      "q": "What happens if an employer does not disclose?",
+      "a": "The existing Cal/WARN penalty applies: back pay and benefits plus up to $500 per day of notice violation."
+    },
+    {
+      "q": "Will the public see how many AI layoffs occur?",
+      "a": "The Employment Development Department must publish notice summaries and a quarterly total, with reporting in place by 1 January 2028."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "CALege (chaptered bill text)",
+      "title": "SB 951 — Chapter 860, Statutes of 2026 (Labor Code §§1400.5, 1401, 1402.7)",
+      "url": "https://www.calege.com/bills/30d06017-dfc3-46d5-b337-91e7ef0b5c7b?from=%2Fbills%2Fe84043d6-9ab3-4014-ae59-9aa7116c80a7&fromLabel=SB%20947",
+      "type": "primary",
+      "supports": "Chaptered text: introduced by Senator Eloise Gómez Reyes, signed by Governor Gavin Newsom 30 Sept 2026, effective 1 Jan 2027; technology-displacement notice wording and duties",
+      "accessedAt": "2027-01-01",
+      "publishedAt": "2026-09-30"
+    },
+    {
+      "publisher": "Ogletree Deakins",
+      "title": "California SB 951 AI layoff notice analysis",
+      "url": "https://ogletree.com/wp/wp-admin/admin-post.php?action=get_pdf&pid=93610",
+      "type": "reporting",
+      "supports": "Law-firm analysis of the chaptered text: thresholds, 60 days, required disclosures, penalty",
+      "accessedAt": "2027-01-01",
+      "publishedAt": "2026-10-09"
+    },
+    {
+      "publisher": "Attorneys.org",
+      "title": "California layoff notices must flag AI job cuts starting Jan. 1",
+      "url": "https://www.attorneys.org/blog/california-layoff-notices-must-flag-ai-job-cuts-starting-jan-1/",
+      "type": "reporting",
+      "supports": "Effective date, coverage thresholds and notice content",
+      "accessedAt": "2027-01-01"
+    },
+    {
+      "publisher": "FirstTechOffer",
+      "title": "California SB 951 AI layoff notices and technology displacement, January 2027",
+      "url": "https://firsttechoffer.com/news/california-sb-951-ai-layoff-notices-technology-displacement-january-2027",
+      "type": "reporting",
+      "supports": "Start-date reporting and employer duties",
+      "accessedAt": "2027-01-01"
+    },
+    {
+      "publisher": "GE Roundtable",
+      "title": "California SB951 AI layoff notice, January 1 2027",
+      "url": "https://geroundtable.com/california-sb951-ai-layoff-notice-january-1-2027/",
+      "type": "reporting",
+      "supports": "Policy summary of disclosure duty and EDD publication",
+      "accessedAt": "2027-01-01"
+    },
+    {
+      "publisher": "Litespace",
+      "title": "California layoff notice changes, 2027-01-01",
+      "url": "https://www.litespace.io/hr-laws/changes/california-layoff-notice-2027-01-01",
+      "type": "data",
+      "supports": "HR-law register entry: effective date, thresholds, penalty",
+      "accessedAt": "2027-01-01"
+    },
+    {
+      "publisher": "Post Labor Economics",
+      "title": "California SB951 AI layoff notices",
+      "url": "https://www.postlaboreconomics.com/posts/california-sb951-ai-layoff-notices",
+      "type": "reporting",
+      "supports": "Analysis of disclosure design, EDD quarterly totals and undefined 'substantial part'",
+      "accessedAt": "2027-01-01"
+    }
+  ]
+},
+{
   "slug": "chatbot-toys-banned-state-ai-laws-january-1",
   "title": "Chatbot toys banned tomorrow as state AI laws start 1 January",
   "headline": "California Bans Chatbot Toys for Under-16s From 1 January as New York and Illinois AI Safety Laws Begin",
@@ -7199,6 +7676,9 @@ export const articles: Article[] = [
 ];
 // Real credited photos (Wikimedia Commons / White House) + reel covers, Omar-approved 2026-12-19.
 const photoMap: Record<string, { cover: string; photos: ArticlePhoto[] }> = {
+  "super-micro-liang-nvidia-inspector-paid-off-lawsuit": { cover: "/assets/super-micro-liang-sued-cover.jpg", photos: [{ src: "/assets/photos/super-micro-liang-sued.jpg", alt: "Official portrait of Super Micro chief executive Charles Liang", caption: "Charles Liang, founder and chief executive of Super Micro (official portrait). He is a civil defendant in the investor suit and faces no criminal charge; the smuggling and paid-off inspector claims are alleged and unproven, and Nvidia is not a defendant.", credit: "Photo: Supermicro" }] },
+  "anthropic-claude-umber-finch-lawsuit-boswell-downey": { cover: "/assets/anthropic-claude-scanned-cover.jpg", photos: [{ src: "/assets/photos/anthropic-claude-scanned.jpg", alt: "Anthropic chief executive Dario Amodei speaking at TechCrunch Disrupt 2023", caption: "Anthropic chief executive Dario Amodei at TechCrunch Disrupt 2023 (file photo). Anthropic, PBC is the lawsuit defendant, not Amodei personally; the Umber Finch test is admitted, spyware liability is alleged.", credit: "Photo: TechCrunch, CC BY 2.0, via Wikimedia Commons" }] },
+  "california-ai-layoff-notice-law-sb-951-january-1": { cover: "/assets/california-ai-layoff-cover.jpg", photos: [{ src: "/assets/photos/california-ai-layoff.jpg", alt: "Official portrait of California Governor Gavin Newsom", caption: "California Governor Gavin Newsom (official portrait, file photo). He signed SB 951 on 30 September 2026; the AI layoff disclosure duty takes effect 1 January 2027 and does not ban AI layoffs.", credit: "Photo: Office of the Lieutenant Governor of California, public domain, via Wikimedia Commons" }] },
   "chatbot-toys-banned-state-ai-laws-january-1": { cover: "/assets/chatbot-toys-banned-cover.jpg", photos: [{ src: "/assets/photos/chatbot-toys-banned.jpg", alt: "The United States Capitol illuminated at dusk", caption: "The United States Capitol in Washington (file photo, illustrative). The 1 January duties are state laws — California's chatbot-toy ban and New York and Illinois frontier-AI rules — not a federal law.", credit: "Photo: Architect of the Capitol, public domain, via Wikimedia Commons" }] },
   "meta-workers-ai-layoff-scores-judge-refuses-reinstatement": { cover: "/assets/meta-ai-layoff-scores-cover.jpg", photos: [{ src: "/assets/photos/meta-ai-layoff-scores.jpg", alt: "Entrance sign to Meta Platforms headquarters in Menlo Park, California", caption: "The entrance to Meta Platforms headquarters in Menlo Park, California (file photo). Judge Orrick denied reinstatement on 30 December; the AI-selection and discrimination claims are alleged, not proven, and go to private arbitration.", credit: "Photo: LPS.1, CC0, via Wikimedia Commons" }] },
   "hacker-stole-gemini-code-google-christmas-breach": { cover: "/assets/gemini-code-stolen-cover.jpg", photos: [{ src: "/assets/photos/gemini-code-stolen.jpg", alt: "Googleplex sign at Google headquarters", caption: "The Googleplex in Mountain View, California (file photo). Google confirmed code copies from Gemini 4 Hydrogen and Carbon were taken over Christmas; whether model weights were included is undisclosed.", credit: "Photo: Erik Möller, public domain, via Wikimedia Commons" }] },
@@ -7266,6 +7746,9 @@ for (const [slug, src] of Object.entries(primaryFixes)) {
 }
 // Search-led SEO titles (entity + action + number), separate from viral H1/title.
 const seoTitles: Record<string, string> = {
+  "super-micro-liang-nvidia-inspector-paid-off-lawsuit": "Charles Liang Sued: $2.5B Nvidia Servers Alleged",
+  "anthropic-claude-umber-finch-lawsuit-boswell-downey": "Claude Scanned PCs: Anthropic Sued Over Umber Finch",
+  "california-ai-layoff-notice-law-sb-951-january-1": "California SB 951: AI Layoff Notices From 1 January",
   "chatbot-toys-banned-state-ai-laws-january-1": "Chatbot Toys Banned Jan 1: California, NY, Illinois",
   "meta-workers-ai-layoff-scores-judge-refuses-reinstatement": "Meta AI Layoff Scores: Judge Denies Reinstatement",
   "hacker-stole-gemini-code-google-christmas-breach": "Gemini Code Stolen: Google Christmas Breach, SEC",
@@ -7326,6 +7809,9 @@ export const entities: { slug: string; label: string; blurb: string }[] = [
   { slug: "china", label: "China", blurb: "Verdicts involving China and AI — chip controls, court rulings and countermeasure threats, confirmed vs reported." },
 ];
 const entityMap: Record<string, string[]> = {
+  "super-micro-liang-nvidia-inspector-paid-off-lawsuit": ["nvidia","china"],
+  "anthropic-claude-umber-finch-lawsuit-boswell-downey": ["anthropic"],
+  "california-ai-layoff-notice-law-sb-951-january-1": [],
   "chatbot-toys-banned-state-ai-laws-january-1": [],
   "meta-workers-ai-layoff-scores-judge-refuses-reinstatement": ["meta"],
   "hacker-stole-gemini-code-google-christmas-breach": ["google"],
