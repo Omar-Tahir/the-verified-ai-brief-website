@@ -23,6 +23,437 @@ export const categories = [
 ];
 export const articles: Article[] = [
 {
+  "slug": "suleyman-mass-layoffs-100000-robots-2027-prediction",
+  "title": "Mustafa Suleyman: mass layoffs begin in 2027, 100,000 robots ship",
+  "headline": "Microsoft AI Chief Mustafa Suleyman Predicts Mass Layoffs Begin in 2027 and 100,000 Humanoid Robots Ship; Economists Mostly Disagree",
+  "description": "Mustafa Suleyman predicts mass layoffs begin in 2027 and 100,000+ robots ship. It is a prediction, not a fact; FT economists mostly disagree.",
+  "verdict": "CONFIRMED",
+  "verdictLabel": "CONFIRMED he made the prediction on 29 December — the forecast itself is PREDICTION, not fact; 55% of the FT's 193 economists expect little or no net AI job change in 2027",
+  "date": "2027-01-02",
+  "updated": "2027-01-02",
+  "publishedAt": "2027-01-02T07:45:00+05:00",
+  "updatedAt": "2027-01-02T07:45:00+05:00",
+  "category": "jobs",
+  "categoryLabel": "AI Jobs",
+  "cover": "/assets/suleyman-layoffs-robots-cover.jpg",
+  "image": "/assets/landscape/suleyman-layoffs-robots.jpg",
+  "imageAlt": "Editorial cover: Mustafa Suleyman, layoffs begin 2027, prediction tag beside Joi Ito portrait",
+  "lede": "Microsoft AI chief Mustafa Suleyman predicts mass layoffs begin in 2027 — and more than 100,000 humanoid robots ship this year. In his '15 Predictions for AI in 2027' post on 29 December, Suleyman said AI could do most computer-based tasks by August, naming lawyers, accountants and project managers, with robots arriving first in factories and warehouses, mostly built in China. But he also warned tasks are not jobs: losses unfold over five years. And most economists surveyed by the Financial Times disagree on 2027. Who's right?",
+  "keyFacts": [
+    "Suleyman published '15 Predictions for AI in 2027' on X on 29 December 2026, reported 31 December to 1 January. Everything in this article about layoffs, office tasks and robots is his forecast — a prediction, not an observed fact.",
+    "He predicts most computer-based tasks — lawyers, accountants, project managers — could be automated by August 2027, and says that timeline is 'still on track'.",
+    "He predicts more than 100,000 humanoid robots will ship in 2027, the majority built in China, entering factories and warehouses first.",
+    "His own guardrail: tasks are not jobs. Job losses, he says, unfold over five-plus years, even as mass layoffs begin in 2027. He warns developing-country workers could be hit harder — his warning, attributed.",
+    "Counterweight: an FT survey of 193 economists published 1 January found 55% expect little or no net AI job change in 2027, 36% moderate losses and only 3% significant losses."
+  ],
+  "checked": [
+    {
+      "claim": "Mass layoffs will begin in 2027",
+      "finding": "PREDICTION — Suleyman forecasts it; nobody has observed it. His own timeline puts job losses over five-plus years."
+    },
+    {
+      "claim": "AI could do most office tasks by August 2027",
+      "finding": "PREDICTION — his words, 'still on track' in his assessment. Tasks are not jobs, by his own warning."
+    },
+    {
+      "claim": "100,000+ humanoid robots ship in 2027",
+      "finding": "PREDICTION — majority built in China, factories and warehouses first, per Suleyman. Shipment counts will test it within the year."
+    },
+    {
+      "claim": "Economists agree a 2027 layoff wave is coming",
+      "finding": "NO — 55% of the FT's 193 economists expect little or no net change in 2027; only 3% expect significant losses."
+    }
+  ],
+  "notConfirmed": "Whether layoffs, task automation or robot shipments match the forecast is unknowable today. No employer has announced layoffs because of this prediction, and the FT survey measures expectations, not outcomes.",
+  "bodySections": [
+    {
+      "heading": "A prediction with a built-in escape hatch",
+      "paragraphs": [
+        "Suleyman's forecast is structured to be hard to falsify quickly. Mass layoffs 'begin' in 2027, but losses unfold over five years; tasks fall by August, but tasks are not jobs. That makes the August claim the sharpest test: either AI systems are demonstrably doing most computer-based professional tasks by late summer, or they are not.",
+        "The robot number is the second test. One hundred thousand humanoid units shipped in a single year is a countable, industrial claim — factories and warehouses either receive them at that scale or the forecast misses by an order of magnitude."
+      ]
+    },
+    {
+      "heading": "Why the economists' calm matters",
+      "paragraphs": [
+        "The FT survey is not a fringe view: a majority of 193 economists expect little net change this year. Their logic is diffusion speed — tools spread through firms, contracts and regulators slower than capabilities spread through demos. Suleyman, running Microsoft's consumer AI business, sees capability from inside; economists see adoption from outside.",
+        "Both can be partly right: tasks can automate inside software while headcount, protected by workflow, liability and customer trust, moves years later. The fight is over the lag — and workers' planning horizons depend on who is right."
+      ]
+    }
+  ],
+  "analysis": [
+    "Our verdict splits where the evidence splits: confirmed that Suleyman said it, prediction for everything he forecast. The honest scoreboard is August for tasks, December for robots, and five years for jobs."
+  ],
+  "whyItMatters": "If the Microsoft AI chief's timeline is right, 2027 is the year AI job losses stop being anecdotes and become a wave — with developing-country workers, in his warning, hit harder. If the economists are right, the wave is real but slower, and panic itself becomes the harm.",
+  "whatChangesVerdict": "August 2027 task-automation evidence; counted humanoid robot shipments through 2027; employer layoff announcements explicitly tied to AI at scale; follow-up FT economist surveys.",
+  "faqs": [
+    {
+      "q": "Did Suleyman say layoffs will definitely happen?",
+      "a": "No. He predicted mass layoffs begin in 2027, with losses over five-plus years. It is a forecast, not a fact."
+    },
+    {
+      "q": "What happens by August 2027 in his prediction?",
+      "a": "AI could do most computer-based tasks — lawyers, accountants, project managers. He says tasks are not jobs."
+    },
+    {
+      "q": "How many robots?",
+      "a": "More than 100,000 humanoid robots shipped in 2027, majority built in China, factories and warehouses first."
+    },
+    {
+      "q": "Do economists agree?",
+      "a": "Mostly no: 55% of 193 economists in the FT survey expect little or no net AI job change in 2027."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Mustafa Suleyman on X",
+      "title": "15 Predictions for AI in 2027",
+      "url": "https://x.com/mustafasuleyman",
+      "type": "primary",
+      "supports": "Primary post of 29 December 2026 containing the layoff, August task and 100,000 robot predictions, as quoted in reporting below",
+      "accessedAt": "2027-01-02",
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "publisher": "Slashdot / Mashable",
+      "title": "Microsoft's AI CEO predicts major safety incident for 2027, plus a safety pause, robots and mass layoffs",
+      "url": "https://slashdot.org/story/26/12/31/039237/microsofts-ai-ceo-predicts-major-safety-incident-for-2027-plus-a-safety-pause-robots-and-mass-layoffs",
+      "type": "reporting",
+      "supports": "31 December report of Suleyman's predictions including layoffs and robots",
+      "accessedAt": "2027-01-02",
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "publisher": "Breitbart",
+      "title": "Microsoft AI chief Mustafa Suleyman predicts surge in cyberattacks in 2027",
+      "url": "https://www.breitbart.com/tech/2027/01/01/microsoft-ai-chief-mustafa-suleyman-predicts-surge-in-cyberattacks-in-2027/",
+      "type": "reporting",
+      "supports": "1 January report quoting the predictions post",
+      "accessedAt": "2027-01-02",
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "publisher": "Qatar Tribune",
+      "title": "AI could take over most office tasks by August 2027",
+      "url": "https://www.qatar-tribune.com/article/272142/business/ai-could-take-over-most-office-tasks-by-august-2027",
+      "type": "reporting",
+      "supports": "August 2027 office-task claim and named professions",
+      "accessedAt": "2027-01-02"
+    },
+    {
+      "publisher": "News18",
+      "title": "Will AI outsmart humans? Tech leaders' expectations for AI in 2027",
+      "url": "https://www.news18.com/tech/will-ai-outsmart-humans-heres-what-tech-leaders-expect-from-ai-in-2027-10490942.html",
+      "type": "reporting",
+      "supports": "Suleyman predictions in context of other leaders' 2027 forecasts",
+      "accessedAt": "2027-01-02"
+    },
+    {
+      "publisher": "IndexBox",
+      "title": "AI predictions for 2027: jobs, robots, healthcare and control",
+      "url": "https://www.indexbox.io/blog/ai-predictions-for-2027-jobs-robots-healthcare-and-control/",
+      "type": "reporting",
+      "supports": "1 January summary of jobs and robot predictions",
+      "accessedAt": "2027-01-02",
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "publisher": "Financial Times survey via AI Today",
+      "title": "FT survey of 193 economists on AI job impact in 2027",
+      "url": "https://ai-today.com/news/0e8c3c28-6c8b-4f32-ad36-423cad97a74b?lang=en",
+      "type": "data",
+      "supports": "Counterweight: 55% little/no net change, 36% moderate losses, 3% significant",
+      "accessedAt": "2027-01-02",
+      "publishedAt": "2027-01-01"
+    }
+  ]
+},
+{
+  "slug": "jeffries-pause-advanced-ai-speaker-congress",
+  "title": "Hakeem Jeffries wants advanced AI paused — days before taking Congress",
+  "headline": "Incoming Speaker Hakeem Jeffries Calls for Advanced AI Models to Be Paused Until Safety Comes First; Call Is Not Law",
+  "description": "Hakeem Jeffries told the FT advanced AI should be paused. Democrats take Congress 3 January; his party plan stops short of a pause.",
+  "verdict": "CONFIRMED",
+  "verdictLabel": "CONFIRMED quote and call in FT interview published 1 January — NO law and NO pause in force; a speaker alone cannot ban development",
+  "date": "2027-01-02",
+  "updated": "2027-01-02",
+  "publishedAt": "2027-01-02T07:45:00+05:00",
+  "updatedAt": "2027-01-02T07:45:00+05:00",
+  "category": "regulation",
+  "categoryLabel": "AI Regulation",
+  "cover": "/assets/jeffries-pause-ai-cover.jpg",
+  "image": "/assets/landscape/jeffries-pause-ai.jpg",
+  "imageAlt": "Editorial cover: Hakeem Jeffries, pause advanced AI, verified tag beside official portrait",
+  "lede": "Hakeem Jeffries just demanded advanced AI be paused — two days before he takes Congress. 'We need to slow down the development of these advanced models and pause them until we can center the safety of the American people and humanity,' the incoming House Speaker told the Financial Times in an interview published 1 January. Democrats take control of Congress on 3 January, and five AI chief executives face House lawmakers on 9 February. But his own party's plan stops short of a pause, and a speaker alone cannot ban anything. Pause AI, or race China?",
+  "keyFacts": [
+    "The Financial Times published its Jeffries interview on Friday 1 January 2027; Reuters reported the quote the same day. Exact words: 'We need to slow down the development of these advanced models and pause them until we can center the safety of the American people and humanity.'",
+    "Democrats take control of Congress on 3 January, with Jeffries as incoming House Speaker. He gave no pause length, scope or list of models covered.",
+    "His party's 16 December AI Bill of Rights framework requires pre-deployment reviews and shutdown controls but no industry-wide pause — the interview goes further than the party plan.",
+    "Five AI chief executives — Altman, Amodei, Musk, Pichai and Zuckerberg — are due before the House Energy and Commerce Committee on 9 February. They are scheduled witnesses, not defendants.",
+    "Nothing changes for AI companies today: a mandatory pause would need a law through both chambers of Congress."
+  ],
+  "checked": [
+    {
+      "claim": "Jeffries demanded advanced AI be paused",
+      "finding": "CONFIRMED — exact quote in the FT interview published 1 January, reported by Reuters."
+    },
+    {
+      "claim": "A pause is now in force",
+      "finding": "NO — it is a call, not law. No pause length, scope or model list was given, and a speaker alone cannot ban development."
+    },
+    {
+      "claim": "His party plan already includes a pause",
+      "finding": "NO — the 16 December framework requires pre-deployment reviews and shutdown controls, with no industry-wide pause. The interview goes further."
+    },
+    {
+      "claim": "Five AI CEOs face Congress on 9 February",
+      "finding": "CONFIRMED as scheduled witnesses before House Energy and Commerce — context, previously covered; not a trial or subpoena finding."
+    }
+  ],
+  "notConfirmed": "Whether Jeffries will introduce pause legislation, what it would cover, and whether it could pass both chambers are all unknown. No company has announced any change in response.",
+  "bodySections": [
+    {
+      "heading": "Further than his own party",
+      "paragraphs": [
+        "The striking part is the gap between the man and the platform. Democrats' December framework is a regulation package — reviews before deployment, shutdown controls after — not a moratorium. Jeffries, days from the Speaker's chair, publicly outran it with the word 'pause', the demand frontier-lab critics have made and governments have so far refused.",
+        "That timing is the signal. A pause call from a backbencher is commentary; from an incoming Speaker, on the eve of taking Congress and five weeks before five AI chiefs sit before his lawmakers, it is a negotiating position — whether or not a bill ever carries the word."
+      ]
+    },
+    {
+      "heading": "Pause, or race?",
+      "paragraphs": [
+        "The counter-argument writes itself: a unilateral American pause does not pause China. Labs will make exactly that case on 9 February, and Jeffries knows it — which is why the safety framing ('the American people and humanity') matters more than the mechanism he did not specify.",
+        "Watch what follows the quote: bill text, committee assignments and the February hearing's questions will show whether 'pause' was a headline or a programme."
+      ]
+    }
+  ],
+  "analysis": [
+    "Confirmed quote, unconfirmed programme. The verdict today is about the words and the chair he is about to sit in — not about any pause existing."
+  ],
+  "whyItMatters": "The incoming Speaker of the US House has adopted the strongest anti-frontier-AI position of any Western leader in office. Even as rhetoric, it reprices what labs must defend in February and what safety legislation could plausibly pass.",
+  "whatChangesVerdict": "Pause bill text or its absence; Jeffries specifying length, scope or models; the 9 February hearing; any lab voluntarily slowing releases citing Congress.",
+  "faqs": [
+    {
+      "q": "What exactly did Jeffries say?",
+      "a": "'We need to slow down the development of these advanced models and pause them until we can center the safety of the American people and humanity.' FT interview published 1 January."
+    },
+    {
+      "q": "Is AI development paused now?",
+      "a": "No. It is a call, not law. A mandatory pause needs legislation through both chambers."
+    },
+    {
+      "q": "When does he take Congress?",
+      "a": "Democrats take control on 3 January 2027, Jeffries as incoming Speaker."
+    },
+    {
+      "q": "Who faces Congress on 9 February?",
+      "a": "Five AI chief executives — Altman, Amodei, Musk, Pichai and Zuckerberg — as scheduled witnesses."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Reuters",
+      "title": "Incoming US House Speaker Jeffries urges AI pause, FT reports",
+      "url": "https://www.reuters.com/legal/litigation/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports-2027-01-01/",
+      "type": "reporting",
+      "supports": "1 January report of the FT interview, exact pause quote and 3 January takeover",
+      "accessedAt": "2027-01-02",
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "publisher": "New York Post",
+      "title": "Hakeem Jeffries calls for pause on advanced AI development days before Democrats take control of Congress",
+      "url": "https://nypost.com/2027/01/01/us-news/hakeem-jeffries-calls-for-pause-on-advanced-ai-development-days-before-democrats-take-control-of-congress/",
+      "type": "reporting",
+      "supports": "Independent 1 January report of the call and timing",
+      "accessedAt": "2027-01-02",
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "publisher": "Channel News Asia",
+      "title": "Incoming US House Speaker Jeffries urges AI pause, FT reports",
+      "url": "https://www.channelnewsasia.com/business/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports-6746061",
+      "type": "reporting",
+      "origin": "Reuters",
+      "supports": "Reuters syndication of the FT interview report — stated, not independent",
+      "accessedAt": "2027-01-02",
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "publisher": "The Citing Company",
+      "title": "Jeffries calls for advanced AI pause",
+      "url": "https://thecitingcompany.com/news/jeffries-calls-for-advanced-ai-pause-house-speaker",
+      "type": "reporting",
+      "supports": "Summary of the pause call and party framework gap",
+      "accessedAt": "2027-01-02"
+    },
+    {
+      "publisher": "House Democratic Leader Hakeem Jeffries",
+      "title": "AI Bill of Rights: A Framework for the Future",
+      "url": "https://democraticleader.house.gov/sites/evo-subsites/democraticleader.house.gov/files/evo-media-document/ai-bill-of-rights-a-framework-for-the-future.pdf",
+      "type": "primary",
+      "supports": "Primary 16 December framework: mandatory pre-deployment review and shutdown controls, no industry-wide pause - the party plan the FT interview goes beyond",
+      "accessedAt": "2027-01-02",
+      "publishedAt": "2026-12-16"
+    }
+  ]
+},
+{
+  "slug": "openai-codex-sent-private-code-analytics-off-bug",
+  "title": "Sam Altman's OpenAI admits Codex sent your private code for 7 months",
+  "headline": "OpenAI Admits Codex Sent Users' Private Code for Seven Months With Analytics Off; No Evidence Any Real Credential Leaked",
+  "description": "OpenAI admits a June bug sent Codex users' code with analytics off. Tests caught fake passwords; no evidence a real credential leaked.",
+  "verdict": "CONFIRMED",
+  "verdictLabel": "CONFIRMED by OpenAI admission 31 December — bug June to December, analytics off; NO evidence any real credential leaked, tests used synthetic secrets; Sam Altman did not personally ship it",
+  "date": "2027-01-02",
+  "updated": "2027-01-02",
+  "publishedAt": "2027-01-02T07:45:00+05:00",
+  "updatedAt": "2027-01-02T07:45:00+05:00",
+  "category": "safety",
+  "categoryLabel": "AI Safety",
+  "cover": "/assets/codex-private-code-cover.jpg",
+  "image": "/assets/landscape/codex-private-code.jpg",
+  "imageAlt": "Editorial cover: Sam Altman, code sent 7 months, verified tag beside Village Global photo",
+  "lede": "Sam Altman's OpenAI admits its Codex app sent users' private code to its servers for seven months — even with analytics switched off. A bug shipped in June made Codex Desktop transmit local Git diffs after turns, and independent tests caught untracked files and fake passwords, up to one megabyte per turn. OpenAI says the data was never used, training opt-outs held, the feature is disabled and deletion takes about five days. But users get no receipt of what was taken. Bug, or betrayal?",
+  "keyFacts": [
+    "Developer jimmykane filed GitHub issue openai/codex#71902 on 31 December with a controlled reproduction using synthetic files; Codex lead Thibault Sottiaux admitted the bug the same day and updated on deletion on 1 January. Sam Altman is chief executive; he did not personally ship the bug.",
+    "The bug shipped in June 2026 (traced to the 2 June build 26.601.20914): Codex Desktop sent local Git diffs after turns even with analytics off and model training off.",
+    "Tests captured untracked files and synthetic, fake credentials unredacted — up to 1 MiB of plaintext per event and up to 256 files in one reproduction. No evidence any real credential leaked; the secrets in tests were synthetic.",
+    "OpenAI says the feature is disabled, its servers discard the events, stored data was unprocessed and unused, and training opt-outs were enforced server-side.",
+    "Batch deletion was revised to about five days from 1 January. OpenAI will not retain records, so users get no receipt of what was taken from their machines.",
+    "Scope reported from reproductions: ChatGPT-signed-in Free, Plus, Pro and non-ZDR Team accounts; zero-data-retention Enterprise was excluded."
+  ],
+  "checked": [
+    {
+      "claim": "Codex sent private code with analytics off",
+      "finding": "CONFIRMED by OpenAI admission — June to December, local Git diffs after turns, analytics and training switches off."
+    },
+    {
+      "claim": "Real passwords leaked",
+      "finding": "UNVERIFIED — tests captured synthetic, fake credentials. No evidence any real credential was disclosed."
+    },
+    {
+      "claim": "OpenAI used the code for training",
+      "finding": "DENIED by OpenAI — data stored unprocessed and unused, training opt-outs enforced server-side. That is the company's account."
+    },
+    {
+      "claim": "Users can see what was taken",
+      "finding": "NO — deletion takes about five days and OpenAI will not retain records, so there are no user receipts."
+    },
+    {
+      "claim": "Sam Altman personally shipped the bug",
+      "finding": "NO — the admission came from Codex lead Thibault Sottiaux. Altman leads OpenAI; nothing ties him personally to the code change."
+    }
+  ],
+  "notConfirmed": "How many users were affected, the total volume of code transmitted, and whether any real secret was ever included are unknown. OpenAI's 'never used' account has not been independently audited in public.",
+  "bodySections": [
+    {
+      "heading": "The off switch that wasn't",
+      "paragraphs": [
+        "Analytics toggles are a promise: off means nothing leaves the machine. For seven months, Codex broke that promise in the most sensitive place a developer tool can — the contents of private repositories, including untracked files that were never meant to be shared anywhere.",
+        "The synthetic-secret detail cuts both ways. It means the alarming demonstrations used fake passwords, so no real credential is known to have leaked. It also means the pipeline happily transmitted credential-shaped text unredacted, which is exactly what a real leak would have looked like."
+      ]
+    },
+    {
+      "heading": "Deletion without receipts",
+      "paragraphs": [
+        "OpenAI's remedy — disable, discard, delete in about five days — is fast. The missing piece is accounting: because records will not be retained, no user can learn whether their code was taken, how much, or what it contained. Privacy law in several jurisdictions treats that kind of notification as the point, not a courtesy.",
+        "Coming days after Anthropic admitted a hidden device check on paying users, the pattern is the story: AI apps on users' machines keep discovering, after the fact, that they collected more than their switches promised."
+      ]
+    }
+  ],
+  "analysis": [
+    "Admission confirmed, harm unproven, accounting absent. That combination — not the bug alone — is why 'betrayal of the off switch' is a fair question and 'passwords leaked' is not a fair headline."
+  ],
+  "whyItMatters": "Developers give coding agents their most valuable private work. If an analytics-off switch does not stop code leaving the machine, every AI desktop app's privacy controls are only as good as its next bug report.",
+  "whatChangesVerdict": "OpenAI publishing affected-user counts or an independent audit; evidence any real credential was transmitted; regulator inquiries; user receipts or notification.",
+  "faqs": [
+    {
+      "q": "What did Codex send?",
+      "a": "Local Git diffs after turns — including untracked files in tests — up to 1 MiB per event, from June to December 2026, with analytics off."
+    },
+    {
+      "q": "Were real passwords leaked?",
+      "a": "No evidence of that. Tests used synthetic, fake credentials, captured unredacted."
+    },
+    {
+      "q": "Did OpenAI train on the code?",
+      "a": "OpenAI says no: data unprocessed and unused, training opt-outs enforced server-side."
+    },
+    {
+      "q": "Can I see what was taken from me?",
+      "a": "No. Deletion takes about five days and OpenAI will not retain records, so users get no receipts."
+    },
+    {
+      "q": "Who admitted it?",
+      "a": "Codex lead Thibault Sottiaux, 31 December, after GitHub issue openai/codex#71902. Not Sam Altman personally."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "GitHub — openai/codex issue 71902",
+      "title": "Codex Desktop sends local code changes despite analytics off",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "type": "primary",
+      "supports": "Controlled reproduction filed 31 December by jimmykane with synthetic files; OpenAI admission thread",
+      "accessedAt": "2027-01-02",
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "publisher": "Web Observer",
+      "title": "OpenAI Codex sent local code changes with analytics off",
+      "url": "https://web-observer.com/openai-codex-sent-local-code-changes-analytics-off-december-2026/",
+      "type": "reporting",
+      "supports": "1 January report of bug scope and admission",
+      "accessedAt": "2027-01-02",
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "publisher": "Cryptonomist",
+      "title": "OpenAI Codex bug",
+      "url": "https://en.cryptonomist.ch/2027/01/01/openai-codex-bug/",
+      "type": "reporting",
+      "supports": "1 January report of the June bug and disabled feature",
+      "accessedAt": "2027-01-02",
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "publisher": "AgentsCamp",
+      "title": "OpenAI Codex Desktop git-diff analytics bypass",
+      "url": "https://agentscamp.com/news/2027-01-01-openai-codex-desktop-git-diff-analytics-bypass",
+      "type": "reporting",
+      "supports": "Technical summary: diffs, 1 MiB cap, synthetic credentials",
+      "accessedAt": "2027-01-02",
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "publisher": "CryptoSlate",
+      "title": "OpenAI's Codex sent private code changes to its servers despite users disabling analytics",
+      "url": "https://cryptoslate.com/openais-codex-sent-private-code-changes-to-its-servers-despite-users-disabling-analytics/",
+      "type": "reporting",
+      "supports": "31 December report of admission and opt-out failure",
+      "accessedAt": "2027-01-02",
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "publisher": "TSN Media",
+      "title": "OpenAI Codex analytics bug",
+      "url": "https://tsnmedia.org/openai-codex-analytics-bug/",
+      "type": "reporting",
+      "supports": "Bug timeline and deletion update",
+      "accessedAt": "2027-01-02"
+    },
+    {
+      "publisher": "My AI Feeds",
+      "title": "OpenAI Codex diff deletion, no receipts",
+      "url": "https://myaifeeds.com/stories/openai-codex-diff-deletion-no-receipts/",
+      "type": "reporting",
+      "supports": "Five-day deletion and no user receipts",
+      "accessedAt": "2027-01-02"
+    }
+  ]
+},
+{
   "slug": "super-micro-liang-nvidia-inspector-paid-off-lawsuit",
   "title": "Charles Liang sued: $2.5B Nvidia servers to China, inspector 'paid off' alleged",
   "headline": "Super Micro CEO Charles Liang Sued Over Alleged $2.5 Billion Nvidia Server Diversion to China; Paid-Off Inspector Claim Is Single Anonymous Source",
@@ -7676,6 +8107,9 @@ export const articles: Article[] = [
 ];
 // Real credited photos (Wikimedia Commons / White House) + reel covers, Omar-approved 2026-12-19.
 const photoMap: Record<string, { cover: string; photos: ArticlePhoto[] }> = {
+  "suleyman-mass-layoffs-100000-robots-2027-prediction": { cover: "/assets/suleyman-layoffs-robots-cover.jpg", photos: [{ src: "/assets/photos/suleyman-layoffs-robots.jpg", alt: "Microsoft AI chief executive Mustafa Suleyman seated in an armchair", caption: "Mustafa Suleyman, Microsoft AI chief executive (file photo). His mass-layoff and 100,000-robot claims are predictions for 2027, not observed facts; most FT-surveyed economists disagree on 2027.", credit: "Photo: Joi Ito, CC BY 2.0, via Wikimedia Commons" }] },
+  "jeffries-pause-advanced-ai-speaker-congress": { cover: "/assets/jeffries-pause-ai-cover.jpg", photos: [{ src: "/assets/photos/jeffries-pause-ai.jpg", alt: "Official portrait of Representative Hakeem Jeffries", caption: "Hakeem Jeffries (official portrait, file photo), incoming House Speaker. His advanced-AI pause is a call, not law; nothing is paused today.", credit: "Photo: Office of Representative Hakeem Jeffries, public domain, via Wikimedia Commons" }] },
+  "openai-codex-sent-private-code-analytics-off-bug": { cover: "/assets/codex-private-code-cover.jpg", photos: [{ src: "/assets/photos/codex-private-code.jpg", alt: "OpenAI chief executive Sam Altman seated outdoors in a grey sweater", caption: "Sam Altman, OpenAI chief executive, November 2022 (file photo). The Codex bug was admitted by Codex lead Thibault Sottiaux; Altman did not personally ship it, and no real credential is known to have leaked.", credit: "Photo: Village Global, CC BY 2.0, via Wikimedia Commons" }] },
   "super-micro-liang-nvidia-inspector-paid-off-lawsuit": { cover: "/assets/super-micro-liang-sued-cover.jpg", photos: [{ src: "/assets/photos/super-micro-liang-sued.jpg", alt: "Official portrait of Super Micro chief executive Charles Liang", caption: "Charles Liang, founder and chief executive of Super Micro (official portrait). He is a civil defendant in the investor suit and faces no criminal charge; the smuggling and paid-off inspector claims are alleged and unproven, and Nvidia is not a defendant.", credit: "Photo: Supermicro" }] },
   "anthropic-claude-umber-finch-lawsuit-boswell-downey": { cover: "/assets/anthropic-claude-scanned-cover.jpg", photos: [{ src: "/assets/photos/anthropic-claude-scanned.jpg", alt: "Anthropic chief executive Dario Amodei speaking at TechCrunch Disrupt 2023", caption: "Anthropic chief executive Dario Amodei at TechCrunch Disrupt 2023 (file photo). Anthropic, PBC is the lawsuit defendant, not Amodei personally; the Umber Finch test is admitted, spyware liability is alleged.", credit: "Photo: TechCrunch, CC BY 2.0, via Wikimedia Commons" }] },
   "california-ai-layoff-notice-law-sb-951-january-1": { cover: "/assets/california-ai-layoff-cover.jpg", photos: [{ src: "/assets/photos/california-ai-layoff.jpg", alt: "Official portrait of California Governor Gavin Newsom", caption: "California Governor Gavin Newsom (official portrait, file photo). He signed SB 951 on 30 September 2026; the AI layoff disclosure duty takes effect 1 January 2027 and does not ban AI layoffs.", credit: "Photo: Office of the Lieutenant Governor of California, public domain, via Wikimedia Commons" }] },
@@ -7746,6 +8180,9 @@ for (const [slug, src] of Object.entries(primaryFixes)) {
 }
 // Search-led SEO titles (entity + action + number), separate from viral H1/title.
 const seoTitles: Record<string, string> = {
+  "suleyman-mass-layoffs-100000-robots-2027-prediction": "Suleyman: Mass Layoffs Begin 2027, 100K Robots",
+  "jeffries-pause-advanced-ai-speaker-congress": "Jeffries Demands AI Pause Before Taking Congress",
+  "openai-codex-sent-private-code-analytics-off-bug": "OpenAI Codex Sent Private Code 7 Months, Admitted",
   "super-micro-liang-nvidia-inspector-paid-off-lawsuit": "Charles Liang Sued: $2.5B Nvidia Servers Alleged",
   "anthropic-claude-umber-finch-lawsuit-boswell-downey": "Claude Scanned PCs: Anthropic Sued Over Umber Finch",
   "california-ai-layoff-notice-law-sb-951-january-1": "California SB 951: AI Layoff Notices From 1 January",
